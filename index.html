@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.14.261211', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.15.261211', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -6182,7 +6182,7 @@ function wireSheet(d){
   if(t.closest('#sEditRecipe')){openRecipe(food.recipes.find(r=>r.id===sh.pick));return;}
  });
  d.addEventListener('input',ev=>{
-  if(ev.target.id==='sSearch'){armed=null;renderSheetResults();return;}
+  if(ev.target.id==='sSearch'){armed=null;/*kbfit*/if(sh.tab==='recent'&&ev.target.value.trim()){sh.tab='search';d.querySelectorAll('[data-stab]').forEach(b=>{const on=String(b.dataset.stab==='search');b.setAttribute('aria-pressed',on);b.setAttribute('aria-selected',on);});if(!$('sChips'))$('sResults').insertAdjacentHTML('beforebegin','<div class="chips" id="sChips">'+SHEET_CHIPS.map(c=>'<button class="chip" data-fchip="'+escapeText(c)+'" aria-pressed="'+(sh.chip===c)+'">'+escapeText(c)+'</button>').join('')+'</div>');}renderSheetResults();return;}
   if(ev.target.id==='sQty'){updatePortion();}
  });
  d.addEventListener('keydown',ev=>{
@@ -9084,5 +9084,51 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 window.fbIdeas3={stampDays,stampLabel,calHTML,monthCounts,tlOpen,nextSet,quickSheet,bag,bagToday,shareItems,shareLink,readIncoming,b64url,unb64url,setIncoming:p=>{incoming=p;},incomingSheet};
 })();
 /* ---- end of Formbook 2.14 ---- */
+</script>
+<style id="kbFitCss">/* Formbook 2.15: the food pop-up fits above the phone keyboard */
+#foodSheet .sxBody{padding-top:5px}
+#foodSheet .sxBody>.bigSearch{position:sticky;top:5px;z-index:3;box-shadow:0 0 0 6px var(--paper),0 6px 8px -4px var(--paper)}
+@media(max-width:760px){
+ #foodSheet{margin-bottom:var(--kb,0px);max-height:min(92dvh,calc(var(--vvh,100dvh) - 8px));transition:margin-bottom .12s ease-out}
+ #foodSheet.kbOpen{border-radius:14px 14px 0 0;max-height:calc(var(--vvh,100dvh) - 4px)}
+ #foodSheet.kbOpen .grab,#foodSheet.kbOpen #sScan{display:none}
+ #foodSheet.kbOpen .sxHead{padding:8px 18px 6px}
+ #foodSheet.kbOpen .sxHead h3{font-size:21px}
+ #foodSheet.kbOpen .seg{margin:10px 0 8px}
+ #foodSheet.kbOpen .sxFoot{padding-bottom:10px}
+}
+@media(prefers-reduced-motion:reduce){#foodSheet{transition:none}}
+</style>
+<script id="kbFitJs">
+/* Formbook 2.15: keep the food pop-up above the phone keyboard.
+   Android and iPhone leave the page the same size when the keyboard opens and only shrink the
+   "visual viewport", so a pop-up pinned to the bottom slides behind the keyboard. We measure how much
+   of the bottom the keyboard covers and lift the sheet by that much, and cap its height to what is left. */
+(function(){
+ 'use strict';
+ const vv=window.visualViewport;
+ function fit(){
+  try{
+   const d=document.getElementById('foodSheet');
+   if(!d||!vv)return;
+   if(!d.open){d.style.removeProperty('--kb');d.style.removeProperty('--vvh');d.classList.remove('kbOpen');return;}
+   const kb=Math.max(0,Math.round(window.innerHeight-vv.height-vv.offsetTop));
+   d.style.setProperty('--kb',kb+'px');
+   d.style.setProperty('--vvh',Math.round(vv.height)+'px');
+   d.classList.toggle('kbOpen',kb>80);
+  }catch(err){window.fbError('fitting the food pop-up above the keyboard',err);}
+ }
+ if(vv){vv.addEventListener('resize',fit);vv.addEventListener('scroll',fit);}
+ // the sheet is made on first use: watch for it opening or closing
+ function watch(){
+  const d=document.getElementById('foodSheet');
+  if(!d){setTimeout(watch,500);return;}
+  new MutationObserver(fit).observe(d,{attributes:true,attributeFilter:['open']});
+  d.addEventListener('close',fit);fit();
+ }
+ document.addEventListener('focusin',e=>{if(e.target.closest&&e.target.closest('#foodSheet'))setTimeout(fit,60);});
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);else watch();
+ window.fbKbFit=fit;
+})();
 </script>
 </body></html>
