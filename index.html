@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.13.261211', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.14.261211', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -8555,5 +8555,534 @@ after();
 window.fbUp9={focusOpen,focusClose,openPad,PLANS,inProgress,state:()=>F,forcePad:false};
 })();
 /* ---- end of Formbook 2.13 easier training ---- */
+</script>
+<style id="u14Css">/* Formbook 2.14 (build/ideas3): stamp calendar, time-lapse, quick log, gym bag, buddy share. Prefix u14. */
+.u14Eye{font:700 12px ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#5a574c}
+/* 1. stamp calendar */
+#log.u4P-hist>section.u14Cal{display:block!important}
+#log.u4P-log>section.u14Cal,#log.u4P-prog>section.u14Cal{display:none!important}
+.u14Cal{border:1.5px solid #171611;border-radius:6px;background:#f6f2e6;color:#171611;padding:14px 12px 12px;margin:14px 0 18px}
+.u14CalHead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.u14CalHead h2{font:italic 800 34px/1 var(--title,'Barlow Condensed','Arial Narrow',sans-serif);text-transform:uppercase;margin:2px 0 0}
+.u14Nav{display:flex;gap:6px}
+.u14Nav button{width:48px;height:48px;border:1.5px solid #171611;border-radius:6px;background:#fff;color:#171611;font:800 24px system-ui;cursor:pointer}
+.u14Nav button:disabled{opacity:.3;cursor:default}
+.u14Facts{margin:8px 0 10px;font-size:15px}
+.u14Grid{display:grid;grid-template-columns:repeat(7,1fr);border-top:1.5px solid #171611;border-left:1.5px solid #171611}
+.u14Dn{font:700 12px ui-monospace,monospace;text-align:center;padding:5px 0;border-right:1.5px solid #171611;border-bottom:1.5px solid #171611;background:#171611;color:#f6f2e6}
+.u14C{position:relative;aspect-ratio:1/1.05;border-right:1.5px solid #171611;border-bottom:1.5px solid #171611;background:#fffdf6;padding:0;margin:0;font:inherit;color:inherit;display:block;min-width:0}
+.u14C.o{background:repeating-linear-gradient(135deg,#e7e1cf 0 4px,#fffdf6 4px 8px)}
+.u14C.fut{background:#f3efe2}
+.u14C.fut .n{opacity:.4}
+.u14C.today{outline:3px solid #171611;outline-offset:-4px;z-index:1}
+.u14C .n{position:absolute;left:3px;top:2px;font:700 14px/1 ui-monospace,monospace;z-index:1}
+button.u14C{cursor:pointer}
+.u14Stamp{position:absolute;left:57%;top:61%;width:76%;aspect-ratio:1;transform:translate(-50%,-50%) rotate(var(--r,0deg));border:2.5px solid #171611;border-radius:6px;background:var(--acid,#ceff53);display:block;padding:0;line-height:1;box-shadow:inset 0 0 0 2px #fffdf6;mix-blend-mode:multiply;font-style:normal}
+.u14Stamp svg{display:block;width:100%;height:100%}
+.u14SN{font:italic 800 25px 'Barlow Condensed','Arial Narrow',sans-serif;text-anchor:middle;fill:#171611}
+.u14SL{font:800 9.5px ui-monospace,Menlo,monospace;text-anchor:middle;fill:#171611}
+.u14Stamp.land{animation:u14Land .9s cubic-bezier(.2,.9,.3,1.2) both .3s}
+@keyframes u14Land{0%{opacity:0;transform:translate(-50%,-50%) rotate(calc(var(--r,0deg) - 25deg)) scale(2.6)}55%{opacity:1;transform:translate(-50%,-50%) rotate(var(--r,0deg)) scale(.9)}75%{transform:translate(-50%,-50%) rotate(var(--r,0deg)) scale(1.06)}100%{opacity:1;transform:translate(-50%,-50%) rotate(var(--r,0deg)) scale(1)}}
+.u14Key{margin:10px 0 0;font-size:14px;color:#5a574c}
+#log .history>details.u14Flash{animation:u14Flash 1.6s ease-out}
+@keyframes u14Flash{0%,40%{background:var(--acid,#ceff53)}100%{background:transparent}}
+.u14Done{display:block;width:100%;margin:14px 0 0;padding:10px;border:1.5px solid #171611;border-radius:6px;background:#f6f2e6;color:#171611;text-align:left;cursor:pointer;font:inherit}
+.u14Week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px}
+.u14W{position:relative;aspect-ratio:1/1.3;border:1.5px solid #171611;border-radius:3px;background:#fffdf6}
+.u14W>span{position:absolute;left:3px;top:2px;font:700 14px/1 ui-monospace,monospace}
+.u14W.today{outline:2.5px solid #171611;outline-offset:1px}
+.u14W .u14Stamp{width:78%;top:62%;left:52%}
+/* 3. time-lapse */
+.u14TlBtn{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin:6px 0 12px;border:1.5px solid #171611;border-radius:6px;background:#171611;color:var(--acid,#ceff53);font:italic 800 20px var(--title,'Barlow Condensed','Arial Narrow',sans-serif);text-transform:uppercase;letter-spacing:.02em;cursor:pointer}
+.u14TlO{background:#171611!important;color:#efeadc;overflow:auto}
+.u14TlBox{max-width:520px;margin:0 auto;padding:14px 16px 28px}
+.u14TlTop{display:flex;justify-content:space-between;align-items:center}
+.u14TlO .u14Eye{color:var(--acid,#ceff53)}
+.u14X{width:48px;height:48px;border:1.5px solid #efeadc;border-radius:50%;background:transparent;color:#efeadc;font:700 20px system-ui;cursor:pointer}
+.u14TlHead{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 8px}
+.u14TlHead b{font:italic 800 46px/1 var(--title,'Barlow Condensed','Arial Narrow',sans-serif);color:var(--acid,#ceff53)}
+.u14TlHead span{white-space:nowrap;font:700 13px ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+.u14TlBodies{display:flex;justify-content:center;gap:4px;background:#efeadc;border-radius:4px;padding:8px 0}
+.u14TlBodies canvas{width:47%;max-width:220px;height:auto}
+.u14Scrub{display:flex;gap:4px;margin:12px 0 0;overflow-x:auto}
+.u14Scrub button{flex:1 0 52px;min-height:46px;border:1.5px solid #efeadc66;border-radius:4px;background:transparent;color:#efeadc;font:700 13px ui-monospace,monospace;text-transform:uppercase;cursor:pointer}
+.u14Scrub button.past{border-color:#efeadc;background:#efeadc22}
+.u14Scrub button.on{background:var(--acid,#ceff53);border-color:var(--acid,#ceff53);color:#171611}
+.u14TlCtl{display:flex;align-items:center;gap:12px;margin:12px 0}
+.u14Play{min-width:150px;min-height:52px;border:2px solid var(--acid,#ceff53);border-radius:6px;background:var(--acid,#ceff53);color:#171611;font:italic 800 20px var(--title,'Barlow Condensed','Arial Narrow',sans-serif);text-transform:uppercase;cursor:pointer}
+.u14Play:empty{display:none}
+.u14TlFacts{margin:0;font-size:15px}
+.u14Grew>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.u14Chip{border:1.5px solid #efeadc;border-radius:999px;padding:5px 12px;font-size:15px}
+.u14Chip b{color:var(--acid,#ceff53)}
+.u14TlNote{font-size:14px;color:#c9c4b4;margin:14px 0 0}
+/* shared rows */
+.u14List{border:1.5px solid #171611;border-radius:6px;overflow:hidden;margin:12px 0}
+.u14Li{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 14px;border:0;border-top:1px solid #17161122;background:transparent;color:inherit;font:inherit;font-size:17px;text-align:left;cursor:pointer}
+.u14List .u14Li:first-child{border-top:0}
+.u14Ic{width:36px;height:36px;border-radius:50%;background:#17161112;display:grid;place-items:center;font-size:18px;flex:none}
+.u14Grow{flex:1;min-width:0}.u14Grow b{display:block;font-weight:700}.u14Grow small{display:block;color:#5a574c;font-size:14px}
+.u14Gt{font-size:22px;opacity:.6}
+.u14TlCard .u14Li{padding:8px 0;border:0}
+.u14Hint{font-size:14px;color:#5a574c;margin:10px 0 0}
+.u14Muted{color:#5a574c}
+.u14BigBtn{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;border:2px solid #171611;border-radius:6px;background:var(--acid,#ceff53);color:#171611;font:italic 800 24px var(--title,'Barlow Condensed','Arial Narrow',sans-serif);text-transform:uppercase;cursor:pointer}
+.u14Two{display:flex;gap:8px;margin-top:8px}.u14Two>*{flex:1;min-height:50px}
+.u4Li.u14Row.due{box-shadow:inset 5px 0 0 var(--acid,#ceff53)}
+/* 6. quick log */
+.u14QCard{border:2px solid #171611;border-radius:6px;background:#171611;color:#efeadc;padding:14px}
+.u14QCard .u14Eye{color:var(--acid,#ceff53)}
+.u14QCard h3{font:italic 800 30px/1 var(--title,'Barlow Condensed','Arial Narrow',sans-serif);text-transform:uppercase;margin:6px 0 12px}
+.u14QNums{display:flex;gap:10px;margin-bottom:12px}
+.u14QNums>div{flex:1;min-width:0;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;text-align:center;background:#efeadc;color:#171611;border-radius:6px;padding:6px}
+.u14QNums b{font:italic 800 32px/1 var(--title,'Barlow Condensed','Arial Narrow',sans-serif)}
+.u14QNums small{grid-column:1/-1;font:700 12px ui-monospace,monospace;text-transform:uppercase}
+.u14QNums button{height:48px;border:1.5px solid #171611;border-radius:6px;background:#fff;color:#171611;font:800 24px system-ui;cursor:pointer}
+/* 7. gym bag */
+.u14BagTop{margin-bottom:8px}
+.u14Bar{height:12px;border:1.5px solid #171611;border-radius:2px;background:#fff;margin-top:6px;overflow:hidden}
+.u14Bar i{display:block;height:100%;background:var(--acid,#ceff53);transition:width .3s}
+.u14Bag{border-top:1px solid #17161122}
+.u14BagRow{display:flex;align-items:center;border-bottom:1px solid #17161122}
+.u14Tick{flex:1;display:flex;align-items:center;gap:12px;min-height:58px;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer;padding:4px 0}
+.u14Box{width:32px;height:32px;border:2px solid #171611;border-radius:4px;display:grid;place-items:center;font:800 20px system-ui;flex:none;background:#fff}
+.u14BagRow.on .u14Box{background:var(--acid,#ceff53)}
+.u14BagRow.on b{text-decoration:line-through;opacity:.55}
+.u14BagIc{font-size:20px;width:26px;text-align:center}
+.u14Tick b{font:italic 800 20px var(--title,'Barlow Condensed','Arial Narrow',sans-serif);text-transform:uppercase}
+.u14Tick small{font-size:13px;color:#5a574c}
+.u14Del{width:48px;height:48px;border:0;background:transparent;color:#5a574c;font:400 26px system-ui;cursor:pointer}
+.u14Packed{display:flex;align-items:center;gap:14px;margin:14px 0 4px;padding:12px;border-radius:6px;background:#171611;color:#efeadc}
+.u14Packed b{font:italic 800 22px var(--title,'Barlow Condensed','Arial Narrow',sans-serif);text-transform:uppercase}
+.u14PStamp{font:italic 800 22px/1 var(--title,'Barlow Condensed','Arial Narrow',sans-serif);color:var(--acid,#ceff53);border:3px solid var(--acid,#ceff53);border-radius:4px;padding:6px 10px;transform:rotate(-8deg);font-style:normal;letter-spacing:.04em}
+.u14PStamp.land{animation:u14Pk .7s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes u14Pk{0%{opacity:0;transform:rotate(-30deg) scale(2.4)}60%{opacity:1;transform:rotate(-8deg) scale(.92)}100%{transform:rotate(-8deg) scale(1)}}
+.u14BagAdd{display:flex;gap:8px;margin-top:12px}
+.u14BagAdd input{flex:1;min-height:50px;border:1.5px solid #171611;border-radius:6px;padding:0 12px;font-size:17px;background:#fff;color:#171611}
+/* 10. buddy share */
+.u14Plan{border:1.5px solid #171611;border-radius:6px;background:#f2f9d8;padding:12px 14px;margin-bottom:10px}
+.u14Plan h3{font:italic 800 28px/1 var(--title,'Barlow Condensed','Arial Narrow',sans-serif);text-transform:uppercase;margin:4px 0 8px}
+.u14Plan ol{margin:0;padding-left:22px;font-size:16px;line-height:1.5}
+.u14Plan li span{color:#5a574c}
+.u14Tog{width:52px;height:30px;border-radius:999px;border:1.5px solid #171611;background:#fff;position:relative;flex:none}
+.u14Tog::after{content:'';position:absolute;left:3px;top:3px;width:21px;height:21px;border-radius:50%;background:#171611;transition:left .2s}
+.u14Tog.on{background:var(--acid,#ceff53)}.u14Tog.on::after{left:25px}
+.u14BigBtn.wa{background:#25d366;color:#fff;border-color:#128c4a;font-style:normal;font:800 19px system-ui;text-transform:none}
+.u14TShare{width:40px;height:40px;border:0;background:transparent;font-size:18px;cursor:pointer;margin-left:auto}
+.tplTop:has(.u14TShare) .tplDel{margin-left:0}
+.u14In{border-top:1px solid #17161122}
+.u14InRow{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #17161122}
+.u14InRow img,.u14NoPic{width:64px;height:48px;object-fit:cover;border-radius:4px;background:#e2dcc9;flex:none;filter:grayscale(1) contrast(1.1)}
+.u14InRow i{font:italic 800 22px var(--title,'Barlow Condensed','Arial Narrow',sans-serif);background:var(--acid,#ceff53);border:1.5px solid #171611;padding:0 8px;font-style:normal}
+.u14InS .sxFoot,.u14ShareS .sxFoot{flex-wrap:wrap}
+.u14InS .sxFoot>.u14BigBtn,.u14ShareS .sxFoot>.u14BigBtn,.u14InS .sxFoot>.u14Two,.u14ShareS .sxFoot>.u14Two{flex:1 0 100%;margin:0}
+</style>
+<script id="u14Ideas">
+/* ---- Formbook 2.14: ink stamp calendar, muscle time-lapse, quick log, gym bag, workout buddy share (build/ideas3/patch.py) ---- */
+/* Prefix u14, window.fbIdeas3. Uses fbUp (suggestTemplate, finishData), fbUp2 (sheet, overlay, closeOverlay, watch, ld, sv, sessionsFor),
+   fbUp3 (profile), fbUp4 (undo), fbUp8 (plan, cfgOf).
+   New keys (per person through the family swap): formbook-stamps-v1 {seen}, formbook-bag-v1 {items, day, on}. */
+(function(){
+'use strict';
+const UP=window.fbUp||{},U2=window.fbUp2||{},U3=window.fbUp3||{},U4=window.fbUp4||{};
+const $=id=>document.getElementById(id);
+const isObj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
+const prof=()=>{try{const p=typeof U3.profile==='function'?U3.profile():U3.profile;return isObj(p)?p:{};}catch(err){fbError('reading your profile',err);return {};}};
+const vi=()=>prof().lang==='vi';
+const T=(en,v)=>vi()&&v?v:en;
+const esc=s=>escapeText(String(s));
+const pad=n=>String(n).padStart(2,'0');
+const dk=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const kgTxt=k=>String(Math.round(Number(k)*100)/100);
+const hashNow=()=>{const h=location.hash.slice(1);return h===''?'today':h;};
+const LOC=()=>vi()?'vi-VN':'en-AU';
+const nameOf=id=>{const e=byId.get(id);return e?e.name:id;};
+const say=m=>{try{notice(m);}catch(err){fbError('showing a message',err);}};
+function ld(key,def,ok,what){try{return U2.ld?U2.ld(key,def,ok,what):def;}catch(err){fbError('loading '+what,err);return def;}}
+function sv(key,v,what){try{if(U2.sv)return U2.sv(key,v,what);localStorage.setItem(key,JSON.stringify(v));return true;}catch(err){fbError('saving '+what,err);return false;}}
+function sheet(id,title,body,foot,cls){return U2.sheet(id,title,body,foot,cls);}
+function closeSheet(id){const d=$(id);if(d&&d.open)d.close();}
+function goPane(p){location.hash='workout';let n=0;const t=setInterval(()=>{const b=document.querySelector('#log [data-u4pane="'+p+'"]');if(b||++n>20){clearInterval(t);if(b&&b.getAttribute('aria-selected')!=='true')b.click();}},60);}
+function afterRender(fn,test){let n=0;const t=setInterval(()=>{let ok=false;try{ok=test();}catch(err){fbError('waiting for the page',err);clearInterval(t);return;}if(ok||++n>30){clearInterval(t);if(ok)try{fn();}catch(err){fbError('finishing a quick action',err);}else say(T('That did not work. Try again from the Train tab.','Không được. Hãy thử lại ở mục Tập.'));}},60);}
+
+/* ======================= 1. Ink stamp calendar ======================= */
+const STAMPS='formbook-stamps-v1';
+let calMonth=0; /* 0 = this month, -1 = last month ... */
+const GROUP_STAMP={Chest:['CHEST','NGỰC'],Back:['BACK','LƯNG'],Legs:['LEGS','CHÂN'],Shoulders:['DELTS','VAI'],Arms:['ARMS','TAY'],Core:['CORE','BỤNG'],'Full body':['FULL','TOÀN'],Mobility:['STRETCH','GIÃN']};
+function stampLabel(h){
+ const ids=[...new Set((h.items||[]).map(d=>d&&d.id).filter(id=>byId.has(id)))];
+ if(!ids.length)return T('DONE','XONG');
+ let best=null,score=0;
+ (templates||[]).forEach(t=>{const tid=new Set(tplKnown(t.items).map(d=>d.id));if(!tid.size)return;const both=ids.filter(id=>tid.has(id)).length,s=both/new Set([...ids,...tid]).size;if(s>score){score=s;best=t;}});
+ if(best&&score>=.6){const w=best.name.trim().split(/[\s·]+/)[0]||'';if(w&&w.length<=7)return w.toUpperCase();}
+ const gs={};ids.forEach(id=>{const g=byId.get(id).group;gs[g]=(gs[g]||0)+1;});
+ const order=Object.keys(gs).sort((a,b)=>gs[b]-gs[a]);
+ if(order.length>=3)return T('FULL','TOÀN');
+ const g=GROUP_STAMP[order[0]];return g?(vi()?g[1]:g[0]):String(order[0]).toUpperCase().slice(0,7);
+}
+function stampDays(){
+ const m=new Map();
+ state.history.forEach((h,i)=>{const t=new Date(h.date);if(isNaN(t))return;const k=dk(t),sets=(h.items||[]).reduce((n,d)=>n+((d&&d.sets)||[]).length,0);
+  const v=m.get(k)||{sets:0,n:0,idx:i,big:-1,label:''};v.sets+=sets;v.n++;if(sets>v.big){v.big=sets;v.label=stampLabel(h);v.idx=i;}m.set(k,v);});
+ return m;
+}
+const tilt=k=>{let h=0;for(const c of k)h=(h*31+c.charCodeAt(0))%997;return (h%15)-7;};
+/* the stamp's words sit in an SVG so they stay stamp-sized (the 14 px minimum text rule skips SVG) */
+function stampHTML(v,k,land){const l=String(v.label);return '<i class="u14Stamp'+(land?' land':'')+'" style="--r:'+tilt(k)+'deg" aria-hidden="true"><svg viewBox="0 0 40 40"><text x="20" y="24" class="u14SN">'+v.sets+'</text><text x="20" y="35.5" class="u14SL"'+(l.length>4?' textLength="33" lengthAdjust="spacingAndGlyphs"':'')+'>'+esc(l)+'</text></svg></i>';}
+function calHTML(){
+ const m=stampDays(),now=new Date(),first=new Date(now.getFullYear(),now.getMonth()+calMonth,1),last=new Date(first.getFullYear(),first.getMonth()+1,0);
+ const today=dk(now),lead=(first.getDay()+6)%7,seen=ld(STAMPS,{},isObj,'the stamp calendar').seen||'';
+ const newest=state.history[0]?dk(new Date(state.history[0].date)):'';
+ const landKey=state.history[0]&&state.history[0].date>seen?newest:'';
+ let cells='',stamps=0,sets=0,workouts=0;
+ for(let i=0;i<lead;i++)cells+='<div class="u14C o"></div>';
+ for(let d=1;d<=last.getDate();d++){
+  const k=dk(new Date(first.getFullYear(),first.getMonth(),d)),v=m.get(k);
+  if(v){stamps++;sets+=v.sets;workouts+=v.n;}
+  const lbl=new Date(first.getFullYear(),first.getMonth(),d).toLocaleDateString(LOC(),{weekday:'short',day:'numeric',month:'short'})+(v?': '+v.n+' '+T(v.n===1?'workout':'workouts','buổi')+', '+v.sets+' '+T(v.sets===1?'set':'sets','hiệp'):'');
+  cells+=v?'<button type="button" class="u14C on'+(k===today?' today':'')+'" data-u14day="'+v.idx+'" aria-label="'+esc(lbl)+'"><span class="n">'+d+'</span>'+stampHTML(v,k,k===landKey)+'</button>'
+   :'<div class="u14C'+(k>today?' fut':'')+(k===today?' today':'')+'"><span class="n">'+d+'</span></div>';
+ }
+ const mName=first.toLocaleDateString(LOC(),{month:'long',year:'numeric'});
+ const days=vi()?['T2','T3','T4','T5','T6','T7','CN']:['M','T','W','T','F','S','S'];
+ const firstEver=state.history.length?new Date(state.history[state.history.length-1].date):now;
+ const canBack=first>new Date(firstEver.getFullYear(),firstEver.getMonth(),1);
+ return '<section class="u14Cal" id="u14Cal" data-u2="1" aria-labelledby="u14CalT"><div class="u14CalHead"><div><span class="u14Eye">'+T('Training journal','Nhật ký tập')+'</span><h2 id="u14CalT">'+esc(mName)+'</h2></div>'
+  +'<div class="u14Nav"><button type="button" data-u14cal="-1" aria-label="'+T('Previous month','Tháng trước')+'"'+(canBack?'':' disabled')+'>‹</button><button type="button" data-u14cal="1" aria-label="'+T('Next month','Tháng sau')+'"'+(calMonth<0?'':' disabled')+'>›</button></div></div>'
+  +'<p class="u14Facts"><b>'+stamps+'</b> '+T(stamps===1?'stamp':'stamps','dấu')+' · <b>'+sets+'</b> '+T(sets===1?'set':'sets','hiệp')+(workouts>stamps?' · '+workouts+' '+T('workouts','buổi'):'')+'</p>'
+  +'<div class="u14Grid">'+days.map(d=>'<span class="u14Dn">'+d+'</span>').join('')+cells+'</div>'
+  +'<p class="u14Key">'+(stamps?T('One stamp per day you trained. The number is your sets. Tap a stamp to see that workout.','Mỗi ngày tập có một con dấu. Số là số hiệp. Chạm con dấu để xem buổi tập.'):T('Finish a workout and it gets stamped here.','Hoàn thành một buổi tập để được đóng dấu ở đây.'))+'</p></section>';
+}
+function markSeen(){const h=state.history[0];if(!h)return;const v=ld(STAMPS,{},isObj,'the stamp calendar');if((v.seen||'')>=h.date)return;v.seen=h.date;sv(STAMPS,v,'the stamp calendar');}
+function drawCal(){
+ const log=$('log');if(!log)return;
+ const old=$('u14Cal'),hist=log.querySelector(':scope > .history');
+ if(!hist){if(old)old.remove();return;}
+ const html=calHTML();
+ if(old)old.outerHTML=html;else hist.insertAdjacentHTML('beforebegin',html);
+ const land=document.querySelector('#u14Cal .u14Stamp.land');
+ if(land&&log.classList.contains('u4P-hist')||land&&!log.querySelector(':scope > .u4Seg'))markSeen();
+}
+function openHistory(idx){
+ const hist=document.querySelector('#log > .history');if(!hist)return;
+ const el=hist.querySelectorAll(':scope > details')[idx];if(!el)return;
+ el.open=true;el.scrollIntoView({block:'start',behavior:'smooth'});el.classList.add('u14Flash');setTimeout(()=>el.classList.remove('u14Flash'),1600);
+}
+/* the finish sheet: this week's strip with today's stamp landing */
+function weekStrip(){
+ const m=stampDays(),now=new Date(),ws=new Date(now);ws.setHours(0,0,0,0);ws.setDate(ws.getDate()-((ws.getDay()+6)%7));
+ const today=dk(now),days=vi()?['T2','T3','T4','T5','T6','T7','CN']:['MON','TUE','WED','THU','FRI','SAT','SUN'];
+ let h='';for(let i=0;i<7;i++){const d=new Date(ws);d.setDate(d.getDate()+i);const k=dk(d),v=m.get(k);h+='<div class="u14W'+(k===today?' today':'')+'"><span>'+days[i]+'</span>'+(v?stampHTML(v,k,k===today):'')+'</div>';}
+ return h;
+}
+function decorateDone(dlg){
+ if(!dlg||!dlg.open)return;
+ const body=dlg.querySelector('.sxBody');if(!body||body.querySelector('.u14Done'))return;
+ if(Number(dlg.dataset.idx)!==0)return;
+ body.insertAdjacentHTML('beforeend','<button type="button" class="u14Done" data-u14go="cal"><span class="u14Eye">'+T('Stamped in your journal','Đã đóng dấu vào nhật ký')+' ›</span><div class="u14Week">'+weekStrip()+'</div></button>');
+ markSeen();
+}
+
+/* ======================= 3. Muscle growth time-lapse ======================= */
+const TL={months:[],i:0,play:null};
+function monthCounts(){
+ const now=new Date(),byM=new Map();
+ state.history.forEach(h=>{const t=new Date(h.date);if(isNaN(t))return;const k=t.getFullYear()*12+t.getMonth();if(!byM.has(k))byM.set(k,[]);byM.get(k).push(h.items||[]);});
+ const nowK=now.getFullYear()*12+now.getMonth();
+ const firstK=byM.size?Math.max(Math.min(...byM.keys()),nowK-11):nowK;
+ const out=[];
+ for(let k=firstK;k<=nowK;k++){
+  const y=Math.floor(k/12),mo=k%12,c=Object.fromEntries(heatRegions.map(r=>[r,0]));let sets=0,n=0;
+  (byM.get(k)||[]).forEach(items=>{n++;items.forEach(d=>{const e=byId.get(d&&d.id);if(!e||!d.sets)return;sets+=d.sets.length;e.muscles.forEach(m=>{if(m in c)c[m]+=d.sets.length;});});});
+  const days=k===nowK?now.getDate():new Date(y,mo+1,0).getDate();
+  const wk=Math.max(1,days/7),lv={};heatRegions.forEach(r=>{lv[r]=heatLevel(c[r]/wk);});
+  out.push({y,mo,c,lv,sets,n,areas:heatRegions.filter(r=>c[r]>0).length});
+ }
+ return out;
+}
+async function paintLv(cvF,cvB,lvMap){
+ const lv=heatRegions.map(r=>lvMap[r]||0),pre=heatBody==='female'?'f_':'';
+ for(const [view,cv] of [['front',cvF],['back',cvB]]){
+  if(!cv||!heatImg[pre+'base_'+view])continue;
+  try {
+   const [base,red,...masks]=await Promise.all([heatLoad(heatImg[pre+'base_'+view]),heatLoad(heatImg[pre+'red_'+view]),...[0,1,2,3,4,5].map(k=>heatLoad(heatImg[pre+'masks'+k+'_'+view]))]);
+   if(!cv.isConnected)continue;
+   const cx=cv.getContext('2d'),out=cx.createImageData(cv.width,cv.height),o=out.data;
+   for(let p=0;p<o.length;p+=4){let f=0;for(let k=0;k<6;k++){const m=masks[k];for(let ch=0;ch<3;ch++){const l=lv[k*3+ch];if(l){const v=m[p+ch]/255*l;if(v>f)f=v;}}}
+    o[p]=base[p]+(red[p]-base[p])*f;o[p+1]=base[p+1]+(red[p+1]-base[p+1])*f;o[p+2]=base[p+2]+(red[p+2]-base[p+2])*f;o[p+3]=base[p+3]+(red[p+3]-base[p+3])*f;}
+   cx.putImageData(out,0,0);
+  } catch(err){ fbError('drawing the time-lapse body ('+view+')',err); }
+ }
+}
+const mLabel=(m,o)=>new Date(m.y,m.mo,1).toLocaleDateString(LOC(),o||{month:'short'});
+const prettyM=r=>{try{return typeof pretty==='function'?pretty(r):r;}catch(err){fbError('naming a muscle',err);return r;}};
+function tlOpen(){
+ TL.months=monthCounts();TL.i=TL.months.length-1;
+ const o=U2.overlay('u14Tl','<div class="u14TlBox"><div class="u14TlTop"><span class="u14Eye">'+T('Your muscles · month by month','Cơ bắp · từng tháng')+'</span><button type="button" class="u14X" data-u14tl="close" aria-label="'+T('Close','Đóng')+'">✕</button></div>'
+  +'<div class="u14TlHead"><b id="u14TlM"></b><span id="u14TlN"></span></div>'
+  +'<div class="u14TlBodies"><canvas id="u14TlF" width="400" height="786" role="img"></canvas><canvas id="u14TlB" width="400" height="786" aria-hidden="true"></canvas></div>'
+  +'<div class="u14Scrub" id="u14Scrub">'+TL.months.map((m,i)=>'<button type="button" data-u14m="'+i+'">'+esc(mLabel(m))+'</button>').join('')+'</div>'
+  +'<div class="u14TlCtl"><button type="button" class="u14Play" data-u14tl="play">'+(TL.months.length>1?'▶ '+T('Play','Phát'):'')+'</button><p id="u14TlF2" class="u14TlFacts"></p></div>'
+  +'<div class="u14Grew" id="u14Grew"></div>'
+  +'<p class="u14TlNote">'+T('Brighter red means more sets for that muscle that month. It shows your training, not your body size.','Màu đỏ càng đậm là tháng đó tập cơ đó càng nhiều hiệp. Đây là mức tập luyện, không phải kích thước cơ thể.')+'</p></div>','u14TlO');
+ if(!o)return;
+ tlDraw();
+ if(TL.months.length>1)setTimeout(()=>{if($('u14Tl'))tlPlay(true);},500);
+}
+function tlDraw(){
+ const m=TL.months[TL.i];if(!m)return;
+ const n=$('u14TlM');if(!n)return;
+ n.textContent=mLabel(m,{month:'long',year:'numeric'}).toUpperCase();
+ $('u14TlN').textContent=T('Month','Tháng')+' '+(TL.i+1)+' '+T('of','/')+' '+TL.months.length;
+ $('u14TlF').setAttribute('aria-label',mLabel(m,{month:'long'})+': '+(m.areas?heatRegions.filter(r=>m.c[r]>0).map(prettyM).join(', '):T('nothing trained','chưa tập')));
+ $('u14TlF2').innerHTML='<b>'+m.sets+'</b> '+T('sets','hiệp')+' · <b>'+m.areas+'</b> '+T('of 16 areas','/16 vùng cơ');
+ document.querySelectorAll('#u14Scrub [data-u14m]').forEach(b=>{const i=Number(b.dataset.u14m);b.classList.toggle('on',i===TL.i);b.classList.toggle('past',i<TL.i);});
+ const f=TL.months[0],grew=heatRegions.map(r=>[r,m.c[r]-(TL.i>0?f.c[r]:0)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,3);
+ $('u14Grew').innerHTML=grew.length?'<span class="u14Eye">'+(TL.i>0?T('Grew most since','Tăng nhiều nhất từ')+' '+esc(mLabel(f,{month:'long'})):T('Trained most','Tập nhiều nhất'))+'</span><div>'+grew.map(([r,d])=>'<span class="u14Chip">'+esc(prettyM(r))+' <b>'+(TL.i>0?'+':'')+d+'</b></span>').join('')+'</div>':'';
+ paintLv($('u14TlF'),$('u14TlB'),m.lv);
+}
+function tlPlay(on){
+ clearInterval(TL.play);TL.play=null;
+ const b=document.querySelector('#u14Tl [data-u14tl="play"]');
+ if(on){if(TL.i>=TL.months.length-1)TL.i=0;tlDraw();TL.play=setInterval(()=>{if(!$('u14Tl')){clearInterval(TL.play);TL.play=null;return;}if(TL.i>=TL.months.length-1){tlPlay(false);return;}TL.i++;tlDraw();},1300);}
+ if(b&&TL.months.length>1)b.textContent=on?'❚❚ '+T('Pause','Dừng'):'▶ '+T('Play again','Phát lại');
+}
+function tlClose(){tlPlay(false);U2.closeOverlay('u14Tl');}
+function tlButtons(){
+ const wk=document.querySelector('#log > .week');
+ if(wk&&!wk.querySelector('.u14TlBtn')){const h=wk.querySelector('.weekHead');(h||wk).insertAdjacentHTML(h?'afterend':'afterbegin','<button type="button" class="u14TlBtn" data-u14tl="open">▶ '+T('Watch your muscles month by month','Xem cơ bắp qua từng tháng')+'</button>');}
+}
+function tlCard(){
+ const n=monthCounts().filter(m=>m.n).length;
+ return '<div class="panel u14TlCard" id="u14TlCard" data-u2="1" data-u4p="records"><div class="pTitle"><h3>'+T('Muscle time-lapse','Cơ bắp theo tháng')+'</h3></div><button type="button" class="u14Li" data-u14tl="open"><span class="u14Ic">▶</span><span class="u14Grow"><b>'+T('Watch your months','Xem các tháng')+'</b><small>'+n+' '+T(n===1?'month of training':'months of training','tháng tập luyện')+'</small></span><span class="u14Gt">›</span></button></div>';
+}
+
+/* ======================= 6. Quick log ======================= */
+function planSets(id){try{const s=window.fbUp8;return s&&s.cfgOf?Math.max(1,s.cfgOf(id).sets||3):3;}catch(err){fbError('reading planned sets',err);return 3;}}
+function planReps(id){try{const s=window.fbUp8,p=s&&s.plan?s.plan():null,x=p&&p.ex&&p.ex[id];return x&&x.reps?parseInt(String(x.reps),10)||0:0;}catch(err){fbError('reading planned reps',err);return 0;}}
+function lastSess(id){try{const s=U2.sessionsFor?U2.sessionsFor(id):[];return s[s.length-1]||null;}catch(err){fbError('reading last time for '+id,err);return null;}}
+function nextSet(){
+ let d=null,fromTpl=null;
+ if(state.draft.length){d=state.draft.find(x=>x.sets.length<planSets(x.id))||(lastLogged&&state.draft.includes(lastLogged)?lastLogged:state.draft[state.draft.length-1]);}
+ else{let nx=null;try{nx=UP.suggestTemplate?UP.suggestTemplate():null;}catch(err){fbError('finding the next workout',err);}
+  if(nx&&nx.list&&nx.list.length){fromTpl=nx;d={id:nx.list[0].id,sets:[]};}}
+ if(!d||!byId.has(d.id))return null;
+ const e=byId.get(d.id),prev=d.sets[d.sets.length-1],ls=lastSess(d.id),l0=ls&&ls.sets&&ls.sets[Math.min(d.sets.length,ls.sets.length-1)];
+ const amount=Number(prev&&prev.amount)||Number(l0&&l0.amount)||planReps(d.id)||(e.timed?30:10);
+ const kg=e.timed?0:(Number(prev&&prev.kg)||Number(l0&&l0.kg)||0);
+ return {id:d.id,amount,kg,timed:!!e.timed,no:d.sets.length+1,of:Math.max(planSets(d.id),d.sets.length+1),tpl:fromTpl};
+}
+const QS={n:null};
+function quickSheet(focusSet){
+ QS.n=nextSet();const n=QS.n;
+ const card=n?'<div class="u14QCard"><span class="u14Eye">'+(n.tpl?T('Start','Bắt đầu')+' '+esc(n.tpl.name)+' · ':'')+T('Set','Hiệp')+' '+n.no+' '+T('of','/')+' '+n.of+'</span><h3>'+esc(nameOf(n.id))+'</h3>'
+  +'<div class="u14QNums"><div><button type="button" data-u14q="a-" aria-label="'+T('Fewer','Bớt')+'">−</button><b id="u14QA">'+n.amount+'</b><button type="button" data-u14q="a+" aria-label="'+T('More','Thêm')+'">+</button><small>'+(n.timed?T('seconds','giây'):T('reps','lần'))+'</small></div>'
+  +(n.timed?'':'<div><button type="button" data-u14q="k-" aria-label="'+T('Less weight','Bớt tạ')+'">−</button><b id="u14QK">'+kgTxt(n.kg)+'</b><button type="button" data-u14q="k+" aria-label="'+T('More weight','Thêm tạ')+'">+</button><small>kg</small></div>')+'</div>'
+  +'<button type="button" class="u14BigBtn" data-u14q="log">✓ '+T('Log it','Ghi lại')+'</button></div>'
+  :'<p class="u14Muted">'+T('Pick exercises for a workout first, then quick log fills in your next set.','Hãy chọn bài tập trước, rồi ghi nhanh sẽ điền sẵn hiệp tiếp theo.')+'</p>';
+ const row=(k,ic,b,s)=>'<button type="button" class="u14Li" data-u14q="'+k+'"><span class="u14Ic">'+ic+'</span><span class="u14Grow"><b>'+b+'</b><small>'+s+'</small></span><span class="u14Gt">›</span></button>';
+ const restS=rest&&rest.sec?rest.sec:90;
+ sheet('u14Quick','⚡ '+T('Quick log','Ghi nhanh'),card+'<div class="u14List">'
+  +row('meal','🍜',T('Log a meal','Ghi bữa ăn'),T('Opens food search','Mở tìm món ăn'))
+  +row('rest','⏱',T('Start rest timer','Bấm giờ nghỉ'),Math.floor(restS/60)+':'+pad(restS%60))
+  +row('weigh','⚖',T('Weigh in','Cân'),T('Today’s weight','Cân nặng hôm nay'))+'</div>'
+  +'<p class="u14Hint">'+T('On Android, press and hold the Formbook icon on your home screen for these shortcuts.','Trên Android, nhấn giữ biểu tượng Formbook ở màn hình chính để mở nhanh.')+'</p>','','u14QuickS');
+ if(focusSet){const b=document.querySelector('#u14Quick [data-u14q="log"]');if(b)b.focus();}
+}
+function quickLog(){
+ const n=QS.n;if(!n)return;closeSheet('u14Quick');
+ if(n.tpl&&!state.draft.length){location.hash='workout';tplLoad(n.tpl.list,n.tpl.name);}
+ if(!state.draft.some(d=>d.id===n.id)){state.draft.push({id:n.id,sets:[]});persist();}
+ const want=state.draft.find(d=>d.id===n.id),had=want.sets.length;
+ location.hash='workout';
+ afterRender(()=>{const f=document.querySelector('#log form.setform[data-id="'+CSS.escape(n.id)+'"]')||document.querySelector('#log form[data-id="'+CSS.escape(n.id)+'"]');
+  f.elements.amount.value=String(n.amount);if(f.elements.kg)f.elements.kg.value=String(n.kg);f.requestSubmit();
+  setTimeout(()=>{if(want.sets.length===had)say(T('That set was not logged. Check the numbers on the Train tab.','Chưa ghi được hiệp. Hãy xem lại số ở mục Tập.'));},200);},
+  ()=>hashNow()==='workout'&&!!document.querySelector('#log form[data-id="'+CSS.escape(n.id)+'"]'));
+}
+function quickAction(k){
+ if(k==='meal'){closeSheet('u14Quick');location.hash='food';afterRender(()=>$('fFab').click(),()=>hashNow()==='food'&&!!$('fFab'));return;}
+ if(k==='rest'){closeSheet('u14Quick');if(!rest.sec){rest.sec=90;restSave();}restStart();say(T('Rest timer started','Đã bắt đầu giờ nghỉ'));return;}
+ if(k==='weigh'){closeSheet('u14Quick');location.hash='body';afterRender(()=>{const b=document.querySelector('#bodylog [data-u4pane="weight"]');if(b&&b.getAttribute('aria-selected')!=='true')b.click();const i=$('upWKg');if(i){i.scrollIntoView({block:'center'});i.focus({preventScroll:true});}},()=>hashNow()==='body'&&!!$('upWKg'));return;}
+ const n=QS.n;if(!n)return;
+ if(k==='a-'||k==='a+'){n.amount=Math.max(1,n.amount+(k==='a+'?1:-1)*(n.timed?5:1));$('u14QA').textContent=n.amount;return;}
+ if(k==='k-'||k==='k+'){n.kg=Math.max(0,Math.round((n.kg+(k==='k+'?2.5:-2.5))*100)/100);$('u14QK').textContent=kgTxt(n.kg);return;}
+ if(k==='log')quickLog();
+}
+
+/* ======================= 7. Gym bag checklist ======================= */
+const BAG='formbook-bag-v1';
+const BAG_DEF=[['shoes','👟','Shoes','Giày',0],['bottle','🥤','Water bottle','Bình nước',0],['towel','🧺','Towel','Khăn',0],['phones','🎧','Headphones','Tai nghe',0],['lock','🔒','Locker lock','Khoá tủ',0],['belt','🏋','Lifting belt','Đai lưng',1],['snack','🍌','Snack for after','Đồ ăn nhẹ sau tập',0]];
+const bagOk=v=>isObj(v)&&(v.items===undefined||Array.isArray(v.items)&&v.items.every(x=>isObj(x)&&typeof x.id==='string'))&&(v.on===undefined||Array.isArray(v.on));
+function bag(){
+ const v=ld(BAG,{},bagOk,'the gym bag');
+ const items=Array.isArray(v.items)?v.items:BAG_DEF.map(([id,ic,,,legs])=>({id,ic,legs:!!legs}));
+ const today=dk(new Date());
+ return {items,day:today,on:v.day===today&&Array.isArray(v.on)?v.on:[]};
+}
+const bagName=x=>{const d=BAG_DEF.find(b=>b[0]===x.id);return x.n||(d?T(d[2],d[3]):x.id);};
+function nextIsLegs(){
+ let list=state.draft;
+ if(!list.length){try{const nx=UP.suggestTemplate?UP.suggestTemplate():null;list=nx&&nx.list||[];}catch(err){fbError('finding the next workout',err);list=[];}}
+ return list.some(d=>{const e=byId.get(d&&d.id);return e&&e.group==='Legs';});
+}
+function bagToday(){const b=bag(),legs=nextIsLegs();const items=b.items.filter(x=>!x.legs||legs);return {b,legs,items,done:items.filter(x=>b.on.includes(x.id)).length};}
+function isTrainDay(){const p=prof();if(!Array.isArray(p.days)||!p.days.length)return true;return p.days.includes((new Date().getDay()+6)%7)||state.draft.length>0;}
+function bagSheet(){
+ const t=bagToday(),all=t.items.length&&t.done===t.items.length;
+ const body='<div class="u14BagTop"><span class="u14Eye">'+(t.legs?T('Leg day','Ngày tập chân'):T('Today','Hôm nay'))+' · '+t.done+' / '+t.items.length+'</span><div class="u14Bar"><i style="width:'+(t.items.length?t.done/t.items.length*100:0)+'%"></i></div></div>'
+  +'<div class="u14Bag">'+t.items.map(x=>{const on=t.b.on.includes(x.id);return '<div class="u14BagRow'+(on?' on':'')+'"><button type="button" class="u14Tick" data-u14bag="'+esc(x.id)+'" aria-pressed="'+on+'"><span class="u14Box" aria-hidden="true">'+(on?'✓':'')+'</span><span class="u14BagIc" aria-hidden="true">'+esc(x.ic||'•')+'</span><b>'+esc(bagName(x))+'</b>'+(x.legs?'<small>'+T('leg days','ngày chân')+'</small>':'')+'</button><button type="button" class="u14Del" data-u14bagdel="'+esc(x.id)+'" aria-label="'+T('Remove','Xoá')+' '+esc(bagName(x))+'">×</button></div>';}).join('')+'</div>'
+  +(all?'<div class="u14Packed"><i class="u14PStamp">'+T('PACKED','ĐỦ ĐỒ')+'</i><b>'+T('All set. Go train.','Xong rồi. Đi tập thôi.')+'</b></div>':'')
+  +'<form class="u14BagAdd" id="u14BagAdd"><input id="u14BagIn" maxlength="30" autocomplete="off" placeholder="'+T('Add an item, e.g. goggles','Thêm đồ, ví dụ kính bơi')+'" aria-label="'+T('New item','Đồ mới')+'"><button type="submit" class="minor">+ '+T('Add','Thêm')+'</button></form>'
+  +'<p class="u14Hint">'+T('Ticks reset each day. The lifting belt only shows on leg days.','Dấu tick tự xoá mỗi ngày. Đai lưng chỉ hiện vào ngày tập chân.')+'</p>';
+ sheet('u14Bag','🎒 '+T('Gym bag','Túi đồ tập'),body,'<button type="button" class="cta" data-u2close="1">'+T('Done','Xong')+'</button>','u14BagS');
+}
+function bagSave(b){return sv(BAG,{items:b.items,day:b.day,on:b.on},'the gym bag');}
+function bagTick(id){const b=bag();b.on=b.on.includes(id)?b.on.filter(x=>x!==id):[...b.on,id];bagSave(b);bagSheet();refreshToday();
+ const t=bagToday();if(t.items.length&&t.done===t.items.length){const s=document.querySelector('#u14Bag .u14PStamp');if(s)s.classList.add('land');}}
+function bagDel(id){const b=bag(),i=b.items.findIndex(x=>x.id===id);if(i<0)return;const was=b.items[i],nm=bagName(was);b.items.splice(i,1);b.on=b.on.filter(x=>x!==id);bagSave(b);bagSheet();refreshToday();
+ if(U4.undo)U4.undo(T('Removed','Đã xoá')+' '+nm,()=>{const c=bag();if(c.items.some(x=>x.id===id))return;c.items.splice(Math.min(i,c.items.length),0,was);bagSave(c);if($('u14Bag')&&$('u14Bag').open)bagSheet();refreshToday();});}
+function bagAdd(name){name=name.trim().slice(0,30);if(!name)return;const b=bag();b.items.push({id:'c'+Date.now().toString(36),ic:'•',n:name});bagSave(b);bagSheet();refreshToday();const i=$('u14BagIn');if(i)i.focus();}
+
+/* ======================= 10. Workout buddy share ======================= */
+const SITE='https://teel89.github.io/Formbook/';
+function siteBase(){try{if(/^https:$/.test(location.protocol)&&/\.github\.io$/.test(location.hostname))return location.origin+location.pathname;}catch(err){fbError('reading this page address',err);}return SITE;}
+function b64url(s){const bytes=new TextEncoder().encode(s);let bin='';bytes.forEach(b=>{bin+=String.fromCharCode(b);});return btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+function unb64url(s){const bin=atob(s.replace(/-/g,'+').replace(/_/g,'/'));return new TextDecoder().decode(Uint8Array.from(bin,c=>c.charCodeAt(0)));}
+const SH={src:null,kg:false};
+function shareItems(src){
+ /* src: 'draft' or 'tpl:i'. Each item: [id, sets, reps, kg] */
+ let list=[],name='';
+ if(src==='draft'){list=state.draft.filter(d=>byId.has(d.id));try{name=typeof tplGuessName==='function'?tplGuessName(list):'';}catch(err){fbError('naming the workout to share',err);}}
+ else if(src.startsWith('tpl:')){const t=templates[Number(src.slice(4))];if(t){list=tplKnown(t.items);name=t.name;}}
+ const x=list.slice(0,20).map(d=>{const ls=lastSess(d.id),prev=(d.sets&&d.sets.length?d.sets:ls&&ls.sets)||[],top=prev.reduce((b,s)=>Number(s.kg)>Number(b.kg||0)?s:b,prev[0]||{});
+  const sets=Math.max(Array.isArray(d.sets)?d.sets.length:Number(d.sets)||0,planSets(d.id)),reps=Number(top.amount)||planReps(d.id)||(byId.get(d.id).timed?30:10);
+  return [d.id,sets,reps,Number(top.kg)||0];});
+ return {name:name||T('Workout','Buổi tập'),x};
+}
+function shareLink(p,withKg){const from=(prof().name||'').trim().split(/\s+/)[0]||'';const o={v:1,n:p.name.slice(0,40),f:from.slice(0,20),x:p.x.map(r=>withKg&&r[3]?r:r.slice(0,3))};return siteBase()+'?plan='+b64url(JSON.stringify(o));}
+function shareText(p,url){const from=(prof().name||'').trim().split(/\s+/)[0];return T('Want to train together? Here’s my plan: ','Tập cùng không? Đây là giáo án của mình: ')+p.name+' ('+p.x.length+' '+T(p.x.length===1?'exercise':'exercises','bài')+')'+(from?' – '+from:'')+'\n'+url;}
+function shareSheet(src){
+ SH.src=src;const p=shareItems(src);if(!p.x.length){say(T('Add exercises first','Hãy thêm bài tập trước'));return;}
+ const body='<div class="u14Plan"><span class="u14Eye">Formbook · '+T('plan','giáo án')+'</span><h3>'+esc(p.name)+'</h3><ol>'+p.x.map(r=>'<li>'+esc(nameOf(r[0]))+' <span>'+r[1]+' × '+r[2]+(byId.get(r[0]).timed?' s':'')+(SH.kg&&r[3]?' · '+kgTxt(r[3])+' kg':'')+'</span></li>').join('')+'</ol></div>'
+  +'<button type="button" class="u14Li" data-u14sh="kg" aria-pressed="'+SH.kg+'"><span class="u14Grow"><b>'+T('Include my weights','Gửi kèm mức tạ của mình')+'</b><small>'+T('Off: your friend uses their own weights','Tắt: bạn sẽ dùng mức tạ của họ')+'</small></span><span class="u14Tog'+(SH.kg?' on':'')+'" aria-hidden="true"></span></button>'
+  +'<p class="u14Hint">'+T('The link opens this plan in your friend’s Formbook. They can start it or save it. Nothing else of yours is sent.','Đường link mở giáo án này trong Formbook của bạn bè. Họ có thể bắt đầu hoặc lưu lại. Không gửi gì khác của bạn.')+'</p>';
+ const foot='<button type="button" class="u14BigBtn wa" data-u14sh="wa">'+T('Send on WhatsApp','Gửi qua WhatsApp')+'</button><div class="u14Two">'+(navigator.share?'<button type="button" class="minor" data-u14sh="more">↗ '+T('Other apps','Ứng dụng khác')+'</button>':'')+'<button type="button" class="minor" data-u14sh="copy">🔗 '+T('Copy link','Chép link')+'</button></div>';
+ sheet('u14Share','🤝 '+T('Train together','Tập cùng nhau'),body,foot,'u14ShareS');
+}
+async function shareGo(how){
+ const p=shareItems(SH.src),url=shareLink(p,SH.kg),text=shareText(p,url);
+ if(how==='wa'){const w=window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener');if(!w)location.href='https://wa.me/?text='+encodeURIComponent(text);closeSheet('u14Share');return;}
+ if(how==='more'){try{await navigator.share({title:p.name,text:text.split('\n')[0],url});closeSheet('u14Share');}catch(err){if(err&&err.name==='AbortError')return;/* AbortError expected: the person closed the share menu */fbError('sharing the workout plan',err);say(T('Sharing did not work. Use Copy link instead.','Không chia sẻ được. Hãy dùng Chép link.'));}return;}
+ if(how==='copy'){try{await navigator.clipboard.writeText(text);say(T('Link copied. Paste it in a chat.','Đã chép link. Dán vào tin nhắn.'));}catch(err){fbError('copying the plan link',err);const i=document.createElement('textarea');i.value=text;document.body.appendChild(i);i.select();let ok=false;try{ok=document.execCommand('copy');}catch(e2){fbError('copying the plan link (fallback)',e2);}i.remove();say(ok?T('Link copied','Đã chép link'):T('Could not copy. The error is in the log.','Không chép được. Lỗi đã được ghi lại.'));}}
+}
+/* opening a friend's link */
+let incoming=null;
+function readIncoming(){
+ let q=null;try{q=new URLSearchParams(location.search).get('plan');}catch(err){fbError('reading the link',err);return null;}
+ if(!q)return null;
+ try{
+  const o=JSON.parse(unb64url(q));
+  if(!isObj(o)||o.v!==1||!Array.isArray(o.x))throw new Error('not a Formbook plan');
+  const x=o.x.filter(r=>Array.isArray(r)&&typeof r[0]==='string').map(r=>[r[0],Math.min(10,Math.max(1,Math.round(Number(r[1])||3))),Math.min(100,Math.max(1,Math.round(Number(r[2])||10))),Math.max(0,Number(r[3])||0)]);
+  const known=x.filter(r=>byId.has(r[0]));
+  return {name:String(o.n||'Workout').slice(0,40),from:String(o.f||'').slice(0,20),x:known,unknown:x.length-known.length};
+ } catch(err){ fbError('opening a shared workout link',err); say(T('That workout link is damaged. Ask your friend to send it again.','Link buổi tập bị lỗi. Nhờ bạn gửi lại.')); return null; }
+}
+function clearLink(){try{const u=new URL(location.href);u.searchParams.delete('plan');u.searchParams.delete('quick');history.replaceState(null,'',u.pathname+u.search+u.hash);}catch(err){fbError('tidying the page address',err);}}
+function incomingSheet(){
+ const p=incoming;if(!p)return;
+ const title=p.from?T(p.name+' with '+p.from,p.name+' cùng '+p.from):p.name;
+ const body='<p class="u14Muted">'+(p.from?esc(T(p.from+' sent you a workout.',p.from+' gửi cho bạn một buổi tập.')):T('Someone sent you a workout.','Có người gửi cho bạn một buổi tập.'))+' '+p.x.length+' '+T(p.x.length===1?'exercise':'exercises','bài')+'.</p>'
+  +'<div class="u14In">'+p.x.map((r,i)=>{const e=byId.get(r[0]);return '<div class="u14InRow">'+(e.images&&e.images[0]?'<img src="'+e.images[0]+'" alt="">':'<span class="u14NoPic"></span>')+'<span class="u14Grow"><b>'+esc(e.name)+'</b><small>'+r[1]+' × '+r[2]+(e.timed?' s':'')+' · '+(r[3]?kgTxt(r[3])+' kg ('+esc(p.from||T('theirs','của họ'))+')':T('your weights from last time','mức tạ lần trước của bạn'))+'</small></span><i>'+(i+1)+'</i></div>';}).join('')+'</div>'
+  +(p.unknown?'<p class="u14Hint">'+p.unknown+' '+T('exercise(s) need a newer Formbook and were left out.','bài cần bản Formbook mới hơn nên đã bỏ qua.')+'</p>':'')
+  +'<p class="u14Hint">'+T('Your numbers stay on your phone. Nobody sees anyone else’s weights.','Số liệu của bạn chỉ ở trên điện thoại của bạn.')+'</p>';
+ const foot='<button type="button" class="u14BigBtn" data-u14in="start">▶ '+T('Start this workout','Bắt đầu buổi tập này')+'</button><div class="u14Two"><button type="button" class="minor" data-u14in="save">'+T('Save as template','Lưu làm mẫu')+'</button><button type="button" class="minor" data-u2close="1">'+T('Not now','Để sau')+'</button></div>';
+ sheet('u14In',esc(title),body,foot,'u14InS');
+}
+function incomingPlan(p){try{const s=window.fbUp8,pl=s&&s.plan?s.plan():null;if(!pl||!isObj(pl.ex))return;p.x.forEach(r=>{pl.ex[r[0]]=Object.assign({},pl.ex[r[0]],{sets:r[1],reps:String(r[2])});});localStorage.setItem('formbook-plan-v1',JSON.stringify(pl));}catch(err){fbError('saving the shared plan sets and reps',err);}}
+function incomingAct(k){
+ const p=incoming;if(!p)return;
+ const items=p.x.map(r=>({id:r[0],sets:r[1]})),name=p.from?p.name+' · '+p.from:p.name;
+ if(k==='start'){closeSheet('u14In');incomingPlan(p);location.hash='workout';setTimeout(()=>{try{tplLoad(items,name);}catch(err){fbError('starting the shared workout',err);}},60);incoming=null;return;}
+ if(k==='save'){
+  const t=templates.find(x=>x.name===name);
+  if(t)t.items=items;else templates.push({id:'sh'+Date.now().toString(36),name,items,made:new Date().toISOString()});
+  incomingPlan(p);if(tplSave())say(T('Saved to your templates','Đã lưu vào mẫu'));closeSheet('u14In');incoming=null;if(hashNow()==='workout'&&typeof renderLog==='function')renderLog();
+ }
+}
+
+/* ======================= glue ======================= */
+function todayRows(){
+ const list=document.querySelector('#today > .u4Top .u4List');if(!list)return;
+ list.querySelectorAll('.u14Row').forEach(n=>n.remove());
+ const t=bagToday(),train=isTrainDay(),all=t.items.length&&t.done===t.items.length;
+ const bagSub=all?'✓ '+T('Packed for today','Đã đủ đồ hôm nay'):train?t.done+' '+T('of','/')+' '+t.items.length+' '+T('packed','đã xếp')+(t.legs?' · '+T('leg day','ngày chân'):''):T('What to pack','Cần mang gì');
+ const h='<button type="button" class="u4Li u14Row" data-u14open="quick"><span class="u4Ic">⚡</span><span class="u4Grow"><b>'+T('Quick log','Ghi nhanh')+'</b><small>'+T('Next set, meal, rest timer, weigh-in','Hiệp tiếp, bữa ăn, giờ nghỉ, cân')+'</small></span><span class="u4Gt">›</span></button>'
+  +'<button type="button" class="u4Li u14Row'+(train&&!all?' due':'')+'" data-u14open="bag"><span class="u4Ic">🎒</span><span class="u4Grow"><b>'+T('Gym bag','Túi đồ tập')+'</b><small>'+bagSub+'</small></span><span class="u4Gt">›</span></button>';
+ list.insertAdjacentHTML('afterbegin',h);
+}
+function refreshToday(){try{todayRows();}catch(err){fbError('updating the Today rows',err);}}
+function drawLog(){
+ drawCal();tlButtons();
+ const log=$('log');if(!log)return;
+ const acts=state.draft.length?[...log.querySelectorAll('.actions')].find(a=>!a.closest('.history')&&!a.closest('.tpls')&&!a.closest('form')&&a.querySelector('a[href="#library"],#finish')):null;
+ if(acts&&!acts.querySelector('.u14ShareBtn'))acts.insertAdjacentHTML('beforeend','<button type="button" class="minor u14ShareBtn" data-u14share="draft">🤝 '+T('Share with a friend','Gửi cho bạn tập')+'</button>');
+ log.querySelectorAll('.tplCard').forEach(c=>{if(c.querySelector('.u14TShare'))return;const del=c.querySelector('[data-tpl-del]');if(!del)return;c.querySelector('.tplTop').insertAdjacentHTML('beforeend','<button type="button" class="u14TShare" data-u14share="tpl:'+del.dataset.tplDel+'" aria-label="'+T('Share','Chia sẻ')+'">🤝</button>');});
+}
+function drawProg(){
+ const el=$('bodylog');if(!el||!el.children.length)return;
+ const old=$('u14TlCard');if(old)old.remove();
+ const rec=$('u3Rec');if(!rec||!state.history.length)return;
+ rec.insertAdjacentHTML('beforebegin',tlCard());
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest&&ev.target.closest('[data-u14cal],[data-u14day],[data-u14go],[data-u14tl],[data-u14m],[data-u14open],[data-u14q],[data-u14bag],[data-u14bagdel],[data-u14share],[data-u14sh],[data-u14in]');if(!b)return;
+ try {
+  if(b.dataset.u14cal){calMonth=Math.min(0,calMonth+Number(b.dataset.u14cal));drawCal();return;}
+  if(b.dataset.u14day){openHistory(Number(b.dataset.u14day));return;}
+  if(b.dataset.u14go==='cal'){const d=$('upDoneDlg');if(d&&d.open)d.close();calMonth=0;goPane('hist');setTimeout(()=>{const c=$('u14Cal');if(c)c.scrollIntoView({block:'start',behavior:'smooth'});},300);return;}
+  if(b.dataset.u14tl==='open'){tlOpen();return;}
+  if(b.dataset.u14tl==='close'){tlClose();return;}
+  if(b.dataset.u14tl==='play'){tlPlay(!TL.play);return;}
+  if(b.dataset.u14m){tlPlay(false);TL.i=Number(b.dataset.u14m);tlDraw();const p=document.querySelector('#u14Tl [data-u14tl="play"]');if(p&&TL.months.length>1)p.textContent='▶ '+T('Play','Phát');return;}
+  if(b.dataset.u14open==='quick'){quickSheet();return;}
+  if(b.dataset.u14open==='bag'){bagSheet();return;}
+  if(b.dataset.u14q){quickAction(b.dataset.u14q);return;}
+  if(b.dataset.u14bag){bagTick(b.dataset.u14bag);return;}
+  if(b.dataset.u14bagdel){bagDel(b.dataset.u14bagdel);return;}
+  if(b.dataset.u14share){ev.preventDefault();shareSheet(b.dataset.u14share);return;}
+  if(b.dataset.u14sh==='kg'){SH.kg=!SH.kg;shareSheet(SH.src);return;}
+  if(b.dataset.u14sh){shareGo(b.dataset.u14sh);return;}
+  if(b.dataset.u14in){incomingAct(b.dataset.u14in);return;}
+ } catch(err){ fbError('using the stamp calendar, time-lapse, quick log, gym bag or share',err); say(T('Something went wrong. The error is in the log.','Có lỗi. Lỗi đã được ghi lại.')); }
+});
+document.addEventListener('submit',ev=>{
+ if(!ev.target||ev.target.id!=='u14BagAdd')return;
+ ev.preventDefault();
+ try { bagAdd($('u14BagIn').value); } catch(err){ fbError('adding to the gym bag',err); }
+});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&$('u14Tl'))try{tlClose();}catch(err){fbError('closing the time-lapse',err);}});
+
+function start(){
+ if(U2.watch){U2.watch('log',drawLog);U2.watch('today',refreshToday);U2.watch('bodylog',drawProg);}
+ else fbError('starting 2.14',new Error('fbUp2.watch is missing'));
+ window.addEventListener('hashchange',()=>{try{if(hashNow()==='workout')drawLog();if(hashNow()==='today')refreshToday();if(hashNow()==='body')drawProg();}catch(err){fbError('redrawing 2.14 parts',err);}});
+ /* the finish sheet */
+ new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.id==='upDoneDlg'){
+  const run=()=>{try{decorateDone(n);}catch(err){fbError('stamping the finish sheet',err);}};
+  new MutationObserver(run).observe(n,{childList:true,attributes:true,attributeFilter:['open']});setTimeout(run,0);}}))).observe(document.body,{childList:true});
+ const dd=$('upDoneDlg');if(dd)new MutationObserver(()=>{try{decorateDone(dd);}catch(err){fbError('stamping the finish sheet',err);}}).observe(dd,{childList:true,attributes:true,attributeFilter:['open']});
+ /* links: ?plan= from a friend, ?quick= from a home-screen shortcut */
+ let quick=null;try{quick=new URLSearchParams(location.search).get('quick');}catch(err){fbError('reading the shortcut',err);}
+ incoming=readIncoming();
+ if(incoming||quick)clearLink();
+ if(incoming&&incoming.x.length)setTimeout(()=>{try{incomingSheet();}catch(err){fbError('showing the shared workout',err);}},700);
+ if(quick)setTimeout(()=>{try{if(quick==='set')quickSheet(true);else if(['meal','rest','weigh'].includes(quick)){QS.n=null;quickAction(quick);}}catch(err){fbError('opening the shortcut '+quick,err);}},700);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+window.fbIdeas3={stampDays,stampLabel,calHTML,monthCounts,tlOpen,nextSet,quickSheet,bag,bagToday,shareItems,shareLink,readIncoming,b64url,unb64url,setIncoming:p=>{incoming=p;},incomingSheet};
+})();
+/* ---- end of Formbook 2.14 ---- */
 </script>
 </body></html>
