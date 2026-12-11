@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.10.261210', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.11.261210', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -8069,4 +8069,21 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 /* ---- end of desk breaks, supplements and report cards ---- */
 </script>
+<style id="u11Footer">
+/* Formbook 2.11 footer: tidy on every width, roomy on phones */
+footer{flex-wrap:wrap;gap:10px 22px}
+footer b{white-space:nowrap;margin-right:auto}
+footer b i{margin-left:4px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:640px){
+ footer{flex-direction:column;align-items:stretch;gap:0;padding:28px 0 18px}
+ footer b{margin:0 0 14px;font-size:22px;line-height:1.1}
+ footer b i{font-size:14px;color:var(--muted)}
+ footer a{justify-content:space-between;gap:12px;min-height:52px;padding:6px 2px;border-top:1px solid var(--line);
+  color:var(--ink);font-size:16px;text-decoration:none;-webkit-tap-highlight-color:transparent}
+ footer a:last-child{border-bottom:1px solid var(--line)}
+ footer a::after{content:"\203A";font-size:24px;line-height:1;color:var(--muted);flex:none}
+ footer a:active{background:rgba(127,127,127,.12)}
+}
+</style>
 </body></html>
