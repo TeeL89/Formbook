@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.11.261210', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.12.261211', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -8086,4 +8086,57 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
  footer a:active{background:rgba(127,127,127,.12)}
 }
 </style>
+<style id="u12About">
+/* Formbook 2.12: footer off the main pages (kept in the page, hidden, so its links still work for About) */
+main footer{display:none!important}
+.abList{margin-top:14px;border:1.5px solid var(--ink);border-radius:6px}
+#abAbout .abBrand{display:flex;align-items:baseline;gap:8px;margin:4px 0 2px}
+#abAbout .abBrand b{font-family:var(--title);font-size:30px;letter-spacing:.5px;color:var(--ink)}
+#abAbout .abBrand i{font-style:normal;font-size:16px;color:var(--muted)}
+#abAbout .abVer{margin:0 0 14px;color:var(--muted);font-size:14px}
+#abAbout .u4List{border:1.5px solid var(--ink);border-radius:6px}
+#abAbout a.u4Li{text-decoration:none;color:inherit}
+</style>
+<script id="u12About">
+/* Formbook 2.12: the footer leaves the main pages; its links live in Me › About Formbook. Prefix ab, window.fbAbout */
+(function(){
+'use strict';
+const U2=window.fbUp2||{};
+const $=id=>document.getElementById(id);
+const vi=()=>{try{const p=JSON.parse(localStorage.getItem('formbook-profile-v1')||'{}');return !!p&&p.lang==='vi';}catch(err){fbError('reading the language for About',err);return false;}};
+const T=(en,v)=>vi()?v:en;
+const ver=()=>String(window.fbVersion||'').replace(/\.\d{6}$/,'');
+const li=(attrs,ic,en,v,sen,svi,tag)=>{tag=tag||'button';return '<'+tag+' '+(tag==='button'?'type="button" ':'')+'class="u4Li" '+attrs+'><span class="u4Ic">'+ic+'</span><span class="u4Grow"><b>'+T(en,v)+'</b>'+(sen?'<small>'+T(sen,svi)+'</small>':'')+'</span><span class="u4Gt">›</span></'+tag+'>';};
+function row(){return li('data-abopen="1" id="abMeRow"','ℹ️','About Formbook','Giới thiệu Formbook','Version '+ver()+' · credits','Phiên bản '+ver()+' · nguồn dữ liệu');}
+function hookMe(y){
+ const b=y.querySelector('.sxBody');if(!b||b.querySelector('#abMeRow'))return;
+ const list=b.querySelector('.u4Me .u4List');
+ if(list){const bk=list.querySelector('[data-u4me=backup]');if(bk)bk.insertAdjacentHTML('afterend',row());else list.insertAdjacentHTML('beforeend',row());}
+ else b.insertAdjacentHTML('beforeend','<div class="u4List abList">'+row()+'</div>');
+}
+function open(){
+ const body='<div class="abBrand"><b>FORMBOOK</b> <i>by Trekt</i></div>'
+  +'<p class="abVer">'+T('Version','Phiên bản')+' '+(window.fbVersion||'?')+'</p>'
+  +'<div class="u4List">'
+  +li('href="https://github.com/yuhonas/free-exercise-db" target="_blank" rel="noreferrer" data-abx="photos"','📷','Exercise photo credits','Nguồn ảnh bài tập','free-exercise-db (public domain)','free-exercise-db (miền công cộng)','a')
+  +li('data-abx="food"','🍜','Food data credits','Nguồn dữ liệu thực phẩm','Food Standards Australia New Zealand','Food Standards Australia New Zealand')
+  +li('data-abx="backup"','💾','Backup and restore','Sao lưu và khôi phục','Keep your data safe','Giữ dữ liệu an toàn')
+  +'</div>';
+ U2.sheet('abAbout',T('About Formbook','Giới thiệu Formbook'),body,'<button class="cta" data-u2close="1">'+T('Done','Xong')+'</button>');
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest&&ev.target.closest('[data-abopen],[data-abx]');if(!b)return;
+ try {
+  const y=$('u3You');if(b.dataset.abopen){if(y&&y.open)y.close();open();return;}
+  const k=b.dataset.abx;if(k==='photos')return;
+  const d=$('abAbout');if(d&&d.open)d.close();
+  if(k==='food'){const f=$('foodCreditsFooter');if(f)f.click();else throw new Error('food credits link is missing');}
+  else if(k==='backup'){if(window.fbBackup&&fbBackup.open)fbBackup.open();else{const f=$('bkFooter');if(f)f.click();else throw new Error('backup link is missing');}}
+ } catch(err){ fbError('opening About Formbook',err); }
+});
+const hookY=()=>{const y=$('u3You');if(y&&!y.__ab){y.__ab=1;new MutationObserver(()=>{try{hookMe(y);}catch(err){fbError('adding About to Me',err);}}).observe(y,{childList:true,subtree:true});hookMe(y);}};
+new MutationObserver(hookY).observe(document.body,{childList:true});hookY();
+window.fbAbout={open:open};
+})();
+</script>
 </body></html>
