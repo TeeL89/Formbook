@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.18.261212', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.19.261212', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -9660,6 +9660,8 @@ html.v18Night .v18Bowl .fl{fill:#1d1f1a}html.v18Night .v18Bowl .fl2{fill:#2a2c25
 .v18Rings .pg{transform:rotate(-90deg);transform-origin:60px 60px;stroke-dasharray:var(--c);stroke-dashoffset:var(--o)}
 .v18Rings .pg.an{animation:v18Fill 1.2s cubic-bezier(.3,.7,.2,1) both;animation-delay:var(--d,0ms)}
 @keyframes v18Fill{from{stroke-dashoffset:var(--c)}}
+.v18Rings .pg.gr{animation:v18Grow .6s cubic-bezier(.3,.7,.2,1) both}
+@keyframes v18Grow{from{stroke-dashoffset:var(--f)}}
 .v18Rings text{font:700 8.5px ui-monospace,monospace;letter-spacing:.08em;fill:#5a574c}
 .v18RL{display:grid;gap:8px;min-width:0}
 .v18RL div{display:grid;grid-template-columns:14px 1fr;gap:1px 8px;align-items:center}
@@ -9670,7 +9672,7 @@ html.v18Night .v18Bowl .fl{fill:#1d1f1a}html.v18Night .v18Bowl .fl2{fill:#2a2c25
 .v18RBtns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
 .v18RBtns button{min-height:48px;border:1.5px solid #171611;border-radius:3px;background:var(--acid,#d2ff3c);color:#171611;font:700 15px system-ui,sans-serif;padding:8px 4px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:2px}
 .v18RBtns button.ok{background:#e8f4c4;color:#3d4a12}
-@media(prefers-reduced-motion:reduce){.v18Rings .pg.an{animation:none}}
+@media(prefers-reduced-motion:reduce){.v18Rings .pg.an,.v18Rings .pg.gr{animation:none}}
 
 /* 5. celebrations: the PB burst in Journal colours, and confetti on the finish poster */
 .v18Conf{position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden}
@@ -9823,10 +9825,10 @@ function iconize(){
 
 /* ======================= 1. Smooth screen changes ======================= */
 const ORDER=['today','library','workout','food','body'];
-let lastTab=tab();
+let lastTab=tab();let ringFresh=true,ringPrev=null; /*v18grow*/
 function onTab(){
  const now=tab();const a=ORDER.indexOf(lastTab),b=ORDER.indexOf(now);
- html.dataset.v18dir=a>=0&&b>=0&&b<a?'l':'r';lastTab=now;
+ html.dataset.v18dir=a>=0&&b>=0&&b<a?'l':'r';if(now==='today'&&lastTab!=='today')ringFresh=true;lastTab=now;
 }
 
 /* ======================= 2. Big numbers under the titles ======================= */
@@ -9890,10 +9892,11 @@ function ringData(){
 }
 const fmt=n=>Number(n).toLocaleString(vi()?'vi-VN':'en-AU');
 const litres=ml=>(Math.round(ml/100)/10).toLocaleString(vi()?'vi-VN':'en-AU');
-function ringsHTML(d,anim){
- const R=[[52,'#c4f21f',d.done/d.goalDays,0],[38,'#f08a24',d.goalE?d.eaten/d.goalE:0,140],[24,'#3a9be0',d.ml/d.goalW,280]];
+const ringFr=d=>[d.done/d.goalDays,d.goalE?d.eaten/d.goalE:0,d.ml/d.goalW].map(p=>Math.max(0,Math.min(1,p||0)));
+function ringsHTML(d,anim,prev){
+ const F=ringFr(d);const R=[[52,'#c4f21f',F[0],0],[38,'#f08a24',F[1],140],[24,'#3a9be0',F[2],280]];
  const svg='<svg viewBox="0 0 120 120" role="img" aria-label="'+esc(T('Today: workouts, food and water','Hôm nay: buổi tập, ăn uống và nước'))+'">'+R.map(([r])=>'<circle class="tr" cx="60" cy="60" r="'+r+'"/>').join('')
-  +R.map(([r,c,p,dl])=>{const C=2*Math.PI*r,q=Math.max(0,Math.min(1,p||0));return '<circle class="pg'+(anim?' an':'')+'" cx="60" cy="60" r="'+r+'" stroke="'+c+'" style="--c:'+C.toFixed(1)+';--o:'+(C*(1-q)).toFixed(1)+';--d:'+dl+'ms"/>';}).join('')
+  +R.map(([r,c,q,dl],i)=>{const C=2*Math.PI*r;const g=!anim&&prev&&Math.abs(prev[i]-q)>.001;return '<circle class="pg'+(anim?' an':g?' gr':'')+'" cx="60" cy="60" r="'+r+'" stroke="'+c+'" style="--c:'+C.toFixed(1)+';--o:'+(C*(1-q)).toFixed(1)+(g?';--f:'+(C*(1-prev[i])).toFixed(1):'')+';--d:'+dl+'ms"/>';}).join('')
   +'<text x="60" y="63.5" text-anchor="middle">'+esc(T('TODAY','HÔM NAY'))+'</text></svg>';
  const over=d.goalE&&d.eaten>d.goalE;
  const rows=[['#c4f21f',T('Train','Tập'),d.done+' '+T('of','/')+' '+d.goalDays,T('workouts this week','buổi tuần này')],
@@ -9910,8 +9913,8 @@ function rings(){
  const labels=btns.map((b,i)=>i===0?'+ '+T('Food','Ăn'):i===1?'+ '+T('Glass','Ly'):b.textContent.replace(/\s+/g,' ').trim());
  const bkey=key+'|'+labels.join('|')+'|'+btns.map(b=>b.className).join('|');
  if(box&&box.dataset.k===bkey){top.classList.add('v18RingsOn');return;}
- const first=!box;
- const html2='<div class="v18RingTop">'+ringsHTML(d,first&&cfg().motion&&!calm())+'</div><div class="v18RBtns">'+btns.map((b,i)=>'<button type="button" class="'+(b.classList.contains('ok')?'ok':'')+'" data-v18tile="'+i+'">'+esc(labels[i])+'</button>').join('')+'</div>';
+ const moving=cfg().motion&&!calm();const anim=ringFresh&&moving;const prev=moving&&ringPrev?ringPrev:null;ringFresh=false;ringPrev=ringFr(d);
+ const html2='<div class="v18RingTop">'+ringsHTML(d,anim,prev)+'</div><div class="v18RBtns">'+btns.map((b,i)=>'<button type="button" class="'+(b.classList.contains('ok')?'ok':'')+'" data-v18tile="'+i+'">'+esc(labels[i])+'</button>').join('')+'</div>';
  if(!box){box=document.createElement('div');box.className='panel v18Rings';tiles.before(box);}
  box.innerHTML=html2;box.dataset.k=bkey;top.classList.add('v18RingsOn');
 }
@@ -10203,8 +10206,11 @@ function run(){
  }catch(err){fbError('updating the look',err);}
  finally{mo.takeRecords();busy=false;}
 }
-function soon(){if(timer)return;timer=setTimeout(()=>{timer=0;run();},80);} /* throttle, not debounce: some screens change every frame */
-const mo=new MutationObserver(()=>{if(!busy)soon();});
+let dirty=false;
+function soon(){if(timer){dirty=true;return;}run();timer=setTimeout(()=>{timer=0;if(dirty){dirty=false;soon();}},80);} /* leading edge (before paint: no flash of the old screen), then throttle, not debounce: some screens change every frame */
+/* a rebuilt Today must get its rings back before the next paint, even while the throttle waits (picture crossfades mutate every frame) */
+const ringsMissing=()=>{if(!cfg().rings)return false;const t=document.querySelector('#today .u4Top');return !!t&&!!t.querySelector(':scope > .u4Tiles')&&!t.querySelector(':scope > .v18Rings');};
+const mo=new MutationObserver(()=>{if(busy)return;if(ringsMissing())run();else soon();});
 mo.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open','hidden','aria-current','aria-pressed','aria-selected','src']});
 themeMo.observe(html,{attributes:true,attributeFilter:['data-theme']});
 const fx=$('facts');if(fx)factsMo.observe(fx,{childList:true,subtree:true,characterData:true});
