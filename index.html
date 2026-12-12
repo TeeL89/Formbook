@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.17.261212', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.18.261212', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -9606,6 +9606,623 @@ document.addEventListener('input',ev=>{
 });
 window.fbNav={cfg,go,words:WORDS,openWords:wordsOpen,run};
 run();
+})();
+</script>
+<style id="v18Css">/* ---- Formbook 2.18 look and feel (build/visual): prefix v18 ---- */
+/* 7. icons */
+.v18Ic{width:1.2em;height:1.2em;vertical-align:-.22em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:url(#v18Hand);overflow:visible;flex:none}
+.v18Em{display:none!important}
+span.u4Ic .v18Ic{width:24px;height:24px;vertical-align:middle}
+.u4Tile small .v18Ic{width:17px;height:17px;margin-right:2px}
+.u4TBtn .v18Ic,.v18RBtns .v18Ic,.u4Big .v18Ic,.tplGo .v18Ic{width:1.05em;height:1.05em;margin-right:3px;stroke-width:2.4}
+.u4Big .v18Ic,.tplGo .v18Ic,.cta .v18Ic{fill:currentColor}
+.tplDel .v18Ic,.u14TShare .v18Ic{width:20px;height:20px}
+
+/* 1. smooth screen changes (the app already slides pages in; this adds direction, sheets and a soft fade) */
+html.v18Mo[data-v18dir=l] .upIn{animation-name:v18SlideL}
+@keyframes v18SlideL{from{opacity:0;transform:translateX(-26px)}}
+html.v18Mo dialog[open]{animation:v18Sheet .28s cubic-bezier(.2,.8,.2,1)}
+html.v18Mo dialog[open]::backdrop{animation:v18Fade .28s ease}
+@keyframes v18Sheet{from{opacity:0;transform:translateY(36px)}}
+@keyframes v18Fade{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){html.v18Mo dialog[open],html.v18Mo dialog[open]::backdrop{animation:none}}
+
+/* 2. bigger, bolder numbers */
+html[data-theme=journal] .u4Tile b{font-size:46px!important;line-height:.9;letter-spacing:-.01em;margin:4px 0 2px}
+html[data-theme=journal] .u4Tile span{font:700 12px ui-monospace,monospace!important;letter-spacing:.05em;text-transform:uppercase}
+html[data-theme=journal] #facts.v18Facts{gap:0}
+html[data-theme=journal] #facts.v18Facts>span{display:flex!important;flex-direction:column;align-items:flex-start;font-size:inherit!important;line-height:1;flex:1 1 0;min-width:0}
+html[data-theme=journal] #facts.v18Facts>span b.v18N{order:0;display:block;font:italic 800 clamp(30px,10vw,42px)/.9 var(--title,'Barlow Condensed','Arial Narrow',sans-serif);letter-spacing:-.01em;white-space:nowrap}
+html[data-theme=journal] #facts.v18Facts>span b.v18N u{text-decoration:none;font-size:.52em;margin-left:2px;text-transform:none}
+html[data-theme=journal] #facts.v18Facts>span small{order:1;display:block;font:700 11px/1.25 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:5px;color:var(--muted,#5a574c);white-space:normal;overflow-wrap:anywhere}
+html[data-theme=journal] #facts.v18Facts>span small.v18Pre{order:2;margin-top:1px}
+
+/* 3. photo headers */
+.hero.v18PhOn{isolation:isolate}
+.hero .v18Ph{position:absolute;right:-8px;top:0;bottom:0;width:62%;z-index:-1;pointer-events:none;background-size:cover;background-position:center 30%;
+ filter:grayscale(1) contrast(1.2) brightness(1.03);mix-blend-mode:multiply;opacity:.85;
+ -webkit-mask-image:linear-gradient(to left,#000 40%,transparent 95%),linear-gradient(to bottom,#000 50%,transparent 82%);mask-image:linear-gradient(to left,#000 40%,transparent 95%),linear-gradient(to bottom,#000 50%,transparent 82%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.hero .v18Ph.v18PhFood{background:none;filter:none;mix-blend-mode:normal;opacity:1;color:#171611;top:6px;bottom:auto;height:min(122px,70%);width:56%}
+.v18Bowl{width:100%;height:100%;display:block}
+.v18Bowl .fl{fill:#f6f2e6}.v18Bowl .fl2{fill:#e9e2cf}.v18Bowl .lime{fill:#d2ff3c}
+html.v18Night .hero .v18Ph:not(.v18PhFood){filter:grayscale(1) invert(1) contrast(1.1) brightness(.75);mix-blend-mode:screen;opacity:.55}
+html.v18Night .hero .v18Ph.v18PhFood{color:#e8e3d4}
+html.v18Night .v18Bowl .fl{fill:#1d1f1a}html.v18Night .v18Bowl .fl2{fill:#2a2c25}
+@media(min-width:900px){.hero .v18Ph{width:44%}}
+
+/* 4. rings on Today */
+.u4Top.v18RingsOn>.u4Tiles{display:none!important}
+.v18Rings{padding:14px!important;margin:12px 0}
+.v18RingTop{display:grid;grid-template-columns:min(140px,36vw) 1fr;gap:14px;align-items:center}
+.v18Rings svg{width:100%;height:auto;display:block}
+.v18Rings circle{fill:none;stroke-width:13;stroke-linecap:round}
+.v18Rings .tr{stroke:#1716111a}
+.v18Rings .pg{transform:rotate(-90deg);transform-origin:60px 60px;stroke-dasharray:var(--c);stroke-dashoffset:var(--o)}
+.v18Rings .pg.an{animation:v18Fill 1.2s cubic-bezier(.3,.7,.2,1) both;animation-delay:var(--d,0ms)}
+@keyframes v18Fill{from{stroke-dashoffset:var(--c)}}
+.v18Rings text{font:700 8.5px ui-monospace,monospace;letter-spacing:.08em;fill:#5a574c}
+.v18RL{display:grid;gap:8px;min-width:0}
+.v18RL div{display:grid;grid-template-columns:14px 1fr;gap:1px 8px;align-items:center}
+.v18RL i{width:14px;height:14px;border-radius:50%;border:1.5px solid #171611;grid-row:span 2}
+.v18RL small{font:700 11px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#5a574c}
+.v18RL b{font:italic 800 26px/.95 var(--title,'Barlow Condensed',sans-serif)}
+.v18RL b u{text-decoration:none;font:600 13px/1.2 system-ui,sans-serif;color:#5a574c;font-style:normal}
+.v18RBtns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.v18RBtns button{min-height:48px;border:1.5px solid #171611;border-radius:3px;background:var(--acid,#d2ff3c);color:#171611;font:700 15px system-ui,sans-serif;padding:8px 4px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:2px}
+.v18RBtns button.ok{background:#e8f4c4;color:#3d4a12}
+@media(prefers-reduced-motion:reduce){.v18Rings .pg.an{animation:none}}
+
+/* 5. celebrations: the PB burst in Journal colours, and confetti on the finish poster */
+.v18Conf{position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden}
+dialog .v18Conf{position:fixed}
+.v18Conf i{position:absolute;top:-30px;left:var(--x);width:var(--w);height:var(--h);background:var(--bg);border:1.2px solid #171611;animation:v18Fall var(--t) cubic-bezier(.25,.6,.4,1) both;animation-delay:var(--dl)}
+@keyframes v18Fall{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r))}}
+html[data-theme=journal] .upBurst.v18Pb{background:#171611b3}
+html[data-theme=journal] .upBurst.v18Pb .upRays,html[data-theme=journal] .upBurst.v18Pb .upConf{display:none}
+html[data-theme=journal] .upBurst.v18Pb .upPbCard{position:relative;background:#171611;color:#f6f2e6;border:2px solid #171611;border-radius:6px;box-shadow:6px 6px 0 #d2ff3c;overflow:visible}
+html[data-theme=journal] .upBurst.v18Pb .upPbCard .tro{visibility:hidden}
+.v18Stamp{position:absolute;right:10px;top:-30px;width:84px;height:84px;border-radius:50%;border:3px solid #d4a017;color:#d4a017;background:#171611;display:grid;place-items:center;text-align:center;font:italic 800 28px/.85 var(--title,'Barlow Condensed',sans-serif);transform:rotate(-12deg);animation:v18Stamp .6s cubic-bezier(.2,1.6,.4,1) .25s both;z-index:2}
+.v18Stamp small{display:block;font:700 9px ui-monospace,monospace;letter-spacing:.06em}
+@keyframes v18Stamp{from{transform:scale(2.4) rotate(-30deg);opacity:0}}
+.upBurst.v18Quiet .upConf,.upBurst.v18Quiet .upRays{display:none}
+@media(prefers-reduced-motion:reduce){.v18Conf{display:none}.v18Stamp{animation:none}}
+
+/* 6. card depth: rounder corners and a soft paper shadow (Journal look only) */
+html[data-theme=journal] :is(.panel,.u4Next,.tplCard,.u4List,.u5MapBtn,.nvEmpty,.v18Rings):not(.hero){border-radius:14px!important;box-shadow:0 1px 0 #ffffff99 inset,0 1px 2px #3a2f1a26,0 8px 16px -6px #3a2f1a4d,0 22px 36px -18px #3a2f1a4d!important}
+html[data-theme=journal] #cards .card{border-radius:14px!important;overflow:hidden;box-shadow:0 1px 2px #3a2f1a26,0 8px 16px -6px #3a2f1a4d,0 22px 36px -18px #3a2f1a4d!important}
+html[data-theme=journal] :is(.cta,.u4TBtn,.tplGo,.u4Big,.v18RBtns button){border-radius:10px!important}
+html[data-theme=journal] :is(.u4TBtn,.tplGo,.v18RBtns button){box-shadow:0 2px 0 #171611}
+html[data-theme=journal] .u4List{overflow:hidden}
+html.v18Night :is(.panel,.u4Next,.tplCard,.u4List,.u5MapBtn,.nvEmpty,.v18Rings,#cards .card):not(.hero){box-shadow:0 1px 0 #ffffff0d inset,0 10px 22px -8px #000c!important}
+
+/* 8. Night Journal (the colour swap is built from the app's own CSS into style#v18NightCss) */
+html.v18Night{color-scheme:dark;background:#0f100e}
+html.v18Night img:not(.v18Ic),html.v18Night canvas:not(.glow){filter:brightness(.84) contrast(1.04)}
+html.v18Night :is(input,select,textarea){background-color:#1c1e19;color:#ece7da;border-color:#3b3d36}
+html.v18Night #title em{text-shadow:0 0 14px #d2ff3c66}
+html.v18Night .v18OnLime,html.v18Night .v18OnLime *{color:#171611!important;text-shadow:none!important}
+html.v18Night .bar nav a[aria-current=page]:before{background:#171611!important} /* the tab icon sits on a lime chip */
+html.v18Night .v18Glw{box-shadow:0 0 0 1px #d2ff3c66,0 0 18px #d2ff3c40!important}
+html.v18Night .v18Rings text{fill:#a9a593}
+html.v18Night .v18RL b u,html.v18Night .v18RL small{color:#a9a593}
+html.v18Night .v18Rings .tr{stroke:#ffffff14}
+html.v18Night .v18Glow{background:#1b1d18;color:#ece7da;border-color:#3b3d36}
+
+/* 9. loading skeletons */
+.v18Sk{background:linear-gradient(100deg,#e2ddcd 30%,#f4f0e5 50%,#e2ddcd 70%) 0 0/250% 100%!important;animation:v18Shim 1.3s linear infinite}
+html.v18Night .v18Sk{background:linear-gradient(100deg,#1c1e19 30%,#2a2c26 50%,#1c1e19 70%) 0 0/250% 100%!important}
+img.v18W{opacity:0!important}
+img.v18Fi{animation:v18ImgIn .35s ease}
+@keyframes v18Shim{from{background-position:120% 0}to{background-position:-120% 0}}
+@keyframes v18ImgIn{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){.v18Sk{animation:none}img.v18Fi{animation:none}}
+
+/* 10. muscle glow */
+.v18Glow{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 64px);z-index:65;max-width:460px;margin:0 auto;background:#f6f2e6;color:#171611;border:2px solid #171611;border-radius:8px;box-shadow:5px 5px 0 #171611;display:grid;grid-template-columns:78px 1fr 36px;gap:10px;padding:10px 6px 10px 10px;align-items:center;animation:v18Drop .35s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.v18Glow.out{opacity:0;transform:translateY(-10px);transition:opacity .3s,transform .3s}
+@keyframes v18Drop{from{opacity:0;transform:translateY(-16px)}}
+.v18Body{position:relative;width:78px;aspect-ratio:400/786}
+.v18Body img,.v18Body canvas{position:absolute;inset:0;width:100%;height:100%}
+canvas.glow{animation:v18Pulse 1.4s ease-in-out 3 both;filter:drop-shadow(0 0 4px #b8f000) drop-shadow(0 0 9px #d2ff3c)}
+canvas.glow.still{animation:none;opacity:.9}
+@keyframes v18Pulse{0%{opacity:0}35%{opacity:1}70%{opacity:.45}100%{opacity:.9}}
+.v18GT{min-width:0}
+.v18Eye{display:block;font:700 11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#5a574c}
+.v18GT b{display:block;font:italic 800 28px/.95 var(--title,'Barlow Condensed',sans-serif);text-transform:uppercase;margin:3px 0 4px}
+.v18GT p{margin:0 0 6px;font-size:13px;color:#3d3a31}
+.v18Bar{height:10px;border:1.5px solid #171611;background:#fff;border-radius:2px;overflow:hidden}
+.v18Bar i{display:block;height:100%;background:#d2ff3c;border-right:1.5px solid #171611}
+.v18GT small{display:block;font:700 11px ui-monospace,monospace;margin-top:4px}
+.v18GX{align-self:start;width:36px;height:36px;border:0;background:transparent;font-size:24px;line-height:1;color:inherit;cursor:pointer}
+canvas.v18WG{position:absolute;pointer-events:none}
+@media(prefers-reduced-motion:reduce){canvas.glow{animation:none;opacity:.9}.v18Glow{animation:none}}
+
+/* settings sheet */
+.v18Note{font-size:14px;color:#5a574c;margin:4px 0 10px}
+.v18Tog>span{display:flex;align-items:center;gap:12px}
+.v18Tog>span>.v18Ic{width:26px;height:26px}
+</style>
+<script id="v18Look">
+/* ---- Formbook 2.18 look and feel (build/visual/patch.py): 1 smooth screen changes, 2 big numbers, 3 photo headers,
+   4 rings on Today, 5 celebrations, 6 card depth (CSS only), 7 one icon set, 8 Night Journal, 9 loading skeletons, 10 muscle glow ----
+   Prefix v18, window.fbLook. Key formbook-look-v1 {motion, rings, photos, party, glow, night: booleans, default true}.
+   Text is never removed: icons hide the emoji in a span, so textContent stays the same for other code and tests. */
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const KEY='formbook-look-v1';
+const html=document.documentElement;
+const isObj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
+const vi=()=>{try{const p=JSON.parse(localStorage.getItem('formbook-profile-v1')||'{}');return isObj(p)&&p.lang==='vi';}catch(err){fbError('reading the language for the look settings',err);return false;}};
+const T=(en,v)=>vi()&&v?v:en;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const calm=()=>!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+const OPTS=['motion','rings','photos','party','glow','night'];
+function cfg(){
+ let v=null;
+ try{v=JSON.parse(localStorage.getItem(KEY)||'null');}catch(err){fbError('reading the look settings',err);}
+ if(!isObj(v))v={};
+ OPTS.forEach(k=>{if(typeof v[k]!=='boolean')v[k]=true;});
+ return v;
+}
+function save(v){try{localStorage.setItem(KEY,JSON.stringify(v));}catch(err){if(err&&err.name!=='SecurityError')fbError('saving the look settings',err);/* SecurityError expected: storage blocked in a private page */}}
+function readJSON(k,def){try{const v=JSON.parse(localStorage.getItem(k)||'null');return v==null?def:v;}catch(err){fbError('reading '+k+' for the look',err);return def;}}
+const tab=()=>{const h=(location.hash||'#today').slice(1).split(/[?&]/)[0]||'today';return ['today','library','workout','food','body'].includes(h)?h:h==='saved'?'library':h;};
+const dk=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
+const exById=id=>{try{return (typeof byId!=='undefined'&&byId.get(id))||null;}catch(err){fbError('finding an exercise for the look',err);return null;}};
+const exByName=n=>(typeof exercises!=='undefined'?exercises:[]).find(e=>e.name.toLowerCase()===n.toLowerCase());
+
+/* ======================= 7. Icon set ======================= */
+const P={
+ food:'M3 11h18c0 4.6-4 8-9 8s-9-3.4-9-8z M9 19.5l-.5 1.5h7l-.5-1.5 M13 3.5l-2.5 6.5 M18.5 4.5l-4.5 5.5',
+ water:'M12 3c3 4.6 6.2 7.6 6.2 11.1a6.2 6.2 0 0 1-12.4 0C5.8 10.6 9 7.6 12 3z M9.2 14.6a2.8 2.8 0 0 0 2.4 2.7',
+ scale:'M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z M7.8 10.5a4.2 4.2 0 0 1 8.4 0z M12 10.5l1.6-2.2',
+ add:'M12 5v14 M5 12h14', remove:'M4 7h16 M9.5 7V4.5h5V7 M6 7l1 13h10l1-13 M10 11v5.5 M14 11v5.5',
+ share:'M12 15V3.5 M7.5 8L12 3.5 16.5 8 M5 13v6a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-6',
+ play:'M8 5l11 7-11 7z', plans:'M8.5 3.5h7v3h-7z M7 5H5.5v15.5h13V5H17 M8.5 11h7 M8.5 15h4.5',
+ focus:'M12 3.8a8.2 8.2 0 1 0 0 16.4a8.2 8.2 0 1 0 0-16.4z M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6z',
+ swap:'M4 8h15l-3.5-3.5 M20 16H5l3.5 3.5',
+ backup:'M7 18.5a4 4 0 0 1-.6-8 5.6 5.6 0 0 1 10.8-1.4A4.2 4.2 0 0 1 17 18.5z M12 11.5v5 M9.8 13.6L12 11.4l2.2 2.2',
+ trophy:'M8 4h8v5.5a4 4 0 0 1-8 0z M8 6H5.2a3 3 0 0 0 2.9 4 M16 6h2.8a3 3 0 0 1-2.9 4 M12 13.5v3.5 M8.5 20.5h7 M10 17h4',
+ bolt:'M13.5 3L5.5 13.5h6l-1 7.5 8-10.5h-6z', pin:'M12 21s-6.2-6-6.2-11a6.2 6.2 0 0 1 12.4 0c0 5-6.2 11-6.2 11z M12 8a2 2 0 1 0 0 4a2 2 0 1 0 0-4z',
+ check:'M5 12.5l4.5 4.5L19 7', flame:'M12 3c1.2 3.8 5.5 5.2 5.5 10.2a5.5 5.5 0 0 1-11 0c0-2.8 1.8-4 2.2-6.2 1 .9 1.8 2 1.9 3.2 1.2-1.9 1.6-4.6 1.4-7.2z',
+ bag:'M5.5 8.5h13l1 11.5h-15z M9 8.5V6.5a3 3 0 0 1 6 0v2 M9 12.5h6',
+ more:'M12 3.5v4 M12 16.5v4 M3.5 12h4 M16.5 12h4 M6.3 6.3l2.6 2.6 M15.1 15.1l2.6 2.6 M6.3 17.7l2.6-2.6 M15.1 8.9l2.6-2.6',
+ edit:'M4.5 19.5l1-4.5L16 4.5l3.5 3.5L9 18.5z M13.5 7l3.5 3.5',
+ gear:'M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6z M12 3v2.5 M12 18.5V21 M3 12h2.5 M18.5 12H21 M5.6 5.6l1.8 1.8 M16.6 16.6l1.8 1.8 M5.6 18.4l1.8-1.8 M16.6 7.4l1.8-1.8',
+ book:'M4 5.5c2.5-1 5-1 8 .8 3-1.8 5.5-1.8 8-.8v13c-2.5-1-5-1-8 .8-3-1.8-5.5-1.8-8-.8z M12 6.3v13.3',
+ bulb:'M9 17.5h6 M10 20.5h4 M12 3.5a5.5 5.5 0 0 0-3.2 10c.8.6 1.2 1.4 1.2 2.3v1.7h4v-1.7c0-.9.4-1.7 1.2-2.3A5.5 5.5 0 0 0 12 3.5z',
+ tap:'M9.5 11V5a1.5 1.5 0 0 1 3 0v5.5 M12.5 10.5V9a1.5 1.5 0 0 1 3 0v2 M15.5 10.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-.6a5 5 0 0 1-4-2l-2.6-3.6a1.5 1.5 0 0 1 2.3-1.9l1.4 1.5',
+ camera:'M4 7.5h3.5l1.5-2.5h6l1.5 2.5H20v12H4z M12 10a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7z',
+ star:'M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z',
+ palette:'M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 1.8-.8 1.8-1.7 0-1.3-1.2-1.6-1.2-2.8 0-1 .8-1.6 1.8-1.6h2.1a4 4 0 0 0 4-4c0-3.8-3.8-6.9-8.5-6.9z M7.5 11.5h.1 M10 7.5h.1 M14.5 7.5h.1',
+ arrows:'M3.5 12h17 M7 8.5L3.5 12 7 15.5 M17 8.5l3.5 3.5-3.5 3.5'};
+const ic=(k,cls)=>'<svg class="v18Ic'+(cls?' '+cls:'')+'" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+P[k]+'"/></svg>';
+/* emoji (without the variation selector) -> icon; only inside the places listed in ICON_SEL */
+const EMO={'🍜':'food','💧':'water','⚖':'scale','✓':'check','📋':'plans','🤝':'share','×':'remove','✕':'remove','◉':'focus','⚙':'gear','⇄':'swap','⚡':'bolt','🎒':'bag','💪':'more','✎':'edit','📍':'pin','🔥':'flame','🗑':'remove','💾':'backup','📖':'book','💡':'bulb','👆':'tap','↔':'arrows','🎨':'palette','📷':'camera','★':'star','☆':'star','▶':'play','🏆':'trophy','+':'add'};
+const ICON_SEL=['span.u4Ic','.u4Tile small','.u4TBtn','.v18RBtns button','.u4Chip','.u9PlansBtn','.u14TShare','.u14ShareBtn','.tplDel','.u9FocusBtn','.u8PlanBtn','.u2Gear','#food button.gear','.u8SwapBtn','.u8Where','.u4SavedChip','.saveLink','.u4Big','.tplGo','.wuCard h3','.u2WarmMini h3','#u3You button.minor'].join(',');
+function handDefs(){
+ if($('v18Defs'))return;
+ document.body.insertAdjacentHTML('beforeend','<svg id="v18Defs" width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false"><filter id="v18Hand" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="1.2"/></filter></svg>');
+}
+function iconize(){
+ document.querySelectorAll(ICON_SEL).forEach(el=>{
+  if(el.querySelector(':scope > .v18Ic'))return;
+  let t=el.firstChild;while(t&&t.nodeType===3&&!t.textContent.trim())t=t.nextSibling;
+  if(!t||t.nodeType!==3)return;
+  const txt=t.textContent,m=txt.match(/^(\s*)([\uD800-\uDBFF][\uDC00-\uDFFF]|[^\s\w])(️)?/);
+  if(!m)return;
+  const key=EMO[m[2]];if(!key)return;
+  if(m[2]==='+'&&!el.matches('.u4TBtn,.v18RBtns button'))return;
+  const em=document.createElement('span');em.className='v18Em';em.setAttribute('aria-hidden','true');em.textContent=m[0];
+  t.textContent=txt.slice(m[0].length);
+  el.insertBefore(em,t);
+  em.insertAdjacentHTML('beforebegin',ic(key));
+ });
+}
+
+/* ======================= 1. Smooth screen changes ======================= */
+const ORDER=['today','library','workout','food','body'];
+let lastTab=tab();
+function onTab(){
+ const now=tab();const a=ORDER.indexOf(lastTab),b=ORDER.indexOf(now);
+ html.dataset.v18dir=a>=0&&b>=0&&b<a?'l':'r';lastTab=now;
+}
+
+/* ======================= 2. Big numbers under the titles ======================= */
+const UNITS=/^(kg|g|L|ml|min|s|%|kcal)\b/;
+function bigFact(sp){
+ if(sp.children.length&&!sp.querySelector(':scope > b.v18N'))return; /* someone else's markup: leave it */
+ const txt=sp.textContent.replace(/\s+/g,' ').trim();
+ if(sp.dataset.v18f===txt&&sp.querySelector(':scope > b.v18N'))return;
+ const m=txt.match(/^(.*?)([−\-+]?\d[\d,.]*)\s*(.*)$/);
+ if(!m){sp.dataset.v18f=txt;return;}
+ let unit='',rest=m[3];const u=rest.match(UNITS);
+ if(u&&u[1]!=='kcal'){unit=u[1];rest=rest.slice(u[0].length).trim();}
+ sp.innerHTML=(m[1].trim()?'<small class="v18Pre">'+esc(m[1].trim())+'</small> ':'')+'<b class="v18N">'+esc(m[2])+(unit?'<u>'+esc(unit)+'</u>':'')+'</b> <small>'+esc(rest)+'</small>';
+ sp.dataset.v18f=sp.textContent.replace(/\s+/g,' ').trim();
+}
+let factsBusy=false;
+function bigFacts(){
+ const f=$('facts');if(!f||factsBusy)return;
+ factsBusy=true;
+ try{f.querySelectorAll(':scope > span').forEach(bigFact);f.classList.add('v18Facts');}
+ catch(err){fbError('making the numbers under the title big',err);}
+ finally{factsMo.takeRecords();factsBusy=false;}
+}
+/* runs inside the same task as the count-up, so each counting frame is shown big too */
+const factsMo=new MutationObserver(()=>{if(!factsBusy)bigFacts();});
+
+/* ======================= 3. Photo headers ======================= */
+const PHOTO={today:'Barbell deadlift',library:'Barbell bench press',workout:'Barbell squat',body:'Pull-up'};
+const BOWL='<svg class="v18Bowl" viewBox="0 0 260 170" preserveAspectRatio="xMaxYMid meet" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
+ +'<path class="fl" d="M70 92h170c0 40-38 62-85 62s-85-22-85-62z"/><path d="M120 154l-6 10h82l-6-10"/>'
+ +'<path d="M84 90c18-10 42-12 66-6s44 4 70-4" stroke-width="1.6"/><path d="M96 88c10-6 20-3 30 0M150 86c12-4 22-2 34 1M192 86c10-5 20-4 30-1" stroke-width="1.4"/>'
+ +'<ellipse class="fl2" cx="118" cy="84" rx="16" ry="6"/><ellipse class="fl2" cx="168" cy="82" rx="14" ry="5.5"/><path d="M108 84h20M160 82h16" stroke-width="1.2"/>'
+ +'<path class="lime" d="M196 78c6-10 18-12 24-6-6 2-12 6-14 12"/><circle class="lime" cx="182" cy="80" r="5"/>'
+ +'<path d="M140 76c4-8 10-10 14-8M146 80c6-12 14-12 18-10" stroke-width="1.4"/><path d="M150 20l70 66M164 14l66 70" stroke-width="2.6"/>'
+ +'<path d="M110 62c-6-10 6-16 0-26s4-16 0-24M140 58c-6-10 6-14 0-24M172 62c-6-10 6-16 0-26" stroke-width="1.5" opacity=".55"/></svg>';
+function photos(){
+ const h=document.querySelector('.hero');if(!h)return;
+ let el=h.querySelector(':scope > .v18Ph');
+ const want=cfg().photos&&html.dataset.theme==='journal'?tab():'';
+ if(!want||!(want in PHOTO||want==='food')){if(el)el.remove();h.classList.remove('v18PhOn');return;}
+ if(el&&el.dataset.t===want)return;
+ if(el)el.remove();
+ if(want==='food'){h.insertAdjacentHTML('afterbegin','<div class="v18Ph v18PhFood" data-t="food" aria-hidden="true">'+BOWL+'</div>');}
+ else{const e=exByName(PHOTO[want]);const src=e&&e.images&&e.images[0];if(!src){h.classList.remove('v18PhOn');return;}
+  const d=document.createElement('div');d.className='v18Ph';d.dataset.t=want;d.setAttribute('aria-hidden','true');d.style.backgroundImage='url("'+src+'")';h.insertBefore(d,h.firstChild);}
+ h.classList.add('v18PhOn');
+}
+
+/* ======================= 4. Rings on Today ======================= */
+function weekStartKey(){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return dk(d);}
+function ringData(){
+ const U2=window.fbUp2||{};const today=dk(new Date());
+ const prof=readJSON('formbook-profile-v1',{});const goalDays=isObj(prof)&&Array.isArray(prof.days)&&prof.days.length?prof.days.length:3;
+ const ws=weekStartKey();let done=0;
+ try{const seen=new Set();(state.history||[]).forEach(h=>{if(!h||!h.date)return;const k=dk(new Date(h.date));if(k>=ws&&k<=today)seen.add(k);});done=seen.size;}catch(err){fbError('counting this week\'s workouts for the rings',err);}
+ let eaten=0,goalE=0;
+ try{const fd=U2.foodData();goalE=fd.target&&fd.target.e>0?fd.target.e:0;eaten=(fd.days[today]||[]).reduce((a,x)=>a+(Number(x&&x.e)||0),0);}catch(err){fbError('reading food for the rings',err);}
+ let ml=0,goalW=2500;
+ try{const w=U2.waterData();ml=w.days[today]||0;goalW=w.goal>0?w.goal:2500;}catch(err){fbError('reading water for the rings',err);}
+ return {done,goalDays,eaten:Math.round(eaten),goalE:Math.round(goalE),ml,goalW};
+}
+const fmt=n=>Number(n).toLocaleString(vi()?'vi-VN':'en-AU');
+const litres=ml=>(Math.round(ml/100)/10).toLocaleString(vi()?'vi-VN':'en-AU');
+function ringsHTML(d,anim){
+ const R=[[52,'#c4f21f',d.done/d.goalDays,0],[38,'#f08a24',d.goalE?d.eaten/d.goalE:0,140],[24,'#3a9be0',d.ml/d.goalW,280]];
+ const svg='<svg viewBox="0 0 120 120" role="img" aria-label="'+esc(T('Today: workouts, food and water','Hôm nay: buổi tập, ăn uống và nước'))+'">'+R.map(([r])=>'<circle class="tr" cx="60" cy="60" r="'+r+'"/>').join('')
+  +R.map(([r,c,p,dl])=>{const C=2*Math.PI*r,q=Math.max(0,Math.min(1,p||0));return '<circle class="pg'+(anim?' an':'')+'" cx="60" cy="60" r="'+r+'" stroke="'+c+'" style="--c:'+C.toFixed(1)+';--o:'+(C*(1-q)).toFixed(1)+';--d:'+dl+'ms"/>';}).join('')
+  +'<text x="60" y="63.5" text-anchor="middle">'+esc(T('TODAY','HÔM NAY'))+'</text></svg>';
+ const over=d.goalE&&d.eaten>d.goalE;
+ const rows=[['#c4f21f',T('Train','Tập'),d.done+' '+T('of','/')+' '+d.goalDays,T('workouts this week','buổi tuần này')],
+  ['#f08a24',T('Food','Ăn'),fmt(d.eaten),d.goalE?(over?T('kcal · over by ','kcal · vượt ')+fmt(d.eaten-d.goalE):T('of ','/ ')+fmt(d.goalE)+' kcal'):T('kcal today','kcal hôm nay')],
+  ['#3a9be0',T('Water','Nước'),litres(d.ml)+' L',T('of ','/ ')+litres(d.goalW)+' L']];
+ return svg+'<div class="v18RL">'+rows.map(([c,n,v,u])=>'<div><i style="background:'+c+'"></i><small>'+esc(n)+'</small><b>'+esc(v)+' <u>'+esc(u)+'</u></b></div>').join('')+'</div>';
+}
+function rings(){
+ const top=document.querySelector('#today .u4Top');if(!top)return;
+ const tiles=top.querySelector(':scope > .u4Tiles');let box=top.querySelector(':scope > .v18Rings');
+ if(!cfg().rings||!tiles){if(box)box.remove();top.classList.remove('v18RingsOn');return;}
+ const d=ringData(),key=JSON.stringify(d)+vi();
+ const btns=[...tiles.querySelectorAll('.u4TBtn')];
+ const labels=btns.map((b,i)=>i===0?'+ '+T('Food','Ăn'):i===1?'+ '+T('Glass','Ly'):b.textContent.replace(/\s+/g,' ').trim());
+ const bkey=key+'|'+labels.join('|')+'|'+btns.map(b=>b.className).join('|');
+ if(box&&box.dataset.k===bkey){top.classList.add('v18RingsOn');return;}
+ const first=!box;
+ const html2='<div class="v18RingTop">'+ringsHTML(d,first&&cfg().motion&&!calm())+'</div><div class="v18RBtns">'+btns.map((b,i)=>'<button type="button" class="'+(b.classList.contains('ok')?'ok':'')+'" data-v18tile="'+i+'">'+esc(labels[i])+'</button>').join('')+'</div>';
+ if(!box){box=document.createElement('div');box.className='panel v18Rings';tiles.before(box);}
+ box.innerHTML=html2;box.dataset.k=bkey;top.classList.add('v18RingsOn');
+}
+function ringTap(i){
+ const b=document.querySelectorAll('#today .u4Top > .u4Tiles .u4TBtn')[i];
+ if(!b)throw new Error('the Today button '+i+' is missing');
+ b.click();
+}
+
+/* ======================= 5. Celebrations ======================= */
+function confetti(n,seed){
+ let s=seed||7;const r=()=>(s=(s*9301+49297)%233280)/233280;
+ const cols=['#d2ff3c','#171611','#d4a017','#f6f2e6','#d2ff3c','#ff8a3d'];let h='';
+ for(let i=0;i<n;i++){const w=6+r()*8,hh=r()<.5?w:4+r()*5;
+  h+='<i style="--x:'+(r()*100).toFixed(1)+'%;--w:'+w.toFixed(1)+'px;--h:'+hh.toFixed(1)+'px;--bg:'+cols[i%cols.length]+';--dx:'+((r()-.5)*140).toFixed(0)+'px;--dy:'+(420+r()*560).toFixed(0)+'px;--r:'+((r()-.5)*900).toFixed(0)+'deg;--t:'+(1500+r()*900).toFixed(0)+'ms;--dl:'+(r()*350).toFixed(0)+'ms"></i>';}
+ return '<div class="v18Conf" aria-hidden="true">'+h+'</div>';
+}
+function party(){
+ const on=cfg().party&&html.dataset.theme==='journal';
+ const b=$('upBurst');
+ if(b&&!b.dataset.v18){b.dataset.v18='1';
+  if(on){b.classList.add('v18Pb');const card=b.querySelector('.upPbCard');
+   if(card&&!card.querySelector('.v18Stamp'))card.insertAdjacentHTML('afterbegin','<div class="v18Stamp" aria-hidden="true"><div>PB<small>'+esc(T('NEW BEST','KỶ LỤC'))+'</small></div></div>');
+   if(!calm())b.insertAdjacentHTML('beforeend',confetti(46,Date.now()%997));}
+  else if(!cfg().party)b.classList.add('v18Quiet');}
+ document.querySelectorAll('dialog.u3PosterDlg[open]').forEach(d=>{
+  if(d.dataset.v18c===d.dataset.idx)return;d.dataset.v18c=d.dataset.idx||'1';
+  if(!on)return;
+  if(!calm())d.insertAdjacentHTML('beforeend',confetti(60,(Number(d.dataset.idx)||3)*31));
+  try{if(navigator.vibrate)navigator.vibrate([40,30,90]);}catch(err){fbError('buzzing for a finished workout',err);}
+  setTimeout(()=>{const c=d.querySelector(':scope > .v18Conf');if(c)c.remove();},3200);
+ });
+}
+
+/* ======================= 8. Night Journal ======================= */
+function rgbOf(s){
+ s=s.trim();let m=s.match(/^#([0-9a-f]{3,8})$/i);
+ if(m){let h=m[1];if(h.length<6)h=h.split('').map(c=>c+c).join('');const n=parseInt(h.slice(0,6),16);return [n>>16&255,n>>8&255,n&255,h.length===8?parseInt(h.slice(6),16)/255:1];}
+ m=s.match(/^rgba?\(([^)]+)\)$/i);if(m){const a=m[1].split(/[\s,\/]+/).filter(Boolean).map(parseFloat);return [a[0],a[1],a[2],a.length>3?a[3]:1];}
+ if(/^white$/i.test(s))return [255,255,255,1];if(/^black$/i.test(s))return [0,0,0,1];
+ return null;
+}
+function toHsl([r,g,b]){r/=255;g/=255;b/=255;const mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2;let h=0,s=0;if(mx!==mn){const d=mx-mn;s=l>.5?d/(2-mx-mn):d/(mx+mn);h=mx===r?(g-b)/d+(g<b?6:0):mx===g?(b-r)/d+2:(r-g)/d+4;h*=60;}return [h,s,l];}
+function hslStr(h,s,l,a){return 'hsla('+h.toFixed(0)+','+(s*100).toFixed(1)+'%,'+(l*100).toFixed(1)+'%,'+(+a.toFixed(3))+')';}
+const isLimeC=c=>{const [h,s,l]=toHsl(c);return h>58&&h<100&&s>.55&&l>.42;};
+const isColour=c=>{const [,s,l]=toHsl(c);return s>.3&&l>.18&&l<.82;};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function mapC(c,kind){
+ const [h,s,l]=toHsl(c),a=c[3];
+ if(isLimeC(c))return null;
+ if(isColour(c))return kind==='fg'&&l<.5?hslStr(h,s,.62,a):null;
+ const ns=Math.min(s,.14);
+ if(kind==='bg'&&l>.6&&a<.7)return null; /* see-through white on a coloured chip stays as it is */
+ if(kind==='bg'){if(l>.6)return hslStr(h,ns,clamp(.085+(l-.9)*.5,.06,.15),a);if(l<.25)return hslStr(h,ns,.17+l*.3,a);return hslStr(h,ns,clamp(1-l-.12,.2,.55),a);}
+ if(kind==='grad'){if(l>.6)return hslStr(h,ns,.125,a);if(l<.25)return hslStr(h,ns,.26,a);return hslStr(h,ns,clamp(1-l,.2,.6),a);}
+ if(kind==='bd'){if(l<.35)return hslStr(h,ns,.27,a);if(l>.6)return hslStr(h,ns,.17,a);return hslStr(h,ns,.35,a);}
+ if(kind==='sh'){if(l<.4)return 'rgba(0,0,0,'+(+Math.min(1,a*1.2).toFixed(3))+')';return 'rgba(255,255,255,'+(+(a*.05).toFixed(3))+')';}
+ /* fg */ if(l<.35)return hslStr(h,ns,clamp(.9-l*.4,.8,.92),a);if(l<.65)return hslStr(h,ns,clamp(1.05-l,.55,.78),a);return null;
+}
+const CRE=/#[0-9a-f]{3,8}\b|rgba?\([^)]*\)|\b(?:white|black)\b/gi;
+function mapVal(v,kind){let changed=false;const out=v.replace(CRE,m=>{const c=rgbOf(m);if(!c)return m;const n=mapC(c,kind);if(n==null)return m;changed=true;return n;});return changed?out:null;}
+const hasLime=v=>/var\(--acid|#d2ff3c|#ceff53|#c4f21f/i.test(v)||(v.match(CRE)||[]).some(m=>{const c=rgbOf(m);return c&&isLimeC(c);});
+function nightSel(sel){
+ return sel.split(/,(?![^()]*\))/).map(x=>{x=x.trim();if(!x)return '';
+  if(/\[data-theme=(?!"?journal)/.test(x)||/html\.v18Night/.test(x))return '';
+  if(/^html\b/.test(x))return x.replace(/^html/,'html.v18Night');
+  if(/^:root\b/.test(x))return x.replace(/^:root/,':root.v18Night');
+  return 'html.v18Night '+x;}).filter(Boolean).join(',');
+}
+const PROPS={'color':'fg','background-color':'bg','background-image':'grad','border-top-color':'bd','border-right-color':'bd','border-bottom-color':'bd','border-left-color':'bd','outline-color':'bd','box-shadow':'sh','fill':'fg','stroke':'fg','caret-color':'fg','text-decoration-color':'fg','column-rule-color':'bd'};
+function nightRule(r,out,lime){
+ const sel=nightSel(r.selectorText||'');if(!sel)return;
+ const st=r.style,decl=[];let isL=false;
+ /* a shorthand with var() leaves its longhands empty, so read the shorthand too */
+ {const sh=st.getPropertyValue('background');if(hasLime(st.getPropertyValue('background-color'))||(!/gradient/i.test(sh)&&hasLime(sh)))isL=true;}
+ for(let i=0;i<st.length;i++){const p=st[i];const v=st.getPropertyValue(p);if(!v)continue;
+  let kind=PROPS[p];
+  if(!kind&&p.startsWith('--'))kind=/ink|line|muted|text|fg/i.test(p)?'fg':/acid|lime|gold|accent/i.test(p)?'':'bg';
+  if(!kind)continue;
+  /* unchanged values are copied too, so a later theme rule (say background:transparent) still beats an earlier mapped one */
+  const m=kind==='fg'&&isL&&(p==='color'||p==='fill'||p==='stroke')?null:mapVal(v,kind);
+  if(m==null&&p.startsWith('--')&&!(v.match(CRE)||[]).length)continue;
+  decl.push(p+':'+(m==null?v:m)+(st.getPropertyPriority(p)?' !important':''));
+ }
+ /* a shorthand written with var() keeps its longhands empty: copy the shorthand itself */
+ [['background','bg'],['border','bd'],['border-top','bd'],['border-bottom','bd'],['border-left','bd'],['border-right','bd'],['border-color','bd'],['outline','bd']].forEach(([sh,kind])=>{
+  const v=st.getPropertyValue(sh);if(!v||!/var\(/.test(v))return;
+  const m=kind==='bg'&&/gradient/i.test(v)?mapVal(v,'grad'):mapVal(v,kind);
+  decl.unshift(sh+':'+(m==null?v:m)+(st.getPropertyPriority(sh)?' !important':''));});
+ if(decl.length)out.push(sel+'{'+decl.join(';')+'}');
+ if(isL)lime.push(sel);
+}
+function walk(rules,out,lime){
+ for(const r of rules){
+  try{
+   if(r.type===1)nightRule(r,out,lime);
+   else if(r.cssRules&&(r.type===4||r.type===12)){const sub=[],sl=[];walk(r.cssRules,sub,sl);if(sub.length)out.push('@media '+(r.media?r.media.mediaText:'all')+'{'+sub.join('\n')+'}');lime.push(...sl);}
+  }catch(err){fbError('building the night look',err);}
+ }
+}
+let nightSheets=-1;
+function buildNight(){
+ const sheets=[...document.styleSheets].filter(s=>!(s.ownerNode&&s.ownerNode.id==='v18NightCss'));
+ if(sheets.length===nightSheets&&$('v18NightCss'))return;
+ nightSheets=sheets.length;
+ const out=[],lime=[];
+ sheets.forEach(s=>{let rules=null;try{rules=s.cssRules;}catch(err){/* expected: a cross-origin sheet cannot be read; nothing in it to darken */}if(rules)walk(rules,out,lime);});
+ const css=out.join('\n')
+;
+ let st=$('v18NightCss');if(!st){st=document.createElement('style');st.id='v18NightCss';document.head.appendChild(st);}
+ st.textContent=css;
+}
+/* text sitting on a lime background stays ink: found from what is on screen, since a rule can't tell which theme rule wins */
+let limeAt=0,limeT=0;
+function limeScan(){
+ if(!html.classList.contains('v18Night')){document.querySelectorAll('.v18OnLime').forEach(e=>e.classList.remove('v18OnLime','v18Glw'));return;}
+ const now=Date.now();if(now-limeAt<400){if(!limeT)limeT=setTimeout(()=>{limeT=0;limeScan();},420);return;}
+ limeAt=now;
+ document.querySelectorAll('body *').forEach(e=>{
+  if(e.closest('svg')&&e.tagName!=='svg')return;
+  const had=e.classList.contains('v18OnLime');
+  if(!e.getClientRects().length){return;}
+  const c=rgbOf(getComputedStyle(e).backgroundColor||'');const on=!!(c&&c[3]>.5&&isLimeC(c));
+  if(on!==had){e.classList.toggle('v18OnLime',on);e.classList.toggle('v18Glw',on&&e.offsetHeight<110&&e.offsetWidth<500);}
+ });
+}
+let themeFlip=false;
+/* same rule as the app's own themeNow(): Midnight when picked, or when dark mode turns on by itself */
+function wantsDark(){
+ const c=readJSON('formbook-theme-v1',{});if(!isObj(c))return false;
+ if(c.auto==='system'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)return true;
+ if(c.auto==='night'){const h=new Date().getHours();if(h>=19||h<6)return true;}
+ return c.t==='midnight';
+}
+function night(){
+ const t=html.dataset.theme;
+ if(t==='midnight'&&cfg().night){
+  themeFlip=true;
+  try{buildNight();html.classList.add('v18Night');html.dataset.theme='journal';
+   const m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content','#0f100e');}
+  finally{themeFlip=false;}
+  return;
+ }
+ if(html.classList.contains('v18Night')&&(t!=='journal'||!cfg().night||!wantsDark())){
+  html.classList.remove('v18Night');
+  if(wantsDark()&&t==='journal'){const U=window.fbUp;if(U&&U.applyTheme)U.applyTheme();}
+ }
+}
+const themeMo=new MutationObserver(()=>{if(!themeFlip){try{night();photos();}catch(err){fbError('switching the night look',err);}}});
+
+/* ======================= 9. Loading skeletons ======================= */
+const SK_SEL='#cards .photo img, .u4Exs img, #detail img, .u5 img, .ppPhoto img, .u14Ph img, .phGrid img';
+function skelImgs(){
+ document.querySelectorAll(SK_SEL).forEach(img=>{
+  if(img.dataset.v18s)return;img.dataset.v18s='1';
+  if(img.complete)return; /* loaded, or already failed: a broken picture must never stay hidden */
+  img.classList.add('v18W');const p=img.parentElement;if(p)p.classList.add('v18Sk');
+ });
+}
+function imgDone(img){
+ if(!img.classList||!img.classList.contains('v18W'))return;
+ img.classList.remove('v18W');img.classList.add('v18Fi');
+ const p=img.parentElement;if(p&&!p.querySelector('img.v18W'))p.classList.remove('v18Sk');
+}
+document.addEventListener('load',ev=>{if(ev.target&&ev.target.tagName==='IMG')imgDone(ev.target);},true);
+document.addEventListener('error',ev=>{if(ev.target&&ev.target.tagName==='IMG')imgDone(ev.target);},true);
+
+/* ======================= 10. Muscle glow ======================= */
+const REG=['chest','shoulders','biceps','triceps','forearms','abdominals','quadriceps','adductors','abductors','glutes','hamstrings','calves','lats','middle back','traps','lower back'];
+const BACKV=new Set(['triceps','glutes','hamstrings','calves','lats','middle back','traps','lower back']);
+const NAMES={chest:['Chest','Ngực'],shoulders:['Shoulders','Vai'],biceps:['Biceps','Tay trước'],triceps:['Triceps','Tay sau'],forearms:['Forearms','Cẳng tay'],abdominals:['Abs','Bụng'],quadriceps:['Quads','Đùi trước'],adductors:['Inner thighs','Đùi trong'],abductors:['Outer hips','Hông ngoài'],glutes:['Glutes','Mông'],hamstrings:['Hamstrings','Đùi sau'],calves:['Calves','Bắp chân'],lats:['Lats','Xô'],'middle back':['Middle back','Lưng giữa'],traps:['Traps','Cầu vai'],'lower back':['Lower back','Lưng dưới']};
+const nm=r=>{const n=NAMES[r];return n?T(n[0],n[1]):r;};
+const imgCache={};
+function loadImg(src){if(!imgCache[src])imgCache[src]=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error('a body picture did not load'));i.src=src;});return imgCache[src];}
+const female=()=>{try{return localStorage.getItem('formbook-body-v1')==='female';}catch(err){/* expected: storage blocked; the man shows */return false;}};
+const layerCache={};
+async function glowLayer(view,regs,W,H){
+ const pre=female()?'f_':'',key=pre+view+'|'+regs.map(([r,w])=>r+':'+w).join(',')+'|'+W+'x'+H;
+ if(layerCache[key])return layerCache[key];
+ const ms=await Promise.all([0,1,2,3,4,5].map(k=>loadImg(heatImg[pre+'masks'+k+'_'+view])));
+ const tmp=document.createElement('canvas');tmp.width=W;tmp.height=H;const t=tmp.getContext('2d',{willReadFrequently:true});
+ const data=ms.map(m=>{t.clearRect(0,0,W,H);t.drawImage(m,0,0,W,H);return t.getImageData(0,0,W,H).data;});
+ const out=t.createImageData(W,H),o=out.data;const idx=regs.map(([r,w])=>[REG.indexOf(r),w]).filter(x=>x[0]>=0);
+ for(let i=0;i<W*H;i++){let a=0;for(const [g,w] of idx){const v=data[Math.floor(g/3)][i*4+g%3]/255*w;if(v>a)a=v;}o[i*4]=200;o[i*4+1]=255;o[i*4+2]=40;o[i*4+3]=Math.round(a*255);}
+ const c=document.createElement('canvas');c.width=W;c.height=H;c.getContext('2d').putImageData(out,0,0);
+ layerCache[key]=c;return c;
+}
+function musclesOf(id){
+ const e=exById(id);if(!e)return [];
+ const list=(Array.isArray(e.muscles)?e.muscles:[]).map(m=>String(m).toLowerCase()).filter(m=>REG.includes(m));
+ return list.map((m,i)=>[m,i?.5:1]);
+}
+function setsThisWeek(reg){
+ const ws=weekStartKey();let n=0;
+ const add=items=>(items||[]).forEach(d=>{if(!d)return;const mm=musclesOf(d.id);if(mm.length&&mm[0][0]===reg)n+=(d.sets||[]).length;});
+ try{(state.history||[]).forEach(h=>{if(h&&h.date&&dk(new Date(h.date))>=ws)add(h.items);});add(state.draft);}catch(err){fbError('counting sets this week for the muscle glow',err);}
+ return n;
+}
+let glowTimer=0;
+async function glowCard(id){
+ const regs=musclesOf(id);if(!regs.length)return;
+ const main=regs[0][0],view=BACKV.has(main)?'back':'front',pre=female()?'f_':'';
+ const base=heatImg&&heatImg[pre+'base_'+view];if(!base)return;
+ const old=$('v18Glow');if(old)old.remove();clearTimeout(glowTimer);
+ const n=setsThisWeek(main),goal=10;
+ const helpers=regs.slice(1).map(x=>nm(x[0]));
+ document.body.insertAdjacentHTML('beforeend','<div id="v18Glow" class="v18Glow" role="status"><div class="v18Body"><img alt="" src="'+base+'"></div><div class="v18GT"><span class="v18Eye">'+esc(T('Set logged','Đã ghi hiệp'))+'</span><b>'+esc(nm(main))+' +1 '+esc(T('set','hiệp'))+'</b>'
+  +(helpers.length?'<p>'+esc(T('Helped: ','Hỗ trợ: ')+helpers.join(', '))+'</p>':'')
+  +'<div class="v18Bar"><i style="width:'+Math.min(100,n/goal*100).toFixed(0)+'%"></i></div><small>'+esc(n+' '+T('of','/')+' '+goal+' '+T('sets this week','hiệp tuần này'))+'</small></div><button type="button" class="v18GX" aria-label="'+esc(T('Close','Đóng'))+'">×</button></div>');
+ const card=$('v18Glow');
+ try{const img=await loadImg(base);const lay=await glowLayer(view,regs,img.naturalWidth,img.naturalHeight);
+  if(!card.isConnected)return;const c=document.createElement('canvas');c.width=lay.width;c.height=lay.height;c.getContext('2d').drawImage(lay,0,0);c.className='glow'+(calm()?' still':'');card.querySelector('.v18Body').appendChild(c);
+ }catch(err){fbError('drawing the muscle glow',err);}
+ glowTimer=setTimeout(()=>{if(card.isConnected){card.classList.add('out');setTimeout(()=>card.remove(),300);}},calm()?2600:4200);
+}
+/* This week map: muscles trained today glow on top of the red heat map */
+function todayRegs(){
+ const today=dk(new Date()),c={};
+ const add=items=>(items||[]).forEach(d=>{if(!d||!(d.sets||[]).length)return;musclesOf(d.id).forEach(([r,w])=>{c[r]=Math.max(c[r]||0,w);});});
+ try{(state.history||[]).forEach(h=>{if(h&&h.date&&dk(new Date(h.date))===today)add(h.items);});add(state.draft);}catch(err){fbError('finding today\'s muscles for the glow',err);}
+ return Object.entries(c);
+}
+let weekBusy=false;
+async function weekGlow(){
+ if(weekBusy)return;
+ const on=cfg().glow;const regs=on?todayRegs():[];const key=(female()?'f':'m')+JSON.stringify(regs);
+ for(const [view,id] of [['front','heatFront'],['back','heatBack']]){
+  const cv=$(id);if(!cv||!cv.isConnected)continue;
+  let ov=cv.parentElement&&cv.parentElement.querySelector(':scope > canvas.v18WG[data-v="'+view+'"]');
+  if(!regs.length){if(ov)ov.remove();continue;}
+  if(ov&&ov.dataset.k===key&&ov.offsetWidth===cv.offsetWidth)continue;
+  if(!cv.offsetWidth)continue;
+  weekBusy=true;
+  try{const lay=await glowLayer(view,regs,cv.width,cv.height);
+   if(!ov){ov=document.createElement('canvas');ov.className='v18WG glow'+(calm()?' still':'');ov.dataset.v=view;ov.setAttribute('aria-hidden','true');cv.after(ov);
+    const p=cv.parentElement;if(p&&getComputedStyle(p).position==='static')p.style.position='relative';}
+   ov.width=lay.width;ov.height=lay.height;const g=ov.getContext('2d');g.clearRect(0,0,ov.width,ov.height);g.drawImage(lay,0,0);
+   ov.style.left=cv.offsetLeft+'px';ov.style.top=cv.offsetTop+'px';ov.style.width=cv.offsetWidth+'px';ov.style.height=cv.offsetHeight+'px';ov.dataset.k=key;
+  }catch(err){fbError('drawing today\'s glow on the muscle map',err);}
+  finally{weekBusy=false;}
+ }
+}
+/* a set counts when the draft grows after a set form is sent */
+let setsBefore=-1;
+const countSets=()=>{try{return (state.draft||[]).reduce((n,d)=>n+((d&&d.sets)||[]).length,0);}catch(err){fbError('counting sets for the muscle glow',err);return 0;}};
+document.addEventListener('submit',ev=>{const f=ev.target;if(f&&f.classList&&f.classList.contains('setform'))setsBefore=countSets();},true);
+document.addEventListener('submit',ev=>{
+ const f=ev.target;if(!f||!f.classList||!f.classList.contains('setform'))return;
+ const before=setsBefore,id=f.dataset.id;setsBefore=-1;
+ setTimeout(()=>{try{if(cfg().glow&&before>=0&&countSets()>before&&id&&!$('upBurst'))glowCard(id);}catch(err){fbError('showing the muscle glow',err);}},0);
+});
+
+/* ======================= Me › Look and motion ======================= */
+const ROWS=[['motion','arrows',['Smooth screen changes','Chuyển màn hình mượt'],['Screens slide and fade','Màn hình trượt và mờ dần']],
+ ['rings','focus',['Rings on Today','Vòng tròn ở Hôm nay'],['Rings instead of the 3 tiles','Vòng tròn thay cho 3 ô']],
+ ['photos','camera',['Photo headers','Ảnh đầu trang'],['A soft picture behind each title','Ảnh mờ sau mỗi tiêu đề']],
+ ['party','trophy',['Celebrations','Ăn mừng'],['Confetti and a buzz for a new best or a finished workout','Pháo giấy và rung khi lập kỷ lục hoặc tập xong']],
+ ['glow','bolt',['Muscle glow','Cơ phát sáng'],['After each set, the worked muscles glow','Sau mỗi hiệp, nhóm cơ vừa tập sáng lên']],
+ ['night','star',['Night Journal','Nhật ký ban đêm'],['Dark mode keeps the Journal look','Chế độ tối giữ giao diện Nhật ký']]];
+function lookOpen(){
+ const U2=window.fbUp2||{};if(!U2.sheet)throw new Error('sheets are not ready');
+ const c=cfg();handDefs();
+ U2.sheet('v18LookDlg',T('Look and motion','Giao diện và chuyển động'),
+  '<p class="v18Note">'+esc(T('Turn any of these off. Phones set to "Reduce motion" always get the calm version.','Tắt bất kỳ mục nào. Điện thoại bật "Giảm chuyển động" luôn dùng bản nhẹ nhàng.'))+'</p>'
+  +ROWS.map(([k,i,a,b])=>'<button type="button" class="nvTog v18Tog" data-v18set="'+k+'" aria-pressed="'+c[k]+'"><span>'+ic(i)+'<span><b>'+esc(T(a[0],a[1]))+'</b><small>'+esc(T(b[0],b[1]))+'</small></span></span><i></i></button>').join('')
+  +'<p class="v18Note">'+esc(T('Night Journal shows when you pick Midnight in Theme, or when dark mode turns on by itself.','Nhật ký ban đêm hiện khi chọn Midnight trong Giao diện, hoặc khi chế độ tối tự bật.'))+'</p>',
+  '<button class="cta" data-u2close="1">'+T('Done','Xong')+'</button>','v18LookSheet');
+}
+function meRow(){
+ const y=$('u3You');if(!y||!y.open)return;
+ const list=y.querySelector('.sxBody .u4Me .u4List')||y.querySelector('.sxBody .u4List');if(!list||$('v18MeLook'))return;
+ const after=list.querySelector('#nvMeWords')||list.querySelector('#abMeRow')||list.lastElementChild;
+ const h='<button type="button" class="u4Li" id="v18MeLook" data-v18open="1"><span class="u4Ic">🎨</span><span class="u4Grow"><b>'+T('Look and motion','Giao diện và chuyển động')+'</b><small>'+T('Rings, photos, celebrations, night look','Vòng tròn, ảnh, ăn mừng, giao diện ban đêm')+'</small></span><span class="u4Gt">›</span></button>';
+ if(after)after.insertAdjacentHTML('beforebegin',h);else list.insertAdjacentHTML('beforeend',h);
+}
+function apply(){
+ const c=cfg();
+ html.classList.toggle('v18Mo',c.motion&&!calm());
+ html.classList.toggle('v18Party',c.party);
+}
+
+/* ======================= wiring ======================= */
+let busy=false,timer=0;
+function run(){
+ if(busy)return;busy=true;
+ try{
+  apply();handDefs();night();limeScan();iconize();bigFacts();photos();rings();party();skelImgs();meRow();
+  if(tab()==='workout')weekGlow().catch(err=>fbError('drawing today\'s muscle glow',err));
+ }catch(err){fbError('updating the look',err);}
+ finally{mo.takeRecords();busy=false;}
+}
+function soon(){if(timer)return;timer=setTimeout(()=>{timer=0;run();},80);} /* throttle, not debounce: some screens change every frame */
+const mo=new MutationObserver(()=>{if(!busy)soon();});
+mo.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open','hidden','aria-current','aria-pressed','aria-selected','src']});
+themeMo.observe(html,{attributes:true,attributeFilter:['data-theme']});
+const fx=$('facts');if(fx)factsMo.observe(fx,{childList:true,subtree:true,characterData:true});
+window.addEventListener('hashchange',()=>{onTab();soon();});
+document.addEventListener('click',ev=>{
+ const t=ev.target;if(!t||!t.closest)return;
+ try{
+  const r=t.closest('[data-v18tile]');if(r){ev.preventDefault();ringTap(Number(r.dataset.v18tile));return;}
+  if(t.closest('#v18Glow')){const g=$('v18Glow');if(g)g.remove();return;}
+  if(t.closest('[data-v18open]')){const y=$('u3You');if(y&&y.open)y.close();lookOpen();return;}
+  const s=t.closest('[data-v18set]');
+  if(s){const k=s.dataset.v18set,v=cfg();v[k]=!v[k];save(v);s.setAttribute('aria-pressed',String(v[k]));
+   if(k==='night'){if(v[k]){const U=window.fbUp;if(U&&U.applyTheme)U.applyTheme();}else night();}
+   run();return;}
+ }catch(err){fbError('using a look button',err);}
+},true);
+window.fbLook={cfg,run,ringData,buildNight,glowCard,icons:P};
+onTab();run();
 })();
 </script>
 </body></html>
