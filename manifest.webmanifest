@@ -1,6 +1,6 @@
 {
-  "name": "Formbook by Trekt",
-  "short_name": "Formbook",
+  "name": "Trucefit 8996",
+  "short_name": "Trucefit",
   "description": "Exercise guides, workout log and food tracker.",
   "start_url": "./",
   "scope": "./",
@@ -21,7 +21,7 @@
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
