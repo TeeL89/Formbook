@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.33.261218', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.34.261218', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -1726,7 +1726,7 @@ html[data-theme=journal] .photo.u5Drawn img,html[data-theme=journal] .u5Study im
 .u5Pb::before{content:"★ "}
 </style></head><body>
 <script type="application/json" id="u3Muscles">{"Barbell_Bench_Press_-_Medium_Grip":[["chest"],["shoulders","triceps"]],"Barbell_Squat":[["quadriceps"],["calves","glutes","hamstrings","lower back"]],"Seated_Cable_Rows":[["middle back"],["biceps","lats","shoulders"]],"Dumbbell_Shoulder_Press":[["shoulders"],["triceps"]],"Dumbbell_Bicep_Curl":[["biceps"],["forearms"]],"Plank":[["abdominals"],[]],"Barbell_Deadlift":[["lower back"],["calves","forearms","glutes","hamstrings","lats","middle back","quadriceps","traps"]],"Incline_Dumbbell_Press":[["chest"],["shoulders","triceps"]],"Goblet_Squat":[["quadriceps"],["calves","glutes","hamstrings","shoulders"]],"Wide-Grip_Lat_Pulldown":[["lats"],["biceps","middle back","shoulders"]],"Side_Lateral_Raise":[["shoulders"],[]],"Hammer_Curls":[["biceps"],[]],"Pushups":[["chest"],["shoulders","triceps"]],"Leg_Press":[["quadriceps"],["calves","glutes","hamstrings"]],"One-Arm_Dumbbell_Row":[["middle back"],["biceps","lats","shoulders"]],"Triceps_Pushdown":[["triceps"],[]],"Crunches":[["abdominals"],[]],"Flat_Bench_Lying_Leg_Raise":[["abdominals"],[]],"Dumbbell_Lunges":[["quadriceps"],["calves","glutes","hamstrings"]],"Pullups":[["lats"],["biceps","middle back"]],"Leg_Extensions":[["quadriceps"],[]],"Lying_Leg_Curls":[["hamstrings"],[]],"Standing_Calf_Raises":[["calves"],[]],"Bodyweight_Squat":[["quadriceps"],["glutes","hamstrings"]],"Romanian_Deadlift":[["hamstrings"],["calves","glutes","lower back"]],"Split_Squat_with_Dumbbells":[["quadriceps"],["glutes","hamstrings"]],"Barbell_Hip_Thrust":[["glutes"],["calves","hamstrings"]],"Hack_Squat":[["quadriceps"],["calves","glutes","hamstrings"]],"Seated_Leg_Curl":[["hamstrings"],[]],"Butterfly":[["chest"],[]],"Dumbbell_Bench_Press":[["chest"],["shoulders","triceps"]],"Cable_Crossover":[["chest"],["shoulders"]],"Leverage_Chest_Press":[["chest"],["shoulders","triceps"]],"Lying_T-Bar_Row":[["middle back"],["biceps","lats"]],"Bent_Over_Barbell_Row":[["middle back"],["biceps","lats","shoulders"]],"Chin-Up":[["lats"],["biceps","forearms","middle back"]],"Close-Grip_Front_Lat_Pulldown":[["lats"],["biceps","middle back","shoulders"]],"Face_Pull":[["shoulders"],["middle back"]],"Reverse_Machine_Flyes":[["shoulders"],[]],"Cable_Seated_Lateral_Raise":[["shoulders"],["middle back","traps"]],"Preacher_Curl":[["biceps"],[]],"Cable_Rope_Overhead_Triceps_Extension":[["triceps"],[]],"EZ-Bar_Skullcrusher":[["triceps"],["forearms"]],"Barbell_Curl":[["biceps"],["forearms"]],"Cable_Crunch":[["abdominals"],[]],"Ab_Roller":[["abdominals"],["shoulders"]],"Hanging_Leg_Raise":[["abdominals"],[]],"Dead_Bug":[["abdominals"],[]],"Incline_Push-Up":[["chest"],["shoulders","triceps"]],"Barbell_Incline_Bench_Press_-_Medium_Grip":[["chest"],["shoulders","triceps"]],"Dumbbell_Flyes":[["chest"],[]],"Dips_-_Chest_Version":[["chest"],["shoulders","triceps"]],"Decline_Dumbbell_Bench_Press":[["chest"],["shoulders","triceps"]],"Barbell_Overhead_Press":[["shoulders"],["triceps","traps"]],"Arnold_Press":[["shoulders"],["triceps"]],"Dumbbell_Front_Raise":[["shoulders"],[]],"Machine_Shoulder_Press":[["shoulders"],["triceps","traps"]],"Bent_Over_Dumbbell_Reverse_Fly":[["shoulders"],["middle back"]],"Band_Pull_Apart":[["shoulders"],["middle back","traps"]],"Band_External_Rotation":[["shoulders"],[]],"Pike_Push-Up":[["shoulders"],["triceps","chest"]],"Close-Grip_Barbell_Bench_Press":[["triceps"],["chest","shoulders"]],"Bench_Dip":[["triceps"],["chest","shoulders"]],"Standing_Cable_Curl":[["biceps"],["forearms"]],"Incline_Dumbbell_Curl":[["biceps"],[]],"Band_Biceps_Curl":[["biceps"],["forearms"]],"Dumbbell_Overhead_Triceps_Extension":[["triceps"],[]],"Dumbbell_Wrist_Curl":[["forearms"],[]],"Reverse_Barbell_Curl":[["biceps"],["forearms"]],"Inverted_Row":[["middle back"],["lats"]],"Straight-Arm_Cable_Pulldown":[["lats"],["triceps"]],"Band_Seated_Row":[["middle back"],["lats","biceps"]],"Back_Extension":[["lower back"],["glutes","hamstrings"]],"Dumbbell_Shrug":[["traps"],[]],"Superman":[["lower back"],["glutes","hamstrings"]],"Assisted_Pull-Up_Machine":[["lats"],["biceps","middle back"]],"Glute_Bridge":[["glutes"],["hamstrings"]],"Cable_Glute_Kickback":[["glutes"],["hamstrings"]],"Hip_Abduction_Machine":[["abductors"],["glutes"]],"Hip_Adduction_Machine":[["adductors"],[]],"Seated_Calf_Raise":[["calves"],[]],"Single-Leg_Calf_Raise":[["calves"],[]],"Dumbbell_Step-Up":[["quadriceps"],["glutes","hamstrings","calves"]],"Barbell_Front_Squat":[["quadriceps"],["glutes","abdominals"]],"Kettlebell_Swing":[["hamstrings"],["glutes","lower back","shoulders"]],"Band_Lateral_Walk":[["abductors"],["glutes"]],"Wall_Sit":[["quadriceps"],["glutes"]],"Nordic_Hamstring_Curl":[["hamstrings"],["glutes","calves"]],"Single-Leg_Romanian_Deadlift":[["hamstrings"],["glutes"]],"Band_Chest_Press":[["chest"],["triceps","shoulders"]],"Side_Plank":[["abdominals"],["abductors","shoulders"]],"Russian_Twist":[["abdominals"],["lower back"]],"Pallof_Press":[["abdominals"],["chest","shoulders","triceps"]],"Bicycle_Crunch":[["abdominals"],[]],"Bird_Dog":[["abdominals"],["lower back"]],"Hollow_Body_Hold":[["abdominals"],[]],"Mountain_Climber":[["abdominals"],["shoulders"]],"Cable_Woodchop":[["abdominals"],["shoulders"]],"Burpee":[["quadriceps"],["chest","shoulders"]],"Farmers_Carry":[["forearms"],["traps","abdominals"]],"Dumbbell_Thruster":[["quadriceps"],["shoulders","glutes","triceps"]],"Jump_Rope":[["calves"],["shoulders"]],"Kettlebell_Turkish_Get-Up":[["shoulders"],["abdominals","glutes"]],"Cat_Cow":[["lower back"],["middle back"]],"Worlds_Greatest_Stretch":[["hamstrings"],["calves","glutes","quadriceps"]],"Ninety_Ninety_Hip_Switch":[["glutes"],["abductors","adductors"]],"Half-Kneeling_Hip_Flexor_Stretch":[["quadriceps"],[]],"Thoracic_Open_Book":[["middle back"],["chest"]],"Deep_Squat_Hold":[["quadriceps"],["adductors","calves"]],"Knee_To_Wall_Ankle_Mobilisation":[["calves"],[]],"Doorway_Chest_Stretch":[["chest"],["shoulders"]],"Band_Shoulder_Pass-Through":[["shoulders"],["chest"]]}</script>
-<script type="text/plain" id="u2SpinData" data-pack="packs/spin-2.33.261218.json"></script>
+<script type="text/plain" id="u2SpinData" data-pack="packs/spin-2.34.261218.json"></script>
 <noscript><p style="padding:1rem;background:#ceff53;color:#191d18">Open this file in a browser with JavaScript enabled to browse exercises and log workouts.</p></noscript>
 <header><div class="wrap bar"><a class="brand" href="#library" aria-label="Trucefit 8996 home"><span class="lgStamp" aria-hidden="true"></span>TRUCEFIT</a><nav aria-label="Main navigation"><a href="#library">Library</a><a href="#saved">Saved</a><a href="#workout">Workout log</a><a href="#food">Food</a></nav><button id="bkChip" class="bkChip" aria-haspopup="dialog"><i aria-hidden="true"></i>Backup<small id="bkWhen"></small></button><button id="errChip" class="errChip" hidden></button><span class="signature">8996</span></div></header>
 <main>
@@ -1747,7 +1747,7 @@ html[data-theme=journal] .photo.u5Drawn img,html[data-theme=journal] .u5Study im
 <div class="actions"><button class="minor" id="bkRestore">Choose a backup file…</button></div><input type="file" id="bkFile" hidden>
 <div id="bkPreview" hidden></div><div id="bkMsg" class="bkMsg" role="status" hidden></div><div id="bkUndoBox" hidden></div>
 <p class="bkTip">Trucefit keeps your data in this browser, at this web address. Opened the link inside WhatsApp? Open it in Safari or Chrome first, so your data stays in one place.</p></div></dialog><!-- end of backup and restore --><div id="toast" role="status"></div>
-<script type="application/json" id="u5Frames" data-pack="packs/frames-2.33.261218.json"></script><script id="td27Hub">
+<script type="application/json" id="u5Frames" data-pack="packs/frames-2.34.261218.json"></script><script id="td27Hub">
 /* Formbook 2.27 (tidy-up item 23): one page watcher and one Today manager.
    Before 2.27, 12 add-on layers each watched the page on their own (40 MutationObservers). After a Today redraw
    they ran one after another over several frames, and one of them rebuilt the top box a second time (losing the
@@ -5968,7 +5968,7 @@ catch(err){ fbError('starting the movement study',err); }
 
 render();
 </script>
-<script type="application/json" id="foodData" data-pack="packs/food-2.33.261218.json"></script><script>/* Formbook Food tab: food search, portions, daily calories, protein, carbs, fat, free sugar and salt.
+<script type="application/json" id="foodData" data-pack="packs/food-2.34.261218.json"></script><script>/* Formbook Food tab: food search, portions, daily calories, protein, carbs, fat, free sugar and salt.
    Food data: FSANZ AUSNUT 2023 and AFCD Release 3 (per 100 g), plus Formbook's Vietnamese recipe estimates.
    Saved in localStorage 'formbook-food-v1'. Uses $, escapeText, notice and fbError from the main script. */
 (function(){ /* wrapped so food names never clash with other Formbook scripts; only renderFoodTab and FOOD_LIST are global */
@@ -6848,10 +6848,10 @@ function renderFoodTab(){
  const fc=document.getElementById('foodCreditsClose'); if(fc) fc.addEventListener('click',()=>$('foodCreditsDlg').close());}
 window.renderFoodTab=renderFoodTab; window.FOOD_LIST=FOOD_LIST;
 /* 2.0: the welcome steps put favourite foods first in Recent */
-window.fbFood={day:()=>foodDay,/*b20*/refresh:()=>{if(foodBuilt)refreshDay();},dropT:(d,ts)=>{const l=food.days[d]||[];const n=l.length;food.days[d]=l.filter(e=>!(e&&ts.includes(e.t)));if(!food.days[d].length)delete food.days[d];if(n!==(food.days[d]||[]).length){persistFood();if(foodBuilt&&d===foodDay)refreshDay();}},putBack:(d,items)=>{const l=food.days[d]=food.days[d]||[];items.forEach(x=>{if(x&&!l.some(e=>e&&e.t===x.t))l.push(x);});l.sort((a,b)=>a.t-b.t);persistFood();if(foodBuilt&&d===foodDay)refreshDay();},/*nvcopy*/copyDay:(from,to)=>{const src=(food.days[from]||[]).filter(e=>e&&!e.sp);if(!src.length||from===to)return 0;let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));const l=food.days[to]=food.days[to]||[],added=[];src.forEach(e=>{l.push(Object.assign({},e,{t}));added.push(t);t++;});persistFood();if(foodBuilt&&to===foodDay)refreshDay();if(typeof showUndo==='function')showUndo(src.length+(src.length===1?' food':' foods')+' copied from yesterday',{day:to,added});return src.length;},list:d=>food.days[d]||[],suppSet:(d,sp,x)=>{const l=food.days[d]=food.days[d]||[];const i=l.findIndex(e=>e&&e.sp===sp);if(i>=0)l.splice(i,1);if(x){let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));l.push(Object.assign({t,sp,id:'supp:'+sp,meal:'Snacks',grams:0,q:1,u:'serve',s:0,na:0},x));}if(!l.length)delete food.days[d];persistFood();if(foodBuilt&&d===foodDay)refreshDay();},hasTarget:()=>!!food.target,goal:()=>food.target&&food.target.prof?Number(food.target.prof.goal):null,favourites:ids=>{const ok=ids.filter(id=>foodById.has(id));if(!ok.length)return 0;food.recent=[...ok,...food.recent.filter(x=>!ok.includes(x))].slice(0,30);persistFood();return ok.length;}};
+window.fbFood={day:()=>foodDay,/*b20*/refresh:()=>{if(foodBuilt)refreshDay();},dropT:(d,ts)=>{const l=food.days[d]||[];const n=l.length;food.days[d]=l.filter(e=>!(e&&ts.includes(e.t)));if(!food.days[d].length)delete food.days[d];if(n!==(food.days[d]||[]).length){persistFood();if(foodBuilt&&d===foodDay)refreshDay();}},putBack:(d,items)=>{const l=food.days[d]=food.days[d]||[];items.forEach(x=>{if(x&&!l.some(e=>e&&e.t===x.t))l.push(x);});l.sort((a,b)=>a.t-b.t);persistFood();if(foodBuilt&&d===foodDay)refreshDay();},/*nvcopy*/copyDay:(from,to)=>{const src=(food.days[from]||[]).filter(e=>e&&!e.sp);if(!src.length||from===to)return 0;let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));const l=food.days[to]=food.days[to]||[],added=[];src.forEach(e=>{l.push(Object.assign({},e,{t}));added.push(t);t++;});persistFood();if(foodBuilt&&to===foodDay)refreshDay();if(typeof showUndo==='function')showUndo(src.length+(src.length===1?' food':' foods')+' copied from yesterday',{day:to,added});return src.length;},list:d=>food.days[d]||[],suppSet:(d,sp,x)=>{const l=food.days[d]=food.days[d]||[];const i=l.findIndex(e=>e&&e.sp===sp);if(i>=0)l.splice(i,1);if(x){let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));l.push(Object.assign({t,sp,id:'supp:'+sp,meal:'Snacks',grams:0,q:1,u:'serve',s:0,na:0},x));}if(!l.length)delete food.days[d];persistFood();if(foodBuilt&&d===foodDay)refreshDay();},hasTarget:()=>!!food.target,/*fv*/target:()=>food.target,water:()=>loadWater(),goal:()=>food.target&&food.target.prof?Number(food.target.prof.goal):null,favourites:ids=>{const ok=ids.filter(id=>foodById.has(id));if(!ok.length)return 0;food.recent=[...ok,...food.recent.filter(x=>!ok.includes(x))].slice(0,30);persistFood();return ok.length;}};
 if(view()==='food') render();
 })();
-</script><script type="text/plain" id="zxingLib" data-pack="packs/zxing-2.33.261218.js"></script><script type="text/plain" id="zxing-license">ZXing for JavaScript (@zxing/library 0.23.0), https://github.com/zxing-js/library
+</script><script type="text/plain" id="zxingLib" data-pack="packs/zxing-2.34.261218.js"></script><script type="text/plain" id="zxing-license">ZXing for JavaScript (@zxing/library 0.23.0), https://github.com/zxing-js/library
 Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -11753,7 +11753,7 @@ function startSw(){
  }).catch(err=>report('saving Trucefit for offline use',err));
 }
 /* "What's new" after an update (both links) */
-const NOTES={/*fx33*/'2.33':[['Night look: Me rows (You, Look and text, Help, Your data) are dark and readable again','Giao diện đêm: các mục trong Tôi đã tối và dễ đọc lại'],['Night look: Food\'s + Add buttons are readable','Giao diện đêm: nút + Thêm ở Ăn uống dễ đọc hơn']],/*s32*/'2.32':[['New people start simple: Today, Train and Learn, then more opens as they train. Change it in Me › What you see','Người mới bắt đầu đơn giản: Hôm nay, Tập và Học, rồi mở dần khi tập. Đổi trong Tôi › Bạn muốn thấy gì'],['Welcome is now 2 questions, with Vietnamese fixed','Phần chào mừng còn 2 câu hỏi, đã sửa tiếng Việt']],/*h31*/'2.31':[['iPhone: put Trucefit on your Home Screen. Steps any time in Me › Help','iPhone: đưa Trucefit ra màn hình chính. Xem các bước trong Tôi › Trợ giúp'],['Exercise page: the muscle map switches with Man / Woman','Trang bài tập: bản đồ cơ đổi theo Nam / Nữ']],/*w30*/'2.30':[['Train: a barbell loads up with a plate for every set, and a new best gets an ink stamp','Tập: thanh đòn thêm bánh tạ mỗi hiệp, kỷ lục mới có con dấu mực'],['Today: a water glass that fills, and your streak as a brush stroke','Hôm nay: ly nước đầy dần và chuỗi ngày tập là một nét cọ'],['Progress › Lifts: what you lifted this week, from a car to a jet plane','Tiến bộ › Sức mạnh: tuần này bạn nâng được gì, từ ô tô đến máy bay']],/*fx29*/'2.29':[['Train: the + button and notes no longer cover the rest timer','Tập: nút + và ghi chú không còn che đồng hồ nghỉ'],['A removed exercise can be brought back from What I changed','Bài đã bỏ có thể lấy lại trong Những gì tôi đã đổi']],/*lg28*/'2.28':[['New name and logo: Trucefit 8996','Tên và logo mới: Trucefit 8996']],/*td27*/'2.27':[['Today draws in one go: smoother, and the Quick log row stays after adding water','Trang Hôm nay vẽ một lần: mượt hơn, dòng Ghi nhanh không bị mất khi thêm nước'],['Behind the scenes: the add-ons share one page watcher','Phía sau: các phần bổ sung dùng chung một bộ theo dõi trang']],/*td26*/'2.26':[['Me is four short groups: You, Look and text, Help, Your data','Tôi gọn thành 4 nhóm: Bạn, Giao diện và chữ, Trợ giúp, Dữ liệu'],['One Look page with Journal, Night and Auto','Một trang Giao diện: Nhật ký, Ban đêm, Tự động'],['A lighter app: old layout and the turning body removed','App nhẹ hơn: bỏ bố cục cũ và cơ thể xoay']],/*td25*/'2.25':[['Progress has it all: Weight, Body, Lifts, Records','Tiến bộ gom hết: Cân nặng, Cơ thể, Sức mạnh, Kỷ lục'],['One My muscles map with Week, Month and Year','Một bản đồ Cơ bắp của tôi theo Tuần, Tháng, Năm'],['One Plans list, a shorter Learn and exercise page','Một danh sách giáo án, trang Học và bài tập gọn hơn']],/*td24*/'2.24':[['Today has one box that tells you the next step','Hôm nay có một ô chỉ bạn việc tiếp theo'],['Exercises come first while you train','Bài tập hiện lên đầu khi bạn đang tập'],['Simpler Today, Train and Me','Hôm nay, Tập và Tôi gọn hơn']],/*cd23*/'2.23':[['Tidier exercise cards: smaller labels, more picture','Thẻ bài tập gọn hơn: nhãn nhỏ hơn, hình rõ hơn'],['New Grid / List switch on Learn','Nút mới Lưới / Danh sách ở tab Học']],'2.22':[['Fixed: Simple mode\'s big Today buttons no longer disappear','Đã sửa: các nút lớn ở Hôm nay (chế độ đơn giản) không còn biến mất']],'2.21':[['Opens much faster: Today first, pictures follow','Mở nhanh hơn nhiều: Hôm nay hiện trước, hình theo sau'],['Works with no signal (family link)','Dùng được khi không có sóng (link gia đình)'],['Tabs switch faster and remember where you were','Chuyển tab nhanh hơn và nhớ chỗ bạn đang xem'],['Buttons press down the moment you touch them','Nút lún xuống ngay khi bạn chạm']]};
+const NOTES={/*fv*/'2.34':[['Food: meals come first, with short dish names and a protein / carbs / fat bar under each food','Ăn uống: các bữa lên đầu, tên món ngắn gọn và thanh đạm / tinh bột / béo dưới mỗi món'],['Food: the calorie ring shows each meal, plus salt and sugar gauges that tell you where the salt came from','Ăn uống: vòng calo chia theo bữa, thêm đồng hồ muối và đường cho biết muối đến từ món nào'],['Food: water is a bottle you can tap, and an ink stamp lands when you reach your protein or water goal','Ăn uống: nước là một chai bạn chạm để thêm, và có con dấu khi bạn đạt mục tiêu đạm hoặc nước']],/*fx33*/'2.33':[['Night look: Me rows (You, Look and text, Help, Your data) are dark and readable again','Giao diện đêm: các mục trong Tôi đã tối và dễ đọc lại'],['Night look: Food\'s + Add buttons are readable','Giao diện đêm: nút + Thêm ở Ăn uống dễ đọc hơn']],/*s32*/'2.32':[['New people start simple: Today, Train and Learn, then more opens as they train. Change it in Me › What you see','Người mới bắt đầu đơn giản: Hôm nay, Tập và Học, rồi mở dần khi tập. Đổi trong Tôi › Bạn muốn thấy gì'],['Welcome is now 2 questions, with Vietnamese fixed','Phần chào mừng còn 2 câu hỏi, đã sửa tiếng Việt']],/*h31*/'2.31':[['iPhone: put Trucefit on your Home Screen. Steps any time in Me › Help','iPhone: đưa Trucefit ra màn hình chính. Xem các bước trong Tôi › Trợ giúp'],['Exercise page: the muscle map switches with Man / Woman','Trang bài tập: bản đồ cơ đổi theo Nam / Nữ']],/*w30*/'2.30':[['Train: a barbell loads up with a plate for every set, and a new best gets an ink stamp','Tập: thanh đòn thêm bánh tạ mỗi hiệp, kỷ lục mới có con dấu mực'],['Today: a water glass that fills, and your streak as a brush stroke','Hôm nay: ly nước đầy dần và chuỗi ngày tập là một nét cọ'],['Progress › Lifts: what you lifted this week, from a car to a jet plane','Tiến bộ › Sức mạnh: tuần này bạn nâng được gì, từ ô tô đến máy bay']],/*fx29*/'2.29':[['Train: the + button and notes no longer cover the rest timer','Tập: nút + và ghi chú không còn che đồng hồ nghỉ'],['A removed exercise can be brought back from What I changed','Bài đã bỏ có thể lấy lại trong Những gì tôi đã đổi']],/*lg28*/'2.28':[['New name and logo: Trucefit 8996','Tên và logo mới: Trucefit 8996']],/*td27*/'2.27':[['Today draws in one go: smoother, and the Quick log row stays after adding water','Trang Hôm nay vẽ một lần: mượt hơn, dòng Ghi nhanh không bị mất khi thêm nước'],['Behind the scenes: the add-ons share one page watcher','Phía sau: các phần bổ sung dùng chung một bộ theo dõi trang']],/*td26*/'2.26':[['Me is four short groups: You, Look and text, Help, Your data','Tôi gọn thành 4 nhóm: Bạn, Giao diện và chữ, Trợ giúp, Dữ liệu'],['One Look page with Journal, Night and Auto','Một trang Giao diện: Nhật ký, Ban đêm, Tự động'],['A lighter app: old layout and the turning body removed','App nhẹ hơn: bỏ bố cục cũ và cơ thể xoay']],/*td25*/'2.25':[['Progress has it all: Weight, Body, Lifts, Records','Tiến bộ gom hết: Cân nặng, Cơ thể, Sức mạnh, Kỷ lục'],['One My muscles map with Week, Month and Year','Một bản đồ Cơ bắp của tôi theo Tuần, Tháng, Năm'],['One Plans list, a shorter Learn and exercise page','Một danh sách giáo án, trang Học và bài tập gọn hơn']],/*td24*/'2.24':[['Today has one box that tells you the next step','Hôm nay có một ô chỉ bạn việc tiếp theo'],['Exercises come first while you train','Bài tập hiện lên đầu khi bạn đang tập'],['Simpler Today, Train and Me','Hôm nay, Tập và Tôi gọn hơn']],/*cd23*/'2.23':[['Tidier exercise cards: smaller labels, more picture','Thẻ bài tập gọn hơn: nhãn nhỏ hơn, hình rõ hơn'],['New Grid / List switch on Learn','Nút mới Lưới / Danh sách ở tab Học']],'2.22':[['Fixed: Simple mode\'s big Today buttons no longer disappear','Đã sửa: các nút lớn ở Hôm nay (chế độ đơn giản) không còn biến mất']],'2.21':[['Opens much faster: Today first, pictures follow','Mở nhanh hơn nhiều: Hôm nay hiện trước, hình theo sau'],['Works with no signal (family link)','Dùng được khi không có sóng (link gia đình)'],['Tabs switch faster and remember where you were','Chuyển tab nhanh hơn và nhớ chỗ bạn đang xem'],['Buttons press down the moment you touch them','Nút lún xuống ngay khi bạn chạm']]};
 function whatsNew(){
  let seen=null;try{seen=localStorage.getItem(SEEN);}catch(err){report('reading the last version seen',err);return;}
  const v=String(window.fbVersion||'');if(!v)return;
@@ -13029,6 +13029,307 @@ function boot(){
 }
 window.fbStep={welcomeOpen,welcomeDone,wzExtra,allow,active,open:()=>open(),cfg,check,apply,newPerson:NEWPERSON,stashNew,AT,setMode,LOAD};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();
+</script>
+<style id="fvCss">/* Trucefit Food looks (V1 V2 V4 V5 V8 V9 V10), prefix fv */
+#food{--fvInk:#191d18;--fvTrack:#e4e7de;--fvCard:#fff;--fvLine:#191d18;--fvMuted:#51594d}
+html.v18Night #food{--fvInk:#ece7da;--fvTrack:#ffffff14;--fvCard:#1b1d18;--fvLine:#5a5d54;--fvMuted:#a9a593}
+
+/* V2 short names + round remove button */
+#fMeals .fvItem .itemOpen .fvN{display:block;font:700 19px/1.15 var(--title);letter-spacing:.01em;color:var(--fvInk)}
+#fMeals .fvItem .itemOpen .fvL{display:block;color:var(--fvMuted);font-size:13px;line-height:1.3;margin-top:2px;opacity:.85}
+#fMeals .fvItem .mac{display:none!important}
+#fMeals .fvItem{grid-template-columns:minmax(0,1fr) auto 48px!important;row-gap:4px}
+#fMeals .fvItem [data-remove]{width:48px!important;height:48px!important;min-width:0!important;padding:0!important;margin:0!important;display:grid!important;place-items:center;background:none;border:0;font-size:0!important;color:var(--fvInk)}
+#fMeals .fvItem [data-remove]::before{content:'×';display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1.5px solid #c9cdc2;background:var(--fvCard);font:400 22px/1 system-ui;color:var(--fvInk)}
+#fMeals .fvItem [data-remove]::after{display:none!important;content:none!important}
+html.v18Night #fMeals .fvItem [data-remove]::before{border-color:#4a4d44}
+
+/* V5 mini bars */
+.fv5{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin:0 0 2px;min-width:0}
+.fv5b{flex:1;display:flex;height:8px;border-radius:8px;overflow:hidden;background:var(--fvTrack);min-width:40px}
+.fv5b i{display:block;height:100%}.fv5b .p{background:#5fa82b}.fv5b .c{background:#f2b134}.fv5b .f{background:var(--fvInk)}
+.fv5 small{font:600 12px ui-monospace,monospace;color:var(--fvMuted);white-space:nowrap}
+.fv5 em{font:700 12px system-ui;font-style:normal;background:#e3f5c9;color:#2c5a0e;border-radius:999px;padding:2px 8px;white-space:nowrap}
+html.v18Night .fv5 em{background:#2c4a17;color:#d9f5b8}
+
+/* V4 ring by meal */
+#fTotals .fvTrack{stroke:var(--fvTrack)}
+#fTotals .fvRing .rc strong{font-size:30px}
+#fTotals .fvRing .rc strong.fvOver{color:#b3261e}
+#fTotals .fvRing .rc span{font-size:12px;white-space:nowrap}
+#fTotals .fvLeg{gap:8px}
+#fTotals .fvLeg .fvM{display:grid;grid-template-columns:14px 1fr auto;gap:9px;align-items:center;font-size:16px}
+#fTotals .fvLeg .fvM i{width:14px;height:14px;border-radius:4px}
+#fTotals .fvLeg .fvM span{font:700 19px var(--title)}
+#fTotals .fvLeg .fvLeft{color:var(--fvMuted);font-size:15px}
+#fTotals .fvLeg .fvLeft i{background:var(--fvTrack);border:1px solid #c9cdc2}
+#fTotals .fvLeg .fvLeft.fvOver{color:#b3261e}#fTotals .fvLeg .fvLeft.fvOver i{background:#b3261e;border:0}
+#fTotals .macro.fvHid{display:none!important}
+
+/* V8 salt and sugar */
+.fv8{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
+.fv8c{background:var(--fvCard);border:1.5px solid var(--fvLine);border-radius:14px;padding:10px 8px 12px;display:grid;justify-items:center;text-align:center;gap:1px}
+.fv8c svg{width:64px;height:88px}
+.fv8c b{font:700 26px/1 var(--title);margin-top:4px;color:var(--fvInk)}
+.fv8c small{color:var(--fvMuted);font-size:13px}
+.fv8 .fvLid,.fv8 .fvCube{fill:var(--fvCard);stroke:var(--fvInk);stroke-width:2.4}
+.fv8 .fvOut{fill:none;stroke:var(--fvInk);stroke-width:2.4}.fv8 .fvDot{fill:var(--fvInk)}
+.fv8 .fvFill.ok{fill:#5fa82b}.fv8 .fvFill.close{fill:#f2b134}.fv8 .fvFill.over{fill:#d9472b}
+.fvLv{font:700 12px ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;padding:2px 9px;border-radius:999px;margin-top:5px}
+.fvLv.ok{background:#e3f5c9;color:#2c5a0e}.fvLv.close{background:#fdebc3;color:#7a4b00}.fvLv.over{background:#fbd5cc;color:#8a1f0b}
+html.v18Night .fvLv.ok{background:#2c4a17;color:#d9f5b8}html.v18Night .fvLv.close{background:#5a4210;color:#ffe2a6}html.v18Night .fvLv.over{background:#5c1d12;color:#ffc9bb}
+.fv8tip{background:#fff1e6;border:1.5px solid #d9472b;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4;margin:8px 0 2px;color:#3b1d10}
+html.v18Night .fv8tip{background:#3a1c12;color:#ffd9cc;border-color:#a23a22}
+
+/* V9 stamps */
+#fTotals,#fWater{position:relative}
+.fvStamp{position:absolute;right:-6px;top:-40px;z-index:3;pointer-events:none;transform:rotate(-9deg);color:#c23b22;border:4px double currentColor;border-radius:10px;padding:5px 12px 4px;text-align:center;font:800 23px/0.9 var(--title);text-transform:uppercase;background:#fff8f2d9}
+.fvStamp>span{display:block}
+.fvStamp small{display:block;font:700 12px ui-monospace,monospace;letter-spacing:.08em;margin-top:3px}
+/* the legend already shows what is left, so the line under the bars keeps only the Goals button; the protein stamp sits there */
+#fTotals.fvHasGoal .left>span{visibility:hidden}
+.fvStampP{top:auto;bottom:6px;right:auto;left:4px;transform:rotate(-6deg)}
+.fvStampW{color:#1f6fa8;transform:rotate(5deg);top:12px;right:12px}
+.fvLand{animation:fvStampIn .55s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes fvStampIn{from{transform:scale(2.2) rotate(-25deg);opacity:0}}
+html.v18Night .fvStamp{background:#1b1d18e6;color:#ff7b5f}html.v18Night .fvStampW{color:#7cc4f5}
+
+/* V10 water bottle */
+#fWater.fvWater .glasses,#fWater.fvWater .wBar,#fWater.fvWater .wAmt{display:none!important}
+.fv10{display:grid;grid-template-columns:100px 1fr;gap:16px;align-items:center;margin:6px 0 12px}
+.fvBottle{all:unset;cursor:pointer;width:100px;height:170px;display:block;border-radius:12px}
+.fvBottle:focus-visible{outline:3px solid #4f8314;outline-offset:3px}
+.fvBottle svg{width:100%;height:100%;display:block}
+.fv10 .fvGlassBg{fill:var(--fvCard)}.fv10 .fvOut{fill:none;stroke:var(--fvInk);stroke-width:3}.fv10 .fvCap{fill:var(--fvInk)}
+.fv10 .fvW1{fill:#6cc0ef}.fv10 .fvW2{fill:#3d9edb;opacity:.6}
+.fv10 .fvTick{stroke:var(--fvInk);stroke-width:2}.fv10 .fvTickT{font:10px ui-monospace,monospace;fill:var(--fvInk)}
+.fv10 .fvLevel{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.fv10 .fvWave{animation:fvWave 3s linear infinite}
+@keyframes fvWave{from{transform:translateX(0)}to{transform:translateX(48px)}}
+.fvBig{font:800 54px/0.9 var(--title);color:var(--fvInk)}.fvBig span{font-size:24px;color:var(--fvMuted)}
+.fvWtxt p{margin:6px 0 0;color:var(--fvMuted);font-size:15px}
+.fvWtxt .fvPace.ok{color:#2e6b10;font-weight:700}.fvWtxt .fvPace.behind{color:#a85a00;font-weight:700}
+html.v18Night .fvWtxt .fvPace.ok{color:#a8e07a}html.v18Night .fvWtxt .fvPace.behind{color:#ffc66b}
+@media(prefers-reduced-motion:reduce){.fv10 .fvWave,.fvLand,.fv10 .fvLevel{animation:none!important;transition:none!important}}
+@media(max-width:380px){.fv10{grid-template-columns:84px 1fr;gap:12px}.fvBottle{width:84px;height:143px}.fvBig{font-size:46px}.fv8c b{font-size:22px}}
+</style>
+<script id="fvJs">
+/* Trucefit: Food looks (Trex's picks V1, V2, V4, V5, V8, V9, V10 of the 10 visual ideas, 2026-12-18). Prefix fv, window.fbFoodVis.
+   V1 meals first (meals sit right under the totals; water and supplements below them)
+   V2 short dish names (big short name, the long official name small and grey) and a round × with no cut-off label
+   V4 the calorie ring is split by meal (breakfast, lunch, dinner, snacks); protein and carbs move to the bars under it
+   V5 a thin protein / carbs / fat bar under each food, with a "High protein" tag
+   V8 salt shaker and sugar cubes that fill up and turn amber, then red, with the food that gave the most salt
+   V9 an ink stamp when the protein goal or the water goal is met (it lands once, then stays)
+   V10 water as one drawn bottle that fills (tap it for a glass), with how you are doing for the day
+   Only decorates what food.js draws: no saved data, no new keys. Redraws come through fbPage.section (2.27 hub). */
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const err=(what,e)=>{if(typeof window.fbError==='function')window.fbError(what,e);else setTimeout(()=>{throw e;},0);};
+const vi=()=>{try{const p=JSON.parse(localStorage.getItem('formbook-profile-v1')||'null');return !!(p&&p.lang==='vi');}catch(e){err('reading the language for the food looks',e);return false;}};
+const T=(en,v)=>vi()&&v?v:en;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const g1=v=>{const r=Math.round(v*10)/10;return (Math.abs(r)>=10?Math.round(r):r).toLocaleString('en-AU');};
+const fmt=v=>Math.round(v).toLocaleString('en-AU');
+const MEALS=['Breakfast','Lunch','Dinner','Snacks'];
+const MEAL_VI={Breakfast:'Bữa sáng',Lunch:'Bữa trưa',Dinner:'Bữa tối',Snacks:'Ăn vặt'};
+const MCOL={Breakfast:'#f2b134',Lunch:'#5fa82b',Dinner:'var(--fvInk)',Snacks:'#4aa3df'};
+const F=()=>window.fbFood;
+const todayKey=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
+function day(){const f=F();return f&&f.day?f.day():todayKey();}
+function entries(){const f=F();return ((f&&f.list?f.list(day()):[])||[]).filter(Boolean);}
+function target(){const f=F(),t=f&&f.target?f.target():null;return t&&t.e>0?t:null;}
+function sums(list){const s={e:0,p:0,c:0,f:0,s:0,na:0};list.forEach(x=>{for(const k in s)s[k]+=Number(x[k])||0;});return s;}
+function mark(el){el.dataset.u2='1';return el;}
+function html(tag,cls,inner){const e=mark(document.createElement(tag));if(cls)e.className=cls;if(inner!==undefined)e.innerHTML=inner;return e;}
+
+/* ---------- V1 meals first ---------- */
+function order(){
+ const lv=$('fLogView'),m=$('fMeals'),w=$('fWater'),pl=$('fPlanned');
+ if(!lv||!m||!w)return;
+ if(w.compareDocumentPosition(m)&Node.DOCUMENT_POSITION_FOLLOWING)w.before(m);
+ if(pl&&(m.compareDocumentPosition(pl)&Node.DOCUMENT_POSITION_FOLLOWING))m.before(pl);
+}
+
+/* ---------- V2 short names ---------- */
+function split(n){
+ n=String(n||'');
+ const dot=n.indexOf(' · ');if(dot>0)return [n.slice(0,dot),n.slice(dot+3)];
+ const m=n.match(/^(.+?) \((.+)\)$/);if(m)return [m[1],m[2]];
+ const c=n.indexOf(', ');if(n.length>24&&c>2)return [n.slice(0,c),n.slice(c+2)];
+ return [n,''];
+}
+/* ---------- V5 mini bars ---------- */
+function macroBar(x){
+ const pk=(x.p||0)*4,ck=(x.c||0)*4,fk=(x.f||0)*9,tot=pk+ck+fk;
+ if(!tot||x.sp)return '';
+ const hp=(x.p||0)>=25||((x.p||0)>=10&&pk/tot>=0.3);
+ return '<span class="fv5b" role="img" aria-label="'+esc(T('Protein ','Đạm ')+Math.round(x.p)+' g, '+T('carbs ','tinh bột ')+Math.round(x.c)+' g, '+T('fat ','béo ')+Math.round(x.f)+' g')+'">'+
+  '<i style="width:'+(pk/tot*100).toFixed(1)+'%" class="p"></i><i style="width:'+(ck/tot*100).toFixed(1)+'%" class="c"></i><i style="width:'+(fk/tot*100).toFixed(1)+'%" class="f"></i></span>'+
+  '<small>'+Math.round(x.p)+'P '+Math.round(x.c)+'C '+Math.round(x.f)+'F</small>'+(hp?'<em>'+T('High protein','Nhiều đạm')+'</em>':'');
+}
+function meals(){
+ const box=$('fMeals');if(!box)return;
+ const list=entries();
+ box.querySelectorAll('.item').forEach(it=>{
+  if(it.dataset.fv)return;
+  const b=it.querySelector('.itemOpen');if(!b)return;
+  const t=Number(b.dataset.edit),x=list.find(e=>e.t===t);
+  const small=b.querySelector('small'),txt=[...b.childNodes].filter(n=>n.nodeType===3).map(n=>n.nodeValue).join('').trim();
+  const [a,l]=split(x?x.n:txt);
+  b.textContent='';
+  b.append(html('span','fvN',esc(a)));
+  if(l)b.append(html('span','fvL',esc(l)));
+  if(small)b.append(small);
+  if(x){const bar=macroBar(x);if(bar)it.append(html('div','fv5',bar));}
+  it.dataset.fv='1';it.classList.add('fvItem');
+ });
+}
+
+/* ---------- V4 ring split by meal, V8 salt and sugar, V9 protein stamp ---------- */
+function ringSVG(k,tot,den){
+ const R=70,L=2*Math.PI*R;let off=0,segs='';
+ const parts=MEALS.filter(m=>k[m]>0),gap=parts.length>1?3:0;
+ for(const m of parts){const len=k[m]/den*L;if(len<=0)continue;
+  segs+='<circle class="rArc" cx="85" cy="85" r="'+R+'" fill="none" style="stroke:'+MCOL[m]+';--c:'+L.toFixed(1)+'" stroke-width="22" stroke-dasharray="'+Math.max(len-gap,1).toFixed(1)+' '+L.toFixed(1)+'" stroke-dashoffset="'+(-off).toFixed(1)+'"/>';off+=len;}
+ return '<svg viewBox="0 0 170 170" aria-hidden="true"><circle class="fvTrack" cx="85" cy="85" r="'+R+'" fill="none" stroke-width="22"/>'+segs+'</svg>';
+}
+function gauge(kind,val,lim){
+ const f=lim>0?val/lim:0, lvl=f>1?'over':f>0.7?'close':'ok', h=Math.min(f,1);
+ const word={over:T('Over','Vượt'),close:T('Close','Gần tới'),ok:T('OK','Ổn')}[lvl];
+ let pic;
+ if(kind==='salt'){
+  pic='<svg viewBox="0 0 70 100" aria-hidden="true"><path d="M20 34c0-12 6-20 15-20s15 8 15 20" class="fvLid"/><clipPath id="fvSk"><path d="M14 34h42v54a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z"/></clipPath>'+
+   '<g clip-path="url(#fvSk)"><rect x="10" y="'+(94-60*h).toFixed(1)+'" width="50" height="70" class="fvFill '+lvl+'"/></g><path d="M14 34h42v54a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z" class="fvOut"/>'+
+   '<circle cx="29" cy="22" r="2" class="fvDot"/><circle cx="35" cy="19" r="2" class="fvDot"/><circle cx="41" cy="22" r="2" class="fvDot"/></svg>';
+ } else {
+  const pos=[[8,66],[36,66],[22,44],[50,44],[8,22],[36,22]],lit=Math.round(h*6);
+  pic='<svg viewBox="0 0 82 100" aria-hidden="true">'+pos.map((p,i)=>'<rect x="'+p[0]+'" y="'+p[1]+'" width="24" height="20" rx="3" class="fvCube'+(i<lit?' fvFill '+lvl:'')+'"/>').join('')+'</svg>';
+ }
+ const name=kind==='salt'?T('salt','muối'):T('free sugar','đường tự do');
+ return '<div class="fv8c" role="img" aria-label="'+esc(g1(val)+' g '+name+' '+T('of','trên')+' '+g1(lim)+' g, '+word)+'">'+pic+'<b>'+g1(val)+' g</b><small>'+name+' '+T('of','/')+' '+g1(lim)+' g</small><span class="fvLv '+lvl+'">'+word+'</span></div>';
+}
+const SOUP=/ph[oở]|b[uú]n|canh|h[uủ] ti[eế]u|soup|broth|laksa|ramen|noodle|ch[aá]o|m[iì]/i;
+function stamp(cls,big,small,key){
+ const k='fvStamp:'+day()+':'+key;let landed=false;
+ try{landed=sessionStorage.getItem(k)==='1';if(!landed)sessionStorage.setItem(k,'1');}catch(e){err('remembering a goal stamp',e);landed=true;}
+ const el=html('div','fvStamp '+cls+(landed?'':' fvLand'),'<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="fvRough'+key+'"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></svg><span>'+esc(big)+'<small>'+esc(small)+'</small></span>');
+ el.setAttribute('aria-hidden','true');el.style.filter='url(#fvRough'+key+')';return el;
+}
+function totals(){
+ const tot=$('fTotals');if(!tot||!tot.querySelector('.totals2'))return;
+ if(tot.dataset.fvDone===tot.querySelector('.totals2').dataset.fvKey&&tot.querySelector('.fvRing'))return keyFix(tot);
+ const list=entries().filter(x=>!x.sp),s=sums(list),tg=target();
+ const k={};MEALS.forEach(m=>k[m]=0);list.forEach(x=>{if(k[x.meal]!==undefined)k[x.meal]+=Number(x.e)||0;});
+ const den=tg?Math.max(tg.e,s.e):Math.max(s.e,1), over=tg&&s.e>tg.e;
+ /* V4 ring + meal legend */
+ const rings=tot.querySelector('.rings3'),lg=tot.querySelector('.lg3');
+ if(rings){
+  rings.classList.add('fvRing');
+  rings.setAttribute('aria-label',(tg?fmt(s.e)+' '+T('of','trên')+' '+fmt(tg.e)+' kcal':fmt(s.e)+' kcal')+'. '+MEALS.map(m=>T(m,MEAL_VI[m])+' '+fmt(k[m])).join(', '));
+  rings.innerHTML=ringSVG(k,s.e,den)+'<div class="rc"><strong data-count="'+Math.round(s.e)+'"'+(over?' class="fvOver"':'')+'>'+fmt(s.e)+'</strong><span>'+(tg?'/ '+fmt(tg.e):'kcal')+'</span></div>';
+ }
+ if(lg){
+  lg.classList.add('fvLeg');
+  lg.innerHTML=MEALS.map(m=>'<div class="fvM"><i style="background:'+MCOL[m]+'"></i><b>'+T(m,MEAL_VI[m])+'</b><span>'+fmt(k[m])+'</span></div>').join('')+
+   (tg?'<div class="fvM fvLeft'+(over?' fvOver':'')+'"><i></i><b>'+(over?T('Over','Vượt'):T('Left','Còn lại'))+'</b><span>'+fmt(Math.abs(tg.e-s.e))+'</span></div>':'');
+ }
+ /* protein and carbs join the bars under the ring (they were in the legend) */
+ const minis=tot.querySelector('.minis');
+ if(minis&&!minis.querySelector('.fvPC')){
+  const bar=(cls,label,val,tgt,colour,done)=>{const w=tgt?Math.min(100,val/tgt*100):0;
+   return '<div class="macro fvPC '+cls+'"><div class="lbl">'+label+' <i>'+g1(val)+(tgt?' / '+g1(tgt):'')+' g'+(done&&tgt&&val>=tgt?' ✓':'')+'</i></div><div class="bar2"><span style="width:'+w+'%;background:'+colour+'"></span></div></div>';};
+  minis.insertAdjacentHTML('afterbegin',bar('fvP',T('Protein','Chất đạm'),s.p,tg&&tg.p,'#4f8314',true)+bar('fvC',T('Carbs','Tinh bột'),s.c,tg&&tg.c,'#c98a00',false));
+  minis.querySelectorAll('.fvPC').forEach(mark);
+ }
+ /* V8 salt and sugar: the drawn gauges take the place of their two bars (kept, hidden, for the colour key) */
+ const salt=s.na*2.5/1000, saltLim=tg&&tg.na?tg.na*2.5/1000:5, sug=s.s, sugLim=tg&&tg.s?tg.s:50;
+ if(minis){
+  /* food.js draws Fat, Free sugar, Salt in that order */
+  [...minis.querySelectorAll('.macro:not(.fvPC)')].forEach((m,i)=>{if(i>=1)m.classList.add('fvHid');});
+  const old=tot.querySelector('.fv8');if(old)old.remove();
+  const g=html('div','fv8',gauge('salt',salt,saltLim)+gauge('sugar',sug,sugLim));
+  minis.after(g);
+  const top=list.filter(x=>(x.na||0)>0).sort((a,b)=>b.na-a.na)[0];
+  if(top&&salt>saltLim*0.7){
+   const nm=split(top.n)[0],soupy=SOUP.test(top.n);
+   g.after(html('p','fv8tip','🧂 '+T('Most salt today: ','Nhiều muối nhất hôm nay: ')+'<b>'+esc(nm)+'</b> ('+g1(top.na*2.5/1000)+' g). '+
+    (soupy?T('Leaving some of the broth cuts it a lot.','Chừa lại một ít nước dùng sẽ bớt muối nhiều.'):T('Go easy on nước mắm and sauces.','Bớt nước mắm và nước sốt.'))));
+  }
+ }
+ /* V9 protein stamp */
+ const st=tot.querySelector('.fvStamp');if(st)st.remove();
+ if(tg&&tg.p&&s.p>=tg.p)tot.prepend(stamp('fvStampP',T('Protein ✓','Đủ đạm ✓'),g1(s.p)+' g · '+T('goal met','đạt mục tiêu'),'p'));
+ tot.classList.toggle('fvHasGoal',!!tg);
+ const key=[fmt(s.e),g1(s.p),g1(salt),list.length,tg?tg.e:0,vi()].join('|');
+ tot.querySelector('.totals2').dataset.fvKey=key;tot.dataset.fvDone=key;
+ keyFix(tot);
+}
+/* the colour key (2.17 nav) still names the old rings: give it the meal colours */
+function keyFix(tot){
+ const k=tot.querySelector('[data-nvkey="food"] .nvKeyG');
+ if(!k||k.dataset.fv===String(vi()))return;
+ const sw=(c,t)=>'<span><i style="background:'+c+'"></i>'+t+'</span>';
+ k.innerHTML=MEALS.map(m=>sw(MCOL[m],T(m,MEAL_VI[m]))).join('')+sw('#b3261e',T('Red bar = over your limit','Thanh đỏ = vượt giới hạn'));
+ k.dataset.fv=String(vi());
+}
+
+/* ---------- V10 water bottle (+ V9 water stamp) ---------- */
+let lastLevel=null;
+function water(){
+ const w=$('fWater');if(!w||w.querySelector('.fv10')||!w.querySelector('.wBtns'))return;
+ let ml=0,goal=2500;
+ const fo=F(),d=fo&&fo.water?fo.water():null;if(d){ml=Number((d.days||{})[day()])||0;goal=Number(d.goal)||2500;}
+ const f=Math.min(ml/goal,1),glasses=Math.round(ml/250),left=Math.max(0,Math.ceil((goal-ml)/250));
+ const yTop=f=>(150-118*f).toFixed(1);
+ const from=lastLevel===null?f:lastLevel;lastLevel=f;
+ const marks=[];for(let l=500;l<goal;l+=500)marks.push(l);
+ const svg='<svg viewBox="0 0 100 170" aria-hidden="true"><clipPath id="fvBt"><path d="M36 10h28v16c0 5 12 10 12 26v98a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8V52c0-16 12-21 12-26z"/></clipPath>'+
+  '<g clip-path="url(#fvBt)"><rect width="100" height="170" class="fvGlassBg"/><g class="fvLevel" style="transform:translateY('+yTop(from)+'px)"><g class="fvWave">'+
+  '<path d="M-60 0 q12 -6 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 V170 H-60z" class="fvW1"/><path d="M-60 5 q12 -5 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 V170 H-60z" class="fvW2"/></g></g></g>'+
+  '<path d="M36 10h28v16c0 5 12 10 12 26v98a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8V52c0-16 12-21 12-26z" class="fvOut"/><rect x="34" y="3" width="32" height="9" rx="3" class="fvCap"/>'+
+  marks.map(l=>{const y=150-118*(l/goal);return '<path d="M76 '+y.toFixed(1)+'h-8" class="fvTick"/><text x="66" y="'+(y+3.5).toFixed(1)+'" text-anchor="end" class="fvTickT">'+(l/1000).toLocaleString('en-AU')+'</text>';}).join('')+'</svg>';
+ let pace='';
+ if(day()===todayKey()){
+  const h=new Date().getHours()+new Date().getMinutes()/60, want=goal*Math.min(1,Math.max(0,(h-7)/14));
+  pace=ml>=goal?'<p class="fvPace ok">'+T('Goal reached ✓','Đã đủ nước ✓')+'</p>':ml>=want-250?'<p class="fvPace ok">'+T('On track for today','Đang đúng nhịp hôm nay')+'</p>':'<p class="fvPace behind">'+T('A bit behind: have a glass now','Hơi chậm: uống một ly ngay nhé')+'</p>';
+ }
+ const L=v=>(v/1000).toLocaleString('en-AU',{minimumFractionDigits:1,maximumFractionDigits:2});
+ const box=html('div','fv10','<button type="button" class="fvBottle" aria-label="'+esc(T('Add a glass (250 ml). ','Thêm một ly (250 ml). ')+L(ml)+' '+T('of','trên')+' '+L(goal)+' L')+'">'+svg+'</button>'+
+  '<div class="fvWtxt"><div class="fvBig">'+L(ml)+'<span> / '+L(goal)+' L</span></div><p>'+(vi()?glasses+' ly đã uống.'+(left?' Còn '+left+' ly.':''):glasses+(glasses===1?' glass':' glasses')+' so far. '+(left?left+' more to go.':''))+'</p>'+pace+'</div>');
+ const head=w.querySelector('.wHead');(head||w.firstChild).after(box);
+ w.classList.add('fvWater');
+ if(from!==f)requestAnimationFrame(()=>requestAnimationFrame(()=>{const lv=box.querySelector('.fvLevel');if(lv)lv.style.transform='translateY('+yTop(f)+'px)';}));
+ const old=w.querySelector('.fvStamp');if(old)old.remove();
+ if(ml>=goal)w.prepend(stamp('fvStampW',T('Water ✓','Đủ nước ✓'),L(ml)+' L · '+T('goal met','đạt mục tiêu'),'w'));
+}
+function bottleClick(ev){
+ const b=ev.target.closest&&ev.target.closest('.fvBottle');if(!b)return;
+ const add=$('fWater')&&$('fWater').querySelector('[data-water="250"]');
+ if(!add){err('adding a glass from the bottle',new Error('the + Glass button is missing'));return;}
+ add.click();
+}
+
+/* ---------- wiring ---------- */
+function all(){try{order();}catch(e){err('putting meals first',e);}
+ try{totals();}catch(e){err('drawing the food ring and gauges',e);}
+ try{meals();}catch(e){err('tidying the food names',e);}
+ try{water();}catch(e){err('drawing the water bottle',e);}}
+function start(){
+ const P=window.fbPage;
+ if(!P){err('starting the food looks',new Error('fbPage is missing'));return;}
+ P.section('fTotals',()=>{try{order();totals();}catch(e){err('drawing the food ring and gauges',e);}},'food looks: totals');
+ P.section('fMeals',()=>{try{order();meals();}catch(e){err('tidying the food names',e);}},'food looks: meals');
+ P.section('fWater',()=>{try{water();}catch(e){err('drawing the water bottle',e);}},'food looks: water');
+ /* the colour key is added after the totals are drawn */
+ P.on('food looks: colour key',{child:true},recs=>{for(const r of recs){const t=r.target;if(t&&t.id==='fTotals'){try{keyFix(t);}catch(e){err('updating the food colour key',e);}return;}}});
+ document.addEventListener('click',bottleClick);
+ all();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+window.fbFoodVis={all,split,order,version:1};
 })();
 </script>
 </body></html>
