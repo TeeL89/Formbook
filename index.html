@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.37.261219', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.38.261219', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -1726,7 +1726,7 @@ html[data-theme=journal] .photo.u5Drawn img,html[data-theme=journal] .u5Study im
 .u5Pb::before{content:"★ "}
 </style></head><body>
 <script type="application/json" id="u3Muscles">{"Barbell_Bench_Press_-_Medium_Grip":[["chest"],["shoulders","triceps"]],"Barbell_Squat":[["quadriceps"],["calves","glutes","hamstrings","lower back"]],"Seated_Cable_Rows":[["middle back"],["biceps","lats","shoulders"]],"Dumbbell_Shoulder_Press":[["shoulders"],["triceps"]],"Dumbbell_Bicep_Curl":[["biceps"],["forearms"]],"Plank":[["abdominals"],[]],"Barbell_Deadlift":[["lower back"],["calves","forearms","glutes","hamstrings","lats","middle back","quadriceps","traps"]],"Incline_Dumbbell_Press":[["chest"],["shoulders","triceps"]],"Goblet_Squat":[["quadriceps"],["calves","glutes","hamstrings","shoulders"]],"Wide-Grip_Lat_Pulldown":[["lats"],["biceps","middle back","shoulders"]],"Side_Lateral_Raise":[["shoulders"],[]],"Hammer_Curls":[["biceps"],[]],"Pushups":[["chest"],["shoulders","triceps"]],"Leg_Press":[["quadriceps"],["calves","glutes","hamstrings"]],"One-Arm_Dumbbell_Row":[["middle back"],["biceps","lats","shoulders"]],"Triceps_Pushdown":[["triceps"],[]],"Crunches":[["abdominals"],[]],"Flat_Bench_Lying_Leg_Raise":[["abdominals"],[]],"Dumbbell_Lunges":[["quadriceps"],["calves","glutes","hamstrings"]],"Pullups":[["lats"],["biceps","middle back"]],"Leg_Extensions":[["quadriceps"],[]],"Lying_Leg_Curls":[["hamstrings"],[]],"Standing_Calf_Raises":[["calves"],[]],"Bodyweight_Squat":[["quadriceps"],["glutes","hamstrings"]],"Romanian_Deadlift":[["hamstrings"],["calves","glutes","lower back"]],"Split_Squat_with_Dumbbells":[["quadriceps"],["glutes","hamstrings"]],"Barbell_Hip_Thrust":[["glutes"],["calves","hamstrings"]],"Hack_Squat":[["quadriceps"],["calves","glutes","hamstrings"]],"Seated_Leg_Curl":[["hamstrings"],[]],"Butterfly":[["chest"],[]],"Dumbbell_Bench_Press":[["chest"],["shoulders","triceps"]],"Cable_Crossover":[["chest"],["shoulders"]],"Leverage_Chest_Press":[["chest"],["shoulders","triceps"]],"Lying_T-Bar_Row":[["middle back"],["biceps","lats"]],"Bent_Over_Barbell_Row":[["middle back"],["biceps","lats","shoulders"]],"Chin-Up":[["lats"],["biceps","forearms","middle back"]],"Close-Grip_Front_Lat_Pulldown":[["lats"],["biceps","middle back","shoulders"]],"Face_Pull":[["shoulders"],["middle back"]],"Reverse_Machine_Flyes":[["shoulders"],[]],"Cable_Seated_Lateral_Raise":[["shoulders"],["middle back","traps"]],"Preacher_Curl":[["biceps"],[]],"Cable_Rope_Overhead_Triceps_Extension":[["triceps"],[]],"EZ-Bar_Skullcrusher":[["triceps"],["forearms"]],"Barbell_Curl":[["biceps"],["forearms"]],"Cable_Crunch":[["abdominals"],[]],"Ab_Roller":[["abdominals"],["shoulders"]],"Hanging_Leg_Raise":[["abdominals"],[]],"Dead_Bug":[["abdominals"],[]],"Incline_Push-Up":[["chest"],["shoulders","triceps"]],"Barbell_Incline_Bench_Press_-_Medium_Grip":[["chest"],["shoulders","triceps"]],"Dumbbell_Flyes":[["chest"],[]],"Dips_-_Chest_Version":[["chest"],["shoulders","triceps"]],"Decline_Dumbbell_Bench_Press":[["chest"],["shoulders","triceps"]],"Barbell_Overhead_Press":[["shoulders"],["triceps","traps"]],"Arnold_Press":[["shoulders"],["triceps"]],"Dumbbell_Front_Raise":[["shoulders"],[]],"Machine_Shoulder_Press":[["shoulders"],["triceps","traps"]],"Bent_Over_Dumbbell_Reverse_Fly":[["shoulders"],["middle back"]],"Band_Pull_Apart":[["shoulders"],["middle back","traps"]],"Band_External_Rotation":[["shoulders"],[]],"Pike_Push-Up":[["shoulders"],["triceps","chest"]],"Close-Grip_Barbell_Bench_Press":[["triceps"],["chest","shoulders"]],"Bench_Dip":[["triceps"],["chest","shoulders"]],"Standing_Cable_Curl":[["biceps"],["forearms"]],"Incline_Dumbbell_Curl":[["biceps"],[]],"Band_Biceps_Curl":[["biceps"],["forearms"]],"Dumbbell_Overhead_Triceps_Extension":[["triceps"],[]],"Dumbbell_Wrist_Curl":[["forearms"],[]],"Reverse_Barbell_Curl":[["biceps"],["forearms"]],"Inverted_Row":[["middle back"],["lats"]],"Straight-Arm_Cable_Pulldown":[["lats"],["triceps"]],"Band_Seated_Row":[["middle back"],["lats","biceps"]],"Back_Extension":[["lower back"],["glutes","hamstrings"]],"Dumbbell_Shrug":[["traps"],[]],"Superman":[["lower back"],["glutes","hamstrings"]],"Assisted_Pull-Up_Machine":[["lats"],["biceps","middle back"]],"Glute_Bridge":[["glutes"],["hamstrings"]],"Cable_Glute_Kickback":[["glutes"],["hamstrings"]],"Hip_Abduction_Machine":[["abductors"],["glutes"]],"Hip_Adduction_Machine":[["adductors"],[]],"Seated_Calf_Raise":[["calves"],[]],"Single-Leg_Calf_Raise":[["calves"],[]],"Dumbbell_Step-Up":[["quadriceps"],["glutes","hamstrings","calves"]],"Barbell_Front_Squat":[["quadriceps"],["glutes","abdominals"]],"Kettlebell_Swing":[["hamstrings"],["glutes","lower back","shoulders"]],"Band_Lateral_Walk":[["abductors"],["glutes"]],"Wall_Sit":[["quadriceps"],["glutes"]],"Nordic_Hamstring_Curl":[["hamstrings"],["glutes","calves"]],"Single-Leg_Romanian_Deadlift":[["hamstrings"],["glutes"]],"Band_Chest_Press":[["chest"],["triceps","shoulders"]],"Side_Plank":[["abdominals"],["abductors","shoulders"]],"Russian_Twist":[["abdominals"],["lower back"]],"Pallof_Press":[["abdominals"],["chest","shoulders","triceps"]],"Bicycle_Crunch":[["abdominals"],[]],"Bird_Dog":[["abdominals"],["lower back"]],"Hollow_Body_Hold":[["abdominals"],[]],"Mountain_Climber":[["abdominals"],["shoulders"]],"Cable_Woodchop":[["abdominals"],["shoulders"]],"Burpee":[["quadriceps"],["chest","shoulders"]],"Farmers_Carry":[["forearms"],["traps","abdominals"]],"Dumbbell_Thruster":[["quadriceps"],["shoulders","glutes","triceps"]],"Jump_Rope":[["calves"],["shoulders"]],"Kettlebell_Turkish_Get-Up":[["shoulders"],["abdominals","glutes"]],"Cat_Cow":[["lower back"],["middle back"]],"Worlds_Greatest_Stretch":[["hamstrings"],["calves","glutes","quadriceps"]],"Ninety_Ninety_Hip_Switch":[["glutes"],["abductors","adductors"]],"Half-Kneeling_Hip_Flexor_Stretch":[["quadriceps"],[]],"Thoracic_Open_Book":[["middle back"],["chest"]],"Deep_Squat_Hold":[["quadriceps"],["adductors","calves"]],"Knee_To_Wall_Ankle_Mobilisation":[["calves"],[]],"Doorway_Chest_Stretch":[["chest"],["shoulders"]],"Band_Shoulder_Pass-Through":[["shoulders"],["chest"]]}</script>
-<script type="text/plain" id="u2SpinData" data-pack="packs/spin-2.37.261219.json"></script>
+<script type="text/plain" id="u2SpinData" data-pack="packs/spin-2.38.261219.json"></script>
 <noscript><p style="padding:1rem;background:#ceff53;color:#191d18">Open this file in a browser with JavaScript enabled to browse exercises and log workouts.</p></noscript>
 <header><div class="wrap bar"><a class="brand" href="#library" aria-label="Trucefit 8996 home"><span class="lgStamp" aria-hidden="true"></span>TRUCEFIT</a><nav aria-label="Main navigation"><a href="#library">Library</a><a href="#saved">Saved</a><a href="#workout">Workout log</a><a href="#food">Food</a></nav><button id="bkChip" class="bkChip" aria-haspopup="dialog"><i aria-hidden="true"></i>Backup<small id="bkWhen"></small></button><button id="errChip" class="errChip" hidden></button><span class="signature">8996</span></div></header>
 <main>
@@ -1747,7 +1747,7 @@ html[data-theme=journal] .photo.u5Drawn img,html[data-theme=journal] .u5Study im
 <div class="actions"><button class="minor" id="bkRestore">Choose a backup file…</button></div><input type="file" id="bkFile" hidden>
 <div id="bkPreview" hidden></div><div id="bkMsg" class="bkMsg" role="status" hidden></div><div id="bkUndoBox" hidden></div>
 <p class="bkTip">Trucefit keeps your data in this browser, at this web address. Opened the link inside WhatsApp? Open it in Safari or Chrome first, so your data stays in one place.</p></div></dialog><!-- end of backup and restore --><div id="toast" role="status"></div>
-<script type="application/json" id="u5Frames" data-pack="packs/frames-2.37.261219.json"></script><script id="td27Hub">
+<script type="application/json" id="u5Frames" data-pack="packs/frames-2.38.261219.json"></script><script id="td27Hub">
 /* Formbook 2.27 (tidy-up item 23): one page watcher and one Today manager.
    Before 2.27, 12 add-on layers each watched the page on their own (40 MutationObservers). After a Today redraw
    they ran one after another over several frames, and one of them rebuilt the top box a second time (losing the
@@ -5614,6 +5614,7 @@ try { start4(); } catch(err){ fbError('starting Trucefit 2.2 (easy to use)',err)
    $('bkWhen').textContent=s.m.last?bkShort(s.m.last):s.has?'none yet':'';
    chip.title=s.m.last?'Last backup: '+bkDate(s.m.last)+(s.same?' (nothing changed since)':''):'No backup yet. Tap to save one.';
    chip.setAttribute('aria-label','Backup and restore. '+chip.title);
+   if(window.fbSafe38)fbSafe38.chip();/*s38*/
    if(!$('bkDlg').open) return;
    $('bkStatus').className='bkStatus'+(s.due?' due':s.m.last?' good':'');
    $('bkStatus').innerHTML=s.m.last
@@ -5980,7 +5981,7 @@ catch(err){ fbError('starting the movement study',err); }
 
 render();
 </script>
-<script type="application/json" id="foodData" data-pack="packs/food-2.37.261219.json"></script><script>/* Formbook Food tab: food search, portions, daily calories, protein, carbs, fat, free sugar and salt.
+<script type="application/json" id="foodData" data-pack="packs/food-2.38.261219.json"></script><script>/* Formbook Food tab: food search, portions, daily calories, protein, carbs, fat, free sugar and salt.
    Food data: FSANZ AUSNUT 2023 and AFCD Release 3 (per 100 g), plus Formbook's Vietnamese recipe estimates.
    Saved in localStorage 'formbook-food-v1'. Uses $, escapeText, notice and fbError from the main script. */
 (function(){ /* wrapped so food names never clash with other Formbook scripts; only renderFoodTab and FOOD_LIST are global */
@@ -6863,7 +6864,7 @@ window.renderFoodTab=renderFoodTab; window.FOOD_LIST=FOOD_LIST;
 window.fbFood={day:()=>foodDay,/*b20*/refresh:()=>{if(foodBuilt)refreshDay();},dropT:(d,ts)=>{const l=food.days[d]||[];const n=l.length;food.days[d]=l.filter(e=>!(e&&ts.includes(e.t)));if(!food.days[d].length)delete food.days[d];if(n!==(food.days[d]||[]).length){persistFood();if(foodBuilt&&d===foodDay)refreshDay();}},putBack:(d,items)=>{const l=food.days[d]=food.days[d]||[];items.forEach(x=>{if(x&&!l.some(e=>e&&e.t===x.t))l.push(x);});l.sort((a,b)=>a.t-b.t);persistFood();if(foodBuilt&&d===foodDay)refreshDay();},/*nvcopy*/copyDay:(from,to)=>{const src=(food.days[from]||[]).filter(e=>e&&!e.sp);if(!src.length||from===to)return 0;let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));const l=food.days[to]=food.days[to]||[],added=[];src.forEach(e=>{l.push(Object.assign({},e,{t}));added.push(t);t++;});persistFood();if(foodBuilt&&to===foodDay)refreshDay();if(typeof showUndo==='function')showUndo(src.length+(src.length===1?' food':' foods')+' copied from yesterday',{day:to,added});return src.length;},list:d=>food.days[d]||[],suppSet:(d,sp,x)=>{const l=food.days[d]=food.days[d]||[];const i=l.findIndex(e=>e&&e.sp===sp);if(i>=0)l.splice(i,1);if(x){let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));l.push(Object.assign({t,sp,id:'supp:'+sp,meal:'Snacks',grams:0,q:1,u:'serve',s:0,na:0},x));}if(!l.length)delete food.days[d];persistFood();if(foodBuilt&&d===foodDay)refreshDay();},hasTarget:()=>!!food.target,/*fv*/target:()=>food.target,water:()=>loadWater(),goal:()=>food.target&&food.target.prof?Number(food.target.prof.goal):null,favourites:ids=>{const ok=ids.filter(id=>foodById.has(id));if(!ok.length)return 0;food.recent=[...ok,...food.recent.filter(x=>!ok.includes(x))].slice(0,30);persistFood();return ok.length;}};
 if(view()==='food') render();
 })();
-</script><script type="text/plain" id="zxingLib" data-pack="packs/zxing-2.37.261219.js"></script><script type="text/plain" id="zxing-license">ZXing for JavaScript (@zxing/library 0.23.0), https://github.com/zxing-js/library
+</script><script type="text/plain" id="zxingLib" data-pack="packs/zxing-2.38.261219.js"></script><script type="text/plain" id="zxing-license">ZXing for JavaScript (@zxing/library 0.23.0), https://github.com/zxing-js/library
 Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -8585,7 +8586,7 @@ function logSet(){
  if(!f){fbError('logging a set from Focus',new Error('set form for '+d.id+' not found'));notice(T('That set could not be logged. The error is in the log.','Không ghi được hiệp này. Lỗi đã được ghi lại.'));return;}
  f.elements.amount.value=F.reps;if(f.elements.kg)f.elements.kg.value=F.kg;
  const before=d.sets.length;f.requestSubmit();
- if(d.sets.length===before){notice(T('Check the numbers: reps must be 1 or more','Kiểm tra lại số: số lần phải từ 1 trở lên'));return;}
+ if(d.sets.length===before){if(window.fbSafe38&&fbSafe38.held())return;/*s38*/notice(T('Check the numbers: reps must be 1 or more','Kiểm tra lại số: số lần phải từ 1 trở lên'));return;}
  F.key='';
  if(!(rest.endAt>Date.now())){const u=upNext();if(u){const j=state.draft.indexOf(u.d);if(j>=0)F.i=j;}}
  draw();
@@ -11367,7 +11368,7 @@ function meGroups(){
   you:[top,...field(q('#u3YouGym')),...field(q('[data-you=lang]'),2),...field(q('[data-you=voice]'),1),...field(q('[data-you=goal]')),...field(q('[data-you=day]')),...field(q('[data-you=equip]')),q('[data-u4me=extras]'),q('[data-u4me=checkin]')],
   look:[...field(q('[data-u4ts]')),...field(q('[data-u4set=contrast]')),...field(q('[data-u4set=bigbtn]')),q('#v18MeLook'),...field(q('[data-you=accent]')),q('#nvMeSwipe')],
   help:[q('#b20MeTour'),q('#nvMeWords'),q('#b20MeFam'),q('#h31MeRow')],/*h31*/
-  data:[q('[data-u4me=backup]'),q('#b20MeChg'),q('#abMeRow')]};
+  data:[q('[data-u4me=backup]'),q('#s38MeHealth'),q('#s38MeTime'),q('#s38MeMove'),q('#b20MeChg'),q('#abMeRow')]};/*s38*/
  /* the field helper climbs to the label for toggles (label.u3Tog) */
  ['look'].forEach(k=>{want[k]=want[k].map(n=>n&&n.matches&&n.matches('input')?n.closest('label'):n);});
  let wrap=q(':scope > .b20Gs');
@@ -11765,7 +11766,7 @@ function startSw(){
  }).catch(err=>report('saving Trucefit for offline use',err));
 }
 /* "What's new" after an update (both links) */
-const NOTES={/*fx37*/'2.37':[['Train fixes from a full check on phones, tablets and computers: Undo no longer covers Log set, extra sets wrap onto a new row, the rest bar and Focus fit small phones with big words, and the coach tips under each exercise are in Vietnamese','Sửa lỗi tab Tập sau khi kiểm tra trên điện thoại, máy tính bảng và máy tính: nút Hoàn tác không che nút Ghi hiệp, hiệp thêm xuống dòng mới, thanh nghỉ và chế độ Tập trung vừa màn hình nhỏ khi chữ to, và gợi ý dưới mỗi bài tập đã có tiếng Việt']],/*t35*/'2.35':[['Train: during a workout the exercise comes first, with a strip to jump between exercises, round set stamps you can tap to fix, and Undo on the rest bar','Tập: khi đang tập, bài tập lên đầu, có dải để chuyển bài, con dấu cho mỗi hiệp (chạm để sửa) và nút Hoàn tác trên thanh nghỉ'],['Train: a big rest screen with what comes next, a small form picture with one tip, and Train turns dark while you train','Tập: màn hình nghỉ lớn kèm bài tiếp theo, hình kỹ thuật nhỏ với một mẹo, và tab Tập chuyển tối khi đang tập'],['Train: your next plan comes first, 20/30/45 min buttons when you are short on time, “Something hurts?”, and a reminder to finish a forgotten workout. Switch any of it off in Me › Look','Tập: giáo án tiếp theo lên đầu, nút 20/30/45 phút khi ít thời gian, “Có chỗ đau?”, và nhắc kết thúc buổi tập bị quên. Tắt bất kỳ mục nào trong Tôi › Giao diện']],/*t35*/'2.36':[['Train: Focus mode’s rest screen says what it is for, labels the workout clock and shows extra sets as “Extra set”; on a computer the set stamps and the reps and weight boxes line up','Tập: màn hình nghỉ của chế độ Tập trung ghi rõ công dụng, có nhãn cho đồng hồ buổi tập và ghi “Hiệp thêm” cho hiệp thêm; trên máy tính con dấu hiệp và ô số lần, mức tạ thẳng hàng']],/*fv*/'2.34':[['Food: meals come first, with short dish names and a protein / carbs / fat bar under each food','Ăn uống: các bữa lên đầu, tên món ngắn gọn và thanh đạm / tinh bột / béo dưới mỗi món'],['Food: the calorie ring shows each meal, plus salt and sugar gauges that tell you where the salt came from','Ăn uống: vòng calo chia theo bữa, thêm đồng hồ muối và đường cho biết muối đến từ món nào'],['Food: water is a bottle you can tap, and an ink stamp lands when you reach your protein or water goal','Ăn uống: nước là một chai bạn chạm để thêm, và có con dấu khi bạn đạt mục tiêu đạm hoặc nước']],/*fx33*/'2.33':[['Night look: Me rows (You, Look and text, Help, Your data) are dark and readable again','Giao diện đêm: các mục trong Tôi đã tối và dễ đọc lại'],['Night look: Food\'s + Add buttons are readable','Giao diện đêm: nút + Thêm ở Ăn uống dễ đọc hơn']],/*s32*/'2.32':[['New people start simple: Today, Train and Learn, then more opens as they train. Change it in Me › What you see','Người mới bắt đầu đơn giản: Hôm nay, Tập và Học, rồi mở dần khi tập. Đổi trong Tôi › Bạn muốn thấy gì'],['Welcome is now 2 questions, with Vietnamese fixed','Phần chào mừng còn 2 câu hỏi, đã sửa tiếng Việt']],/*h31*/'2.31':[['iPhone: put Trucefit on your Home Screen. Steps any time in Me › Help','iPhone: đưa Trucefit ra màn hình chính. Xem các bước trong Tôi › Trợ giúp'],['Exercise page: the muscle map switches with Man / Woman','Trang bài tập: bản đồ cơ đổi theo Nam / Nữ']],/*w30*/'2.30':[['Train: a barbell loads up with a plate for every set, and a new best gets an ink stamp','Tập: thanh đòn thêm bánh tạ mỗi hiệp, kỷ lục mới có con dấu mực'],['Today: a water glass that fills, and your streak as a brush stroke','Hôm nay: ly nước đầy dần và chuỗi ngày tập là một nét cọ'],['Progress › Lifts: what you lifted this week, from a car to a jet plane','Tiến bộ › Sức mạnh: tuần này bạn nâng được gì, từ ô tô đến máy bay']],/*fx29*/'2.29':[['Train: the + button and notes no longer cover the rest timer','Tập: nút + và ghi chú không còn che đồng hồ nghỉ'],['A removed exercise can be brought back from What I changed','Bài đã bỏ có thể lấy lại trong Những gì tôi đã đổi']],/*lg28*/'2.28':[['New name and logo: Trucefit 8996','Tên và logo mới: Trucefit 8996']],/*td27*/'2.27':[['Today draws in one go: smoother, and the Quick log row stays after adding water','Trang Hôm nay vẽ một lần: mượt hơn, dòng Ghi nhanh không bị mất khi thêm nước'],['Behind the scenes: the add-ons share one page watcher','Phía sau: các phần bổ sung dùng chung một bộ theo dõi trang']],/*td26*/'2.26':[['Me is four short groups: You, Look and text, Help, Your data','Tôi gọn thành 4 nhóm: Bạn, Giao diện và chữ, Trợ giúp, Dữ liệu'],['One Look page with Journal, Night and Auto','Một trang Giao diện: Nhật ký, Ban đêm, Tự động'],['A lighter app: old layout and the turning body removed','App nhẹ hơn: bỏ bố cục cũ và cơ thể xoay']],/*td25*/'2.25':[['Progress has it all: Weight, Body, Lifts, Records','Tiến bộ gom hết: Cân nặng, Cơ thể, Sức mạnh, Kỷ lục'],['One My muscles map with Week, Month and Year','Một bản đồ Cơ bắp của tôi theo Tuần, Tháng, Năm'],['One Plans list, a shorter Learn and exercise page','Một danh sách giáo án, trang Học và bài tập gọn hơn']],/*td24*/'2.24':[['Today has one box that tells you the next step','Hôm nay có một ô chỉ bạn việc tiếp theo'],['Exercises come first while you train','Bài tập hiện lên đầu khi bạn đang tập'],['Simpler Today, Train and Me','Hôm nay, Tập và Tôi gọn hơn']],/*cd23*/'2.23':[['Tidier exercise cards: smaller labels, more picture','Thẻ bài tập gọn hơn: nhãn nhỏ hơn, hình rõ hơn'],['New Grid / List switch on Learn','Nút mới Lưới / Danh sách ở tab Học']],'2.22':[['Fixed: Simple mode\'s big Today buttons no longer disappear','Đã sửa: các nút lớn ở Hôm nay (chế độ đơn giản) không còn biến mất']],'2.21':[['Opens much faster: Today first, pictures follow','Mở nhanh hơn nhiều: Hôm nay hiện trước, hình theo sau'],['Works with no signal (family link)','Dùng được khi không có sóng (link gia đình)'],['Tabs switch faster and remember where you were','Chuyển tab nhanh hơn và nhớ chỗ bạn đang xem'],['Buttons press down the moment you touch them','Nút lún xuống ngay khi bạn chạm']]};
+const NOTES={/*s38*/'2.38':[['Safe shield: the Backup pill turns green, amber or red. Tap it to see what keeps your data safe','Khiên an toàn: nút Sao lưu chuyển xanh, vàng hoặc đỏ. Chạm để xem điều gì giữ dữ liệu an toàn'],['Me › Your data: Health check, Go back in time (7 daily copies) and Moving to a new phone','Tôi › Dữ liệu: Kiểm tra ứng dụng, Quay lại thời gian (7 bản sao hằng ngày) và Chuyển sang điện thoại mới'],['Typo guard: 725 kg instead of 72.5? Trucefit asks before saving. Plan cards show the exercise pictures','Chặn gõ nhầm: 725 kg thay vì 72.5? Trucefit hỏi trước khi lưu. Thẻ giáo án có hình bài tập']],/*fx37*/'2.37':[['Train fixes from a full check on phones, tablets and computers: Undo no longer covers Log set, extra sets wrap onto a new row, the rest bar and Focus fit small phones with big words, and the coach tips under each exercise are in Vietnamese','Sửa lỗi tab Tập sau khi kiểm tra trên điện thoại, máy tính bảng và máy tính: nút Hoàn tác không che nút Ghi hiệp, hiệp thêm xuống dòng mới, thanh nghỉ và chế độ Tập trung vừa màn hình nhỏ khi chữ to, và gợi ý dưới mỗi bài tập đã có tiếng Việt']],/*t35*/'2.35':[['Train: during a workout the exercise comes first, with a strip to jump between exercises, round set stamps you can tap to fix, and Undo on the rest bar','Tập: khi đang tập, bài tập lên đầu, có dải để chuyển bài, con dấu cho mỗi hiệp (chạm để sửa) và nút Hoàn tác trên thanh nghỉ'],['Train: a big rest screen with what comes next, a small form picture with one tip, and Train turns dark while you train','Tập: màn hình nghỉ lớn kèm bài tiếp theo, hình kỹ thuật nhỏ với một mẹo, và tab Tập chuyển tối khi đang tập'],['Train: your next plan comes first, 20/30/45 min buttons when you are short on time, “Something hurts?”, and a reminder to finish a forgotten workout. Switch any of it off in Me › Look','Tập: giáo án tiếp theo lên đầu, nút 20/30/45 phút khi ít thời gian, “Có chỗ đau?”, và nhắc kết thúc buổi tập bị quên. Tắt bất kỳ mục nào trong Tôi › Giao diện']],/*t35*/'2.36':[['Train: Focus mode’s rest screen says what it is for, labels the workout clock and shows extra sets as “Extra set”; on a computer the set stamps and the reps and weight boxes line up','Tập: màn hình nghỉ của chế độ Tập trung ghi rõ công dụng, có nhãn cho đồng hồ buổi tập và ghi “Hiệp thêm” cho hiệp thêm; trên máy tính con dấu hiệp và ô số lần, mức tạ thẳng hàng']],/*fv*/'2.34':[['Food: meals come first, with short dish names and a protein / carbs / fat bar under each food','Ăn uống: các bữa lên đầu, tên món ngắn gọn và thanh đạm / tinh bột / béo dưới mỗi món'],['Food: the calorie ring shows each meal, plus salt and sugar gauges that tell you where the salt came from','Ăn uống: vòng calo chia theo bữa, thêm đồng hồ muối và đường cho biết muối đến từ món nào'],['Food: water is a bottle you can tap, and an ink stamp lands when you reach your protein or water goal','Ăn uống: nước là một chai bạn chạm để thêm, và có con dấu khi bạn đạt mục tiêu đạm hoặc nước']],/*fx33*/'2.33':[['Night look: Me rows (You, Look and text, Help, Your data) are dark and readable again','Giao diện đêm: các mục trong Tôi đã tối và dễ đọc lại'],['Night look: Food\'s + Add buttons are readable','Giao diện đêm: nút + Thêm ở Ăn uống dễ đọc hơn']],/*s32*/'2.32':[['New people start simple: Today, Train and Learn, then more opens as they train. Change it in Me › What you see','Người mới bắt đầu đơn giản: Hôm nay, Tập và Học, rồi mở dần khi tập. Đổi trong Tôi › Bạn muốn thấy gì'],['Welcome is now 2 questions, with Vietnamese fixed','Phần chào mừng còn 2 câu hỏi, đã sửa tiếng Việt']],/*h31*/'2.31':[['iPhone: put Trucefit on your Home Screen. Steps any time in Me › Help','iPhone: đưa Trucefit ra màn hình chính. Xem các bước trong Tôi › Trợ giúp'],['Exercise page: the muscle map switches with Man / Woman','Trang bài tập: bản đồ cơ đổi theo Nam / Nữ']],/*w30*/'2.30':[['Train: a barbell loads up with a plate for every set, and a new best gets an ink stamp','Tập: thanh đòn thêm bánh tạ mỗi hiệp, kỷ lục mới có con dấu mực'],['Today: a water glass that fills, and your streak as a brush stroke','Hôm nay: ly nước đầy dần và chuỗi ngày tập là một nét cọ'],['Progress › Lifts: what you lifted this week, from a car to a jet plane','Tiến bộ › Sức mạnh: tuần này bạn nâng được gì, từ ô tô đến máy bay']],/*fx29*/'2.29':[['Train: the + button and notes no longer cover the rest timer','Tập: nút + và ghi chú không còn che đồng hồ nghỉ'],['A removed exercise can be brought back from What I changed','Bài đã bỏ có thể lấy lại trong Những gì tôi đã đổi']],/*lg28*/'2.28':[['New name and logo: Trucefit 8996','Tên và logo mới: Trucefit 8996']],/*td27*/'2.27':[['Today draws in one go: smoother, and the Quick log row stays after adding water','Trang Hôm nay vẽ một lần: mượt hơn, dòng Ghi nhanh không bị mất khi thêm nước'],['Behind the scenes: the add-ons share one page watcher','Phía sau: các phần bổ sung dùng chung một bộ theo dõi trang']],/*td26*/'2.26':[['Me is four short groups: You, Look and text, Help, Your data','Tôi gọn thành 4 nhóm: Bạn, Giao diện và chữ, Trợ giúp, Dữ liệu'],['One Look page with Journal, Night and Auto','Một trang Giao diện: Nhật ký, Ban đêm, Tự động'],['A lighter app: old layout and the turning body removed','App nhẹ hơn: bỏ bố cục cũ và cơ thể xoay']],/*td25*/'2.25':[['Progress has it all: Weight, Body, Lifts, Records','Tiến bộ gom hết: Cân nặng, Cơ thể, Sức mạnh, Kỷ lục'],['One My muscles map with Week, Month and Year','Một bản đồ Cơ bắp của tôi theo Tuần, Tháng, Năm'],['One Plans list, a shorter Learn and exercise page','Một danh sách giáo án, trang Học và bài tập gọn hơn']],/*td24*/'2.24':[['Today has one box that tells you the next step','Hôm nay có một ô chỉ bạn việc tiếp theo'],['Exercises come first while you train','Bài tập hiện lên đầu khi bạn đang tập'],['Simpler Today, Train and Me','Hôm nay, Tập và Tôi gọn hơn']],/*cd23*/'2.23':[['Tidier exercise cards: smaller labels, more picture','Thẻ bài tập gọn hơn: nhãn nhỏ hơn, hình rõ hơn'],['New Grid / List switch on Learn','Nút mới Lưới / Danh sách ở tab Học']],'2.22':[['Fixed: Simple mode\'s big Today buttons no longer disappear','Đã sửa: các nút lớn ở Hôm nay (chế độ đơn giản) không còn biến mất']],'2.21':[['Opens much faster: Today first, pictures follow','Mở nhanh hơn nhiều: Hôm nay hiện trước, hình theo sau'],['Works with no signal (family link)','Dùng được khi không có sóng (link gia đình)'],['Tabs switch faster and remember where you were','Chuyển tab nhanh hơn và nhớ chỗ bạn đang xem'],['Buttons press down the moment you touch them','Nút lún xuống ngay khi bạn chạm']]};
 function whatsNew(){
  let seen=null;try{seen=localStorage.getItem(SEEN);}catch(err){report('reading the last version seen',err);return;}
  const v=String(window.fbVersion||'');if(!v)return;
@@ -14228,6 +14229,622 @@ html.v18Night #upDoneShare{color:#0b1a10!important}
   const want='calc(var(--u4b,0px) + '+(dk.offsetHeight+20)+'px)';if(u.style.bottom!==want)u.style.bottom=want;
  }
  window.fbFix37={restFit,undoLift};
+})();
+</script>
+<style id="s38Css">/* Trucefit 2.38 safety + picture plans (prefix s38) */
+#bkChip[data-s38] i{border-radius:0;width:11px;height:13px;clip-path:polygon(50% 0,100% 18%,100% 55%,50% 100%,0 55%,0 18%)}
+#bkChip[data-s38=ok]{background:#d2ff3c!important;color:#171611!important;border-color:#171611!important}
+#bkChip[data-s38=ok] i{background:#171611!important}
+#bkChip[data-s38=due]{background:#ffe2a6!important;color:#171611!important;border-color:#b26b00!important}
+#bkChip[data-s38=due] i{background:#b26b00!important}
+#bkChip[data-s38=risk]{background:#c8321e!important;color:#fff!important;border-color:#7d1d10!important}
+#bkChip[data-s38=risk] i{background:#fff!important}
+#bkChip[data-s38=ok] small,#bkChip[data-s38=risk] small,#bkChip[data-s38=due] small{display:none}
+#bkChip[data-s38=due] small{color:#5a3b00!important}
+.s38Sheet .s38Lead{margin:2px 0 10px;font-size:15px;line-height:1.45}
+.s38Sheet .s38Small{font-size:13px;color:var(--muted,#5a574c);margin:10px 0 0;line-height:1.4}
+.s38List{display:grid;gap:0;margin:0 0 6px}
+.s38Row{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1.5px dashed #b9b4a5;min-height:52px}
+.s38Row:last-child{border-bottom:0}
+.s38Ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 17px system-ui;border:2px solid #171611;background:#d2ff3c;color:#171611}
+.s38Ic.a{background:#ffd27a;border-color:#b26b00}
+.s38Ic.r{background:#c8321e;border-color:#7d1d10;color:#fff}
+.s38Ic.o{background:transparent;border-style:dashed;color:#8d887a;border-color:#8d887a}
+.s38Tx{flex:1;min-width:0}
+.s38Tx b{display:block;font-weight:700;font-size:15px;line-height:1.3}
+.s38Tx small{display:block;color:var(--muted,#5a574c);font-size:13px;line-height:1.35;margin-top:2px}
+.s38Mini{flex:none;min-height:44px;min-width:56px;border:2px solid #171611;border-radius:12px;background:#d2ff3c;color:#171611;font:700 14px system-ui;padding:0 12px;cursor:pointer}
+.s38Link{display:inline-block;min-height:44px;background:none;border:0;padding:8px 0;font:700 15px system-ui;text-decoration:underline;color:inherit;cursor:pointer}
+.s38Bar{display:block;height:10px;border-radius:5px;background:#ddd8c8;border:1.5px solid #171611;overflow:hidden;margin:5px 0 2px}
+.s38Bar i{display:block;height:100%;background:#171611}
+.s38Row[data-lv=a] .s38Bar i{background:#e8a33a}.s38Row[data-lv=r] .s38Bar i{background:#c8321e}
+.s38Btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.s38Btns button{flex:1 1 120px;min-height:52px;border-radius:12px;border:2px solid #171611;background:#f8f5ec;color:#171611;font:700 16px system-ui;padding:6px 10px;cursor:pointer}
+.s38Btns button.go{background:#d2ff3c}
+.s38Btns.col{flex-direction:column}.s38Btns.col button{flex:none;width:100%}
+.s38Guard .s38Btns.col button.go{min-height:60px;font:italic 800 24px var(--title,'Barlow Condensed'),sans-serif}
+.s38Warn{background:#fff4d6;border:2px solid #b26b00;border-radius:14px;padding:12px 14px;margin:12px 0 4px;color:#171611}
+.s38Warn>b{font:italic 800 22px/1.1 var(--title,'Barlow Condensed'),sans-serif;text-transform:uppercase;display:block}
+.s38Warn p{margin:5px 0 0;font-size:15px;line-height:1.4}
+.s38Warn .s38Small{color:#5a4a2a}
+.s38Days{display:grid;gap:6px}
+.s38Day{display:flex;gap:12px;align-items:center;text-align:left;width:100%;min-height:56px;padding:8px 10px;border:1.5px solid #b9b4a5;border-radius:12px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.s38Day.on{border:2px solid #171611;background:#fbffe6;box-shadow:3px 3px 0 #d2ff3c}
+.s38Steps{display:grid;gap:10px;margin:6px 0 10px}
+.s38Step{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;align-items:center;background:#f8f5ec;border:2px solid #171611;border-radius:14px;padding:10px}
+.s38Step b{font:italic 800 19px/1.1 var(--title,'Barlow Condensed'),sans-serif;text-transform:uppercase;display:block}
+.s38Step p{margin:3px 0 0;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+.s38Ph{width:58px;height:84px;border:3px solid #171611;border-radius:12px;background:#efeadc;display:grid;place-items:center;font-size:26px;position:relative;padding-bottom:12px;color:#171611}
+.s38Ph.new{background:#d2ff3c}
+.s38Ph small{position:absolute;bottom:4px;left:0;right:0;text-align:center;font:700 10px ui-monospace,monospace}
+.s38Qr{text-align:center;margin:8px 0}
+.s38Qr svg{width:180px;height:180px;display:block;margin:0 auto;border:2px solid #171611;border-radius:10px}
+.s38Qr small{display:block;font:600 13px ui-monospace,monospace;margin-top:6px;overflow-wrap:anywhere}
+.s38Rep{width:100%;font:13px/1.4 ui-monospace,monospace;border:1.5px solid #171611;border-radius:10px;padding:8px;background:#fff;color:#171611;resize:vertical}
+/* red card on Today */
+.s38Red{background:#fff0ec!important;border:2px solid #7d1d10!important;border-radius:16px;padding:14px 16px;margin:0 0 14px;box-shadow:4px 4px 0 #c8321e!important;color:#171611}
+.s38Red .s38Eye{display:block;font:700 12px ui-monospace,monospace;letter-spacing:.08em;color:#7d1d10}
+.s38Red h3{font:italic 800 26px/1.05 var(--title,'Barlow Condensed'),sans-serif;text-transform:uppercase;margin:4px 0 6px}
+.s38Red p{margin:4px 0;font-size:15px;line-height:1.4}
+.s38Red .s38Btns button{background:#fff}.s38Red .s38Btns button.go{background:#d2ff3c}
+.s38Later{min-height:44px;background:none;border:0;padding:6px 0 0;font:600 14px system-ui;text-decoration:underline;color:#5a574c;cursor:pointer}
+/* welcome: I have a backup */
+.s38Have{display:flex;align-items:center;gap:12px;width:100%;margin-top:18px;min-height:60px;padding:10px 14px;border:2px dashed #171611;border-radius:14px;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.s38Have>span:first-child{font-size:24px}
+.s38Have b{display:block;font-weight:700;font-size:16px}
+.s38Have small{display:block;font-size:13px;opacity:.8}
+.s38Have span:nth-child(2){flex:1;min-width:0}
+.s38Have i{font-style:normal;font-size:22px}
+/* 14 picture plans */
+.tplCard.s38Pic .tplList{display:none}
+.s38Pics{margin:6px 0 8px}
+.s38Strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.s38Strip figure{margin:0;position:relative;background:#fff;border:1.5px solid #171611;border-radius:9px;overflow:hidden;aspect-ratio:1;display:grid;place-items:center}
+.s38Strip img{width:100%;height:100%;object-fit:cover;display:block}
+.s38Strip figure>span{font:italic 800 22px var(--title,'Barlow Condensed'),sans-serif;color:#8d887a}
+.s38Strip figcaption{position:absolute;right:2px;bottom:2px;background:#171611;color:#d2ff3c;font:700 11px ui-monospace,monospace;border-radius:5px;padding:1px 4px;line-height:1.3}
+.s38Strip em{position:absolute;left:2px;top:2px;background:#d2ff3c;color:#171611;font:800 11px system-ui;font-style:normal;border-radius:5px;padding:1px 4px;border:1px solid #171611}
+.s38Meta{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.s38Meta span{font:700 12px system-ui;border-radius:999px;padding:2px 8px;background:#efeadc;border:1.5px solid #171611;color:#171611;line-height:1.4}
+.s38Meta span.m{background:#c8321e;color:#fff;border-color:#7d1d10}
+/* Night look */
+html.v18Night .s38Row{border-bottom-color:#4a473d}
+html.v18Night .s38Tx small,html.v18Night .s38Sheet .s38Small{color:#b9b4a5}
+html.v18Night .s38Btns button{background:#24221b;color:#f1ede0;border-color:#f1ede0}
+html.v18Night .s38Btns button.go,html.v18Night .s38Mini{background:#d2ff3c;color:#171611;border-color:#d2ff3c}
+html.v18Night .s38Warn{background:#3a2c10;border-color:#e8a33a;color:#f6ead0}
+html.v18Night .s38Warn .s38Small{color:#e0cfa8}
+html.v18Night .s38Day{border-color:#4a473d}
+html.v18Night .s38Day.on{background:#2c3311;border-color:#d2ff3c}
+html.v18Night .s38Step{background:#24221b;border-color:#4a473d}
+html.v18Night .s38Bar{background:#3c3a31;border-color:#b9b4a5}
+html.v18Night .s38Bar i{background:#d2ff3c}
+html.v18Night .s38Rep{background:#111;color:#f1ede0;border-color:#4a473d}
+html.v18Night .s38Red{background:#3a1611!important;color:#f6e3de;border-color:#e0705e!important;box-shadow:4px 4px 0 #7d1d10!important}
+html.v18Night .s38Red .s38Eye{color:#ff9d8c}
+html.v18Night .s38Red .s38Btns button{background:#24221b;color:#f1ede0}
+html.v18Night .s38Red .s38Btns button.go{background:#d2ff3c;color:#171611}
+html.v18Night .s38Later{color:#d9c8c4}
+html.v18Night .s38Have{border-color:#b9b4a5}
+html.v18Night .s38Strip figure{border-color:#4a473d}
+html.v18Night .s38Meta span{background:#24221b;color:#f1ede0;border-color:#4a473d}
+html.v18Night .s38Meta span.m{background:#c8321e;color:#fff;border-color:#c8321e}
+</style>
+<script id="s38Js">
+/* Trucefit 2.38 "Never lose a thing" (Trex's picks 1-5 and 14 from the 15 ideas, 2026-12-19). Prefix s38, window.fbSafe38.
+ 1 Safe shield: the Backup pill shows green Safe / amber Back up / red Not safe; tap it for what keeps your data safe.
+   The app asks the phone to keep its data (navigator.storage.persist). iPhone in Safari with no recent backup: a red card on Today.
+ 2 Time machine: a copy of all saved data each day, kept on this phone (IndexedDB 'formbook-safe', last 7 days). Me › Your data › Go back in time.
+ 3 Typo guard: a set (kg, reps, seconds) or a weigh-in far from your last one asks before it is saved.
+ 4 Health check: Me › Your data › Health check, with Fix buttons and a problem report (no workouts or food in it).
+ 5 Moving to a new phone: Me › Your data › Moving to a new phone (3 steps + QR code); "I have a backup" on the welcome screen.
+ 14 Picture plans: plan cards on Train show the exercise drawings, the time and the main muscles. */
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const rep=(what,err)=>{if(typeof window.fbError==='function')window.fbError(what,err);else setTimeout(()=>{throw err;},0);};
+const vi=()=>{try{const p=JSON.parse(localStorage.getItem('formbook-profile-v1')||'{}');return !!p&&p.lang==='vi';}catch(err){rep('reading the language (2.38)',err);return false;}};
+const T=(en,v)=>vi()?v:en;
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const say=m=>{if(typeof notice==='function')notice(m);};
+const U2=()=>window.fbUp2||{};
+const KEY='formbook-safe38-v1', BK_META='formbook-backup-v1', DB='formbook-safe', STORE='days', KEEP_DAYS=7;
+const FAMILY_LINK='https://teel89.github.io/Formbook/';
+const pad=n=>String(n).padStart(2,'0');
+const dayKey=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const isIOS=()=>/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const standalone=()=>{try{return !!(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;}catch(err){rep('checking Home Screen mode',err);return false;}};
+const inClaude=()=>{try{return window.top!==window.self;}catch{/* expected: a cross-origin parent frame (the Claude link) */return true;}};
+function cfg(){try{const v=JSON.parse(localStorage.getItem(KEY)||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}catch(err){rep('reading the 2.38 settings',err);return {};}}
+function setCfg(ch){const c=Object.assign(cfg(),ch);try{localStorage.setItem(KEY,JSON.stringify(c));}catch(err){rep('saving the 2.38 settings',err);}return c;}
+const on=k=>cfg()[k]!==false;
+
+/* ---------------------------------------------------------------- saved data, the same way the backup sees it */
+const skip=k=>k==='formbook-errors'||k===BK_META||k==='formbook-undo-restore'||/-damaged-backup$/.test(k);
+function snapshot(){
+ const data={};
+ try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('formbook-')&&!skip(k)){const v=localStorage.getItem(k);if(v!==null)data[k]=v;}}}
+ catch(err){if(!err||err.name!=='SecurityError')rep('reading saved data (2.38)',err);}
+ return data;
+}
+const BK=()=>window.fbBackup||null;
+const summary=data=>{try{const b=BK();return b&&b.summary?b.summary(data):[];}catch(err){rep('summing up saved data',err);return [];}};
+const hash=data=>{try{const b=BK();return b&&b.hash?b.hash(data):'';}catch(err){rep('fingerprinting saved data',err);return '';}};
+const hasData=data=>holds(data).length>0;
+/* a short summary in the person's language: workouts, plans, food days, weigh-ins */
+function holds(data){
+ const p=k=>{if(!data||!data[k])return null;try{return JSON.parse(data[k]);}catch{/* expected: unreadable part; the health check reports it */return null;}};
+ const w=p('formbook-v1'),t=p('formbook-templates-v1'),f=p('formbook-food-v1'),bl=p('formbook-bodylog-v1'),out=[];
+ const n=(x,en1,en,v)=>x+' '+(vi()?v:(x===1?en1:en));
+ if(w&&Array.isArray(w.history)&&w.history.length)out.push(n(w.history.length,'workout','workouts','buổi tập'));
+ if(Array.isArray(t)&&t.length)out.push(n(t.length,'plan','plans','giáo án'));
+ if(f&&f.days&&typeof f.days==='object'){const d=Object.values(f.days).filter(v=>Array.isArray(v)&&v.length).length;if(d)out.push(n(d,'day of food','days of food','ngày ăn uống'));}
+ if(bl&&Array.isArray(bl.w)&&bl.w.length)out.push(n(bl.w.length,'weigh-in','weigh-ins','lần cân'));
+ return out;
+}
+function meta(){try{const m=JSON.parse(localStorage.getItem(BK_META)||'{}');return m&&typeof m==='object'?m:{};}catch(err){rep('reading the last backup date (2.38)',err);return {};}}
+const daysSince=iso=>{const t=new Date(iso).getTime();return isNaN(t)?Infinity:(Date.now()-t)/864e5;};
+const agoTxt=iso=>{const d=Math.floor(daysSince(iso));return d<=0?T('today','hôm nay'):d===1?T('yesterday','hôm qua'):d===Infinity?'':T(d+' days ago',d+' ngày trước');};
+let persisted=null; /* true / false / null (unknown) */
+function backupState(data){
+ const m=meta(),has=hasData(data),same=!!m.last&&m.hash===hash(data),old=!m.last||daysSince(m.last)>7;
+ return {m,has,same,old,due:has&&!same&&old};
+}
+/* 'none' (nothing saved yet) / 'ok' / 'due' / 'risk' */
+function level(data){
+ data=data||snapshot();const b=backupState(data);
+ if(!b.has)return 'none';
+ if(!b.due)return 'ok';
+ const wipe=isIOS()&&!standalone()&&persisted!==true;
+ return wipe?'risk':'due';
+}
+
+/* ---------------------------------------------------------------- 1. Safe shield */
+function chip(){
+ try{
+  const c=$('bkChip');if(!c)return;
+  let lab=c.querySelector('.s38L');
+  if(!lab){const tn=[...c.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());lab=document.createElement('span');lab.className='s38L';if(tn)tn.replaceWith(lab);else c.insertBefore(lab,$('bkWhen'));}
+  const lv=on('shield')?level():'off';
+  c.dataset.s38=lv;
+  const txt=lv==='ok'?T('Safe','An toàn'):lv==='due'?T('Back up','Sao lưu'):lv==='risk'?T('Not safe','Chưa an toàn'):T('Backup','Sao lưu');
+  if(lab.textContent!==txt)lab.textContent=txt;
+  if(lv!=='off'&&lv!=='none'){const t=(lv==='ok'?T('Your data is safe. ','Dữ liệu của bạn an toàn. '):lv==='due'?T('Time for a backup. ','Đến lúc sao lưu. '):T('Your data could be lost. ','Dữ liệu có thể bị mất. '))+T('Tap for details.','Chạm để xem.');c.title=t;c.setAttribute('aria-label',t);}
+ }catch(err){rep('drawing the safe shield',err);}
+}
+const row=(ic,cls,title,small,btn)=>'<div class="s38Row"><span class="s38Ic '+cls+'" aria-hidden="true">'+ic+'</span><span class="s38Tx"><b>'+title+'</b>'+(small?'<small>'+small+'</small>':'')+'</span>'+(btn||'')+'</div>';
+const mini=(attr,txt)=>'<button type="button" class="s38Mini" '+attr+'>'+txt+'</button>';
+async function askKeep(){
+ try{
+  if(!navigator.storage||!navigator.storage.persisted)return;
+  persisted=await navigator.storage.persisted();
+  if(!persisted&&navigator.storage.persist&&hasData(snapshot())&&!cfg().askedKeep){
+   persisted=await navigator.storage.persist();
+   if(!persisted)setCfg({askedKeep:Date.now()}); /* asked once; Chrome decides by itself, so asking again later is fine */
+  }
+  chip();
+ }catch(err){rep('asking the phone to keep Trucefit\'s data',err);}
+}
+async function shieldOpen(){
+ await tmSave('open');if(TM.ok==null)await tmCount();
+ const data=snapshot(),b=backupState(data),lv=level(data);
+ const keep=persisted===true?row('✓','g',T('This phone keeps it','Điện thoại giữ dữ liệu'),T('The phone agreed not to clear Trucefit to free up space','Điện thoại đồng ý không xoá Trucefit để lấy chỗ trống'))
+  :isIOS()&&!standalone()?row('!','r',T('Safari can clear it','Safari có thể xoá dữ liệu'),T('On iPhone, Safari deletes a website\'s data if you don\'t open it for 7 days. From the Home Screen icon that doesn\'t happen.','Trên iPhone, Safari xoá dữ liệu của trang web nếu bạn không mở trong 7 ngày. Mở từ biểu tượng trên màn hình chính thì không bị.'),mini('data-h31open="1"',T('How','Cách làm')))
+  :row('!','a',T('The phone may clear it when space is low','Điện thoại có thể xoá khi hết chỗ'),T('A backup file keeps a copy somewhere else','Tệp sao lưu giữ một bản ở nơi khác'));
+ const bk=!b.m.last?row('!',b.has?'r':'a',T('No backup yet','Chưa sao lưu'),T('One small file with everything, sent to yourself','Một tệp nhỏ chứa mọi thứ, gửi cho chính bạn'),mini('data-s38="backup"',T('Back up','Sao lưu')))
+  :b.due?row('!','a',T('Last backup ','Sao lưu lần cuối ')+agoTxt(b.m.last),T('You changed things since then','Bạn đã thay đổi từ lúc đó'),mini('data-s38="backup"',T('Back up','Sao lưu')))
+  :row('✓','g',T('Backup ','Sao lưu ')+agoTxt(b.m.last),b.same?T('Nothing changed since then','Không có gì thay đổi từ lúc đó'):T('Next reminder in a week','Nhắc lại sau một tuần'));
+ const sets=row('✓','g',T('Every set is saved','Mỗi hiệp đều được lưu'),T('Written to the phone the moment you tap Log set','Lưu vào điện thoại ngay khi bạn chạm Ghi hiệp'));
+ const tm=TM.ok===false?row('!','a',T('Daily copies are off here','Bản sao hằng ngày không chạy ở đây'),T('This browser doesn\'t allow them. Keep a backup file instead.','Trình duyệt này không cho phép. Hãy giữ tệp sao lưu.'))
+  :row('✓','g',T('Daily copies: ','Bản sao hằng ngày: ')+TM.count,T('If something goes wrong, go back to an earlier day','Nếu có sự cố, quay lại một ngày trước'),mini('data-s38="time"',T('Open','Mở')));
+ const head=lv==='ok'?T('Your data is safe','Dữ liệu của bạn an toàn'):lv==='risk'?T('Your data could be lost','Dữ liệu có thể bị mất'):lv==='due'?T('Time for a backup','Đến lúc sao lưu'):T('Keep your data safe','Giữ dữ liệu an toàn');
+ U2().sheet('s38Shield',head,'<p class="s38Lead">'+T('Trucefit checks these each time it opens.','Trucefit kiểm tra những điều này mỗi lần mở.')+'</p><div class="s38List">'+keep+bk+sets+tm+'</div><button type="button" class="s38Link" data-s38="health">'+T('Full health check ›','Kiểm tra đầy đủ ›')+'</button>',
+  '<button class="cta" data-s38="backup">'+T('Back up now','Sao lưu ngay')+'</button>','s38Sheet');
+}
+/* the red card on Today: iPhone in Safari, data and no recent backup */
+function drawRed(today){
+ let c=$('s38Red');
+ const show=on('shield')&&level()==='risk'&&!(cfg().redLater>Date.now());
+ if(!show){if(c)c.remove();return;}
+ const n=holds(snapshot()).slice(0,2).join(T(' and ',' và '));
+ const h='<span class="s38Eye">⚠ '+esc(T('YOUR DATA COULD BE WIPED','DỮ LIỆU CÓ THỂ BỊ XOÁ'))+'</span><h3>'+esc(T('Safari can clear it','Safari có thể xoá dữ liệu'))+'</h3>'
+  +'<p>'+esc(T('On iPhone, Safari deletes a website\'s saved data if you don\'t open it for 7 days. This phone has '+n+' and no recent backup.','Trên iPhone, Safari xoá dữ liệu của trang web nếu bạn không mở trong 7 ngày. Máy này có '+n+' và chưa có bản sao lưu gần đây.'))+'</p>'
+  +'<div class="s38Btns"><button type="button" class="go" data-s38="backup">'+esc(T('Back up now','Sao lưu ngay'))+'</button><button type="button" data-h31open="1">'+esc(T('Home Screen','Màn hình chính'))+'</button></div>'
+  +'<button type="button" class="s38Later" data-s38="redlater">'+esc(T('Not now','Để sau'))+'</button>';
+ if(!c){c=document.createElement('section');c.id='s38Red';c.className='s38Red panel';c.dataset.u2='1';c.setAttribute('role','region');}
+ const host=today.querySelector(':scope > .u4Top')||today;
+ if(c.parentNode!==host)host.prepend(c);
+ if(c.__h!==h){c.innerHTML=h;c.__h=h;}
+}
+
+/* ---------------------------------------------------------------- 2. Time machine (IndexedDB) */
+const TM={ok:null,count:0,busy:false,lastHash:''};
+function idb(){
+ return new Promise((ok,fail)=>{
+  let r;try{r=indexedDB.open(DB,1);}catch(err){fail(err);return;}
+  r.onupgradeneeded=()=>{const d=r.result;if(!d.objectStoreNames.contains(STORE))d.createObjectStore(STORE,{keyPath:'k'});};
+  r.onsuccess=()=>ok(r.result);r.onerror=()=>fail(r.error||new Error('could not open the daily copies'));r.onblocked=()=>fail(new Error('daily copies are blocked by another tab'));
+ });
+}
+const tx=(db,mode,fn)=>new Promise((ok,fail)=>{const t=db.transaction(STORE,mode),s=t.objectStore(STORE);let out;try{out=fn(s);}catch(err){fail(err);return;}t.oncomplete=()=>ok(out&&out.result!==undefined?out.result:out);t.onerror=()=>fail(t.error);t.onabort=()=>fail(t.error||new Error('daily copy write was stopped'));});
+async function tmAll(){const db=await idb();try{return (await tx(db,'readonly',s=>s.getAll()))||[];}finally{db.close();}}
+async function tmPut(rec){const db=await idb();try{await tx(db,'readwrite',s=>s.put(rec));}finally{db.close();}}
+async function tmDel(keys){if(!keys.length)return;const db=await idb();try{await tx(db,'readwrite',s=>{keys.forEach(k=>s.delete(k));return null;});}finally{db.close();}}
+const quotaErr=err=>!!err&&(err.name==='QuotaExceededError'||err.name==='UnknownError'||err.name==='InvalidStateError'||err.name==='SecurityError');
+async function tmSave(why){
+ if(TM.busy||!on('time'))return;
+ if(typeof indexedDB==='undefined'){TM.ok=false;return;}
+ const data=snapshot();if(!hasData(data))return;
+ const h=hash(data);if(h&&h===TM.lastHash)return;
+ TM.busy=true;
+ try{
+  const now=new Date();
+  /* one copy per day: the data as it was when Trucefit was first opened that day (so a mistake later that day can be undone) */
+  const have=await tmAll();
+  if(have.some(r=>r.k===dayKey(now))){TM.ok=true;TM.count=Math.min(have.filter(r=>/^\d{4}-\d\d-\d\d$/.test(r.k)).length,KEEP_DAYS);TM.lastHash=h;return;}
+  await tmPut({k:dayKey(now),at:now.toISOString(),v:window.fbVersion||'',why:why||'',hash:h,holds:summary(data),data});
+  TM.lastHash=h;
+  const all=await tmAll(),days=all.filter(r=>/^\d{4}-\d\d-\d\d$/.test(r.k)).sort((a,b)=>a.k<b.k?1:-1);
+  await tmDel(days.slice(KEEP_DAYS).map(r=>r.k));
+  TM.ok=true;TM.count=Math.min(days.length,KEEP_DAYS);
+ }catch(err){
+  if(quotaErr(err)){TM.ok=false;/* expected: private mode or no room for copies; the shield says daily copies are off */}
+  else rep('keeping today\'s copy of your data',err);
+ }finally{TM.busy=false;}
+}
+async function tmCount(){try{const all=await tmAll();TM.ok=true;TM.count=all.filter(r=>/^\d{4}-\d\d-\d\d$/.test(r.k)).length;}catch(err){if(quotaErr(err))TM.ok=false;else rep('counting the daily copies',err);}}
+const fmtDay=iso=>{const d=new Date(iso);return isNaN(d)?'':d.toLocaleDateString(vi()?'vi-VN':'en-AU',{weekday:'short',day:'numeric',month:'short'});};
+const fmtTime=iso=>{const d=new Date(iso);return isNaN(d)?'':d.toLocaleTimeString(vi()?'vi-VN':'en-AU',{hour:'numeric',minute:'2-digit'});};
+let tmList=[],tmPick=null;
+async function timeOpen(){
+ try{
+  await tmSave('open');
+  let all=[];try{all=await tmAll();TM.ok=true;}catch(err){if(quotaErr(err))TM.ok=false;else throw err;}
+  tmList=all.filter(r=>r&&r.data).sort((a,b)=>a.at<b.at?1:-1);tmPick=null;tmDraw();
+ }catch(err){rep('opening Go back in time',err);say(T('Could not open the daily copies. The error is in the log.','Không mở được các bản sao. Lỗi đã được ghi lại.'));}
+}
+function tmName(r){return r.k==='before'?T('Before you went back','Trước khi quay lại')+' · '+fmtDay(r.at)+', '+fmtTime(r.at):(r.k===dayKey(new Date())?T('Today','Hôm nay'):fmtDay(r.at))+' · '+fmtTime(r.at);}
+function names(data){try{const t=JSON.parse(data['formbook-templates-v1']||'[]');return Array.isArray(t)?t.map(x=>x&&x.name).filter(Boolean):[];}catch(err){rep('reading plans in a daily copy',err);return [];}}
+function tmDraw(){
+ if(TM.ok===false){U2().sheet('s38Time',T('Go back in time','Quay lại thời gian'),'<p class="s38Lead">'+T('This browser doesn\'t allow daily copies (private mode or no space). A backup file still works.','Trình duyệt này không cho phép bản sao hằng ngày (chế độ riêng tư hoặc hết chỗ). Tệp sao lưu vẫn dùng được.')+'</p>','<button class="cta" data-s38="backup">'+T('Back up now','Sao lưu ngay')+'</button>','s38Sheet');return;}
+ const now=snapshot(),nowH=holds(now).join(' · ');
+ const items=tmList.map((r,i)=>'<button type="button" class="s38Day'+(tmPick===i?' on':'')+'" data-s38day="'+i+'" aria-pressed="'+(tmPick===i)+'"><span class="s38Ic '+(tmPick===i?'g':'o')+'" aria-hidden="true">◷</span><span class="s38Tx"><b>'+esc(tmName(r))+'</b><small>'+esc(holds(r.data).slice(0,3).join(' · '))+'</small></span></button>').join('');
+ let pick='';
+ if(tmPick!=null&&tmList[tmPick]){
+  const r=tmList[tmPick],old=names(r.data),cur=names(now);
+  const back=old.filter(n=>!cur.includes(n)),gone=cur.filter(n=>!old.includes(n));
+  pick='<div class="s38Warn"><b>'+esc(T('Going back to ','Quay lại ')+tmName(r))+'</b>'
+   +'<p>'+esc(T('That day: ','Ngày đó: ')+(holds(r.data).join(' · ')||'–'))+'</p><p>'+esc(T('Now: ','Bây giờ: ')+(nowH||'–'))+'</p>'
+   +(back.length?'<p>'+esc(T('Brings back: ','Lấy lại: ')+back.join(', '))+'</p>':'')+(gone.length?'<p>'+esc(T('Takes away: ','Mất đi: ')+gone.join(', '))+'</p>':'')
+   +'<p class="s38Small">'+esc(T('What you have now is kept as a copy first, so you can come back. Photos are not changed.','Dữ liệu hiện tại được giữ làm bản sao trước, để bạn có thể quay lại. Ảnh không bị thay đổi.'))+'</p>'
+   +'<div class="s38Btns"><button type="button" data-s38="tmcancel">'+esc(T('Cancel','Huỷ'))+'</button><button type="button" class="go" data-s38="tmgo">'+esc(T('Go back','Quay lại'))+'</button></div></div>';
+ }
+ const body='<p class="s38Lead">'+T('Trucefit keeps a copy of everything each day, on this phone, for 7 days. Pick a day to see what changes.','Trucefit giữ một bản sao mọi thứ mỗi ngày, trên điện thoại này, trong 7 ngày. Chọn một ngày để xem thay đổi.')+'</p>'
+  +(items?'<div class="s38Days">'+items+'</div>':'<p class="s38Lead">'+T('No copies yet. The first one is made today.','Chưa có bản sao. Bản đầu tiên được tạo hôm nay.')+'</p>')+pick;
+ const d=U2().sheet('s38Time',T('Go back in time','Quay lại thời gian'),body,'','s38Sheet');
+ if(pick){const w=d.querySelector('.s38Warn');if(w)setTimeout(()=>w.scrollIntoView({block:'nearest'}),30);}
+}
+async function tmGo(){
+ const r=tmList[tmPick];if(!r)return;
+ const before=snapshot();
+ try{
+  await tmPut({k:'before',at:new Date().toISOString(),v:window.fbVersion||'',why:'before going back',hash:hash(before),holds:summary(before),data:before});
+ }catch(err){rep('keeping a copy before going back',err);say(T('Could not keep a copy of today first, so nothing was changed.','Không giữ được bản sao hôm nay, nên chưa thay đổi gì.'));return;}
+ try{localStorage.setItem('formbook-undo-restore',JSON.stringify({at:new Date().toISOString(),data:before}));}catch(err){rep('keeping an undo copy before going back',err);}
+ try{
+  Object.keys(before).forEach(k=>{if(!(k in r.data)&&k!==KEY)localStorage.removeItem(k);});
+  Object.entries(r.data).forEach(([k,v])=>{if(k!==KEY)localStorage.setItem(k,v);});
+ }catch(err){
+  rep('going back to an earlier day',err);
+  try{Object.keys(r.data).forEach(k=>{if(!(k in before))localStorage.removeItem(k);});Object.entries(before).forEach(([k,v])=>localStorage.setItem(k,v));}catch(e2){rep('putting today back after a failed go-back',e2);}
+  say(T('Going back failed. Your data is unchanged.','Quay lại không thành công. Dữ liệu không thay đổi.'));return;
+ }
+ TM.lastHash='';
+ try{sessionStorage.setItem('formbook-backup-msg',T('Back to ','Đã quay lại ')+tmName(r)+T('. To undo: Me › Your data › Go back in time › Before you went back.','. Để hoàn tác: Tôi › Dữ liệu › Quay lại thời gian › Trước khi quay lại.'));}catch{/* expected: session storage blocked; the page reloads without the message */}
+ location.reload();
+}
+
+/* ---------------------------------------------------------------- 3. Typo guard */
+const exOf=id=>(typeof byId!=='undefined'&&byId.get)?byId.get(id):(window.exercises||[]).find(e=>e.id===id);
+function lastSetOf(id,draftSets){
+ if(draftSets&&draftSets.length)return draftSets[draftSets.length-1];
+ try{const h=(state.history||[]).find(w=>(w.items||[]).some(x=>x&&x.id===id&&x.sets&&x.sets.length));if(!h)return null;const it=h.items.find(x=>x&&x.id===id&&x.sets&&x.sets.length);return it.sets[it.sets.length-1];}
+ catch(err){rep('finding your last set (typo guard)',err);return null;}
+}
+const near=(v,ref)=>v>0&&ref>0&&v/ref>=0.6&&v/ref<=1.6;
+const tidy=v=>Math.round(v*100)/100;
+function checkSet(id,amount,kg){
+ const e=exOf(id);if(!e)return null;
+ let d=null;try{d=(state.draft||[]).find(x=>x.id===id);}catch(err){rep('reading the workout (typo guard)',err);}
+ const ref=lastSetOf(id,d&&d.sets);
+ const out={id,name:e.name,timed:!!e.timed,amount,kg,ref};
+ /* weight */
+ if(!e.timed&&kg>0){
+  const rk=ref&&Number(ref.kg)>0?Number(ref.kg):0;
+  /* heavier: 2.5× and 10 kg more is a slip (725 for 72.5). Lighter is often a warm-up (20 kg bar), so only a missed dot counts (7.25 for 72.5) */
+  if(rk>=5&&kg-rk>=10&&kg/rk>=2.5){
+   const fix=[kg/10,kg/100].find(v=>near(v,rk));
+   return Object.assign(out,{what:'kg',fix:fix?tidy(fix):null,times:Math.round(kg/rk)});
+  }
+  if(rk>=5&&kg/rk<=0.4&&near(kg*10,rk))return Object.assign(out,{what:'kg',fix:tidy(kg*10),times:0});
+  if(!rk&&kg>300)return Object.assign(out,{what:'kg',fix:kg/10<=300?tidy(kg/10):null,times:0});
+ }
+ /* reps or seconds */
+ const ra=ref?Number(ref.amount)||0:0;
+ if(e.timed){if(amount>600&&(!ra||amount/ra>=4))return Object.assign(out,{what:'sec',fix:ra&&near(amount/10,ra)?Math.round(amount/10):null});}
+ else if(amount>30&&(!ra||(ra<=20&&amount/ra>=2.5))){
+  const f=Math.round(amount/10);return Object.assign(out,{what:'reps',fix:f>=1&&(!ra||near(f,ra))?f:null});
+ }
+ return null;
+}
+let held=false,pending=null;
+function guardSheet(p){
+ pending=p;
+ const kgs=v=>String(v).replace(/\.0+$/,'')+' kg';
+ let head,text,fixTxt,keepTxt;
+ if(p.what==='kg'){
+  head=T(kgs(p.kg)+'? Check the dot',kgs(p.kg)+'? Kiểm tra dấu chấm');
+  text=p.ref&&Number(p.ref.kg)>0?(p.times>1?T('That\'s '+p.times+'× your last set ('+kgs(p.ref.kg)+').','Gấp '+p.times+' lần hiệp trước ('+kgs(p.ref.kg)+').'):T('Your last set was '+kgs(p.ref.kg)+'.','Hiệp trước là '+kgs(p.ref.kg)+'.')):T('That is more than most people can lift.','Mức này nặng hơn sức của hầu hết mọi người.');
+  fixTxt=p.fix!=null?kgs(p.fix):'';keepTxt=T('Yes, '+kgs(p.kg),'Đúng, '+kgs(p.kg));
+ } else {
+  const u=p.what==='sec'?T(' seconds',' giây'):T(' reps',' lần');
+  head=T(p.amount+u+'? Check the number',p.amount+u+'? Kiểm tra lại số');
+  text=p.ref&&Number(p.ref.amount)>0?T('Last time it was '+p.ref.amount+u+'.','Lần trước là '+p.ref.amount+u+'.'):T('That is a lot for one set.','Một hiệp như vậy là rất nhiều.');
+  fixTxt=p.fix!=null?p.fix+u:'';keepTxt=T('Yes, '+p.amount+u,'Đúng, '+p.amount+u);
+ }
+ const body='<p class="s38Lead"><b>'+esc(p.name)+'</b> · '+esc(text)+(fixTxt?' '+esc(T('Did you mean:','Ý bạn là:')):'')+'</p>'
+  +'<div class="s38Btns col">'+(fixTxt?'<button type="button" class="go" data-s38g="fix">'+esc(fixTxt)+'</button>':'')+'<button type="button"'+(fixTxt?'':' class="go"')+' data-s38g="keep">'+esc(keepTxt)+'</button><button type="button" data-s38g="edit">'+esc(T('Change it','Sửa lại'))+'</button></div>';
+ const d=U2().sheet('s38Guard',head,body,'','s38Sheet s38Guard');
+ d.addEventListener('close',()=>{if(pending===p){pending=null;held=false;}},{once:true});
+}
+function guardPick(a){
+ const p=pending;const d=$('s38Guard');pending=null;held=false;if(d&&d.open)d.close();if(!p)return;
+ if(p.form){
+  const f=p.form;if(!f.isConnected)return;
+  if(a==='edit'){const i=p.what==='kg'?f.elements.kg:f.elements.amount;if(i&&!document.querySelector('#u9Focus:not([hidden])')){i.focus();i.select&&i.select();}return;}
+  if(a==='fix'&&p.fix!=null){if(p.what==='kg'&&f.elements.kg)f.elements.kg.value=p.fix;else f.elements.amount.value=p.fix;}
+  f.__s38ok=1;
+  try{f.requestSubmit();}catch(err){rep('logging the set after the typo check',err);}
+  return;
+ }
+ if(p.weigh){
+  if(a==='edit'){const i=$('upWKg');if(i){i.focus();i.select&&i.select();}return;}
+  const b=$('upWSave');if(b){b.__s38ok=1;b.click();}
+ }
+}
+window.addEventListener('submit',ev=>{
+ const f=ev.target;if(!f||!f.classList||!f.classList.contains('setform')||!f.closest('#log'))return;
+ if(f.__s38ok){f.__s38ok=0;return;}
+ if(!on('typo'))return;
+ try{
+  const amount=Number(f.elements.amount&&f.elements.amount.value),kg=Number(f.elements.kg&&f.elements.kg.value||0);
+  if(!(amount>=1))return;
+  const p=checkSet(f.dataset.id,amount,kg);if(!p)return;
+  ev.preventDefault();ev.stopImmediatePropagation();
+  held=true;p.form=f;guardSheet(p);
+ }catch(err){rep('checking the numbers before logging',err);}
+},true);
+function lastWeigh(dateKey){
+ try{const bl=JSON.parse(localStorage.getItem('formbook-bodylog-v1')||'{}');const w=(bl&&Array.isArray(bl.w)?bl.w:[]).filter(x=>x&&x.d&&x.d<dateKey&&Number(x.kg)>0).sort((a,b)=>a.d<b.d?1:-1);return w[0]||null;}
+ catch(err){rep('reading your last weigh-in (typo guard)',err);return null;}
+}
+window.addEventListener('click',ev=>{
+ const b=ev.target.closest&&ev.target.closest('#upWSave');if(!b)return;
+ if(b.__s38ok){b.__s38ok=0;return;}
+ if(!on('typo'))return;
+ try{
+  const kg=Math.round(Number(($('upWKg')||{}).value)*10)/10,d=($('upWDate')||{}).value||dayKey(new Date());
+  if(!(kg>=20&&kg<=400))return;
+  const last=lastWeigh(d);if(!last)return;
+  const diff=kg-Number(last.kg);
+  if(Math.abs(diff)<4||Math.abs(diff)/Number(last.kg)<0.08)return;
+  ev.preventDefault();ev.stopImmediatePropagation();
+  pending={weigh:1};held=true;
+  const when=new Date(last.d+'T12:00:00').toLocaleDateString(vi()?'vi-VN':'en-AU',{day:'numeric',month:'short'});
+  const dd=Math.abs(Math.round(diff*10)/10);
+  const p=pending;
+  const dlg=U2().sheet('s38Guard',T(kg+' kg? Check the number',kg+' kg? Kiểm tra lại số'),
+   '<p class="s38Lead">'+esc(diff>0?T('That\'s '+dd+' kg more than your last weigh-in ('+last.kg+' kg on '+when+').','Nhiều hơn '+dd+' kg so với lần cân trước ('+last.kg+' kg ngày '+when+').'):T('That\'s '+dd+' kg less than your last weigh-in ('+last.kg+' kg on '+when+').','Ít hơn '+dd+' kg so với lần cân trước ('+last.kg+' kg ngày '+when+').'))+'</p>'
+   +'<div class="s38Btns col"><button type="button" class="go" data-s38g="keep">'+esc(T('Yes, save '+kg+' kg','Đúng, lưu '+kg+' kg'))+'</button><button type="button" data-s38g="edit">'+esc(T('Change it','Sửa lại'))+'</button></div>','','s38Sheet s38Guard');
+  dlg.addEventListener('close',()=>{if(pending===p){pending=null;held=false;}},{once:true});
+ }catch(err){rep('checking the weigh-in',err);}
+},true);
+
+/* ---------------------------------------------------------------- 4. Health check */
+async function health(){
+ const out=[];
+ const data=snapshot();
+ /* saved data reads */
+ let bad=[];Object.keys(data).forEach(k=>{const v=data[k];if(/^[\[{]/.test(v)){try{JSON.parse(v);}catch{/* expected: this is the check itself; listed below */bad.push(k);}}});
+ const sum=holds(data);
+ out.push(bad.length?{k:'data',lv:'r',t:T('Some saved data can\'t be read','Một số dữ liệu không đọc được'),s:bad.length+T(' part(s): restore from a backup',' phần: hãy khôi phục từ bản sao lưu'),fix:'backup'}
+  :{k:'data',lv:'g',t:T('Saved data reads fine','Dữ liệu đọc tốt'),s:sum.slice(0,3).join(' · ')||T('Nothing saved yet','Chưa có dữ liệu')});
+ /* space */
+ let chars=0;try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);chars+=k.length+(localStorage.getItem(k)||'').length;}}catch(err){rep('measuring saved data',err);}
+ const mb=chars/1e6,pct=Math.min(100,Math.round(mb/5*100));
+ out.push({k:'space',lv:pct>=85?'r':pct>=70?'a':'g',t:T('Space: ','Dung lượng: ')+(mb<0.1?'<0.1':mb.toFixed(1))+T(' of about 5 MB',' trên khoảng 5 MB'),s:pct>=70?T('Getting full: delete old photos or food days you don\'t need','Sắp đầy: xoá ảnh cũ hoặc ngày ăn không cần'):T('Photos are kept separately','Ảnh được lưu riêng'),bar:pct});
+ /* phone keeps it */
+ try{if(navigator.storage&&navigator.storage.persisted)persisted=await navigator.storage.persisted();}catch(err){rep('checking if the phone keeps the data',err);}
+ out.push(persisted?{k:'keep',lv:'g',t:T('This phone keeps it','Điện thoại giữ dữ liệu'),s:T('It won\'t be cleared to free up space','Sẽ không bị xoá để lấy chỗ')}
+  :isIOS()&&!standalone()?{k:'keep',lv:'a',t:T('Safari can clear it after 7 days','Safari có thể xoá sau 7 ngày'),s:T('Use the Home Screen icon to stop that','Dùng biểu tượng trên màn hình chính để tránh'),fix:'home'}
+  :{k:'keep',lv:'a',t:T('The phone may clear it when space is low','Điện thoại có thể xoá khi hết chỗ'),s:T('A backup file keeps a copy elsewhere','Tệp sao lưu giữ một bản ở nơi khác'),fix:'backup'});
+ /* offline copy and updates (family link only) */
+ let reg=null;
+ if(!inClaude()&&navigator.serviceWorker&&navigator.serviceWorker.getRegistration){try{reg=await navigator.serviceWorker.getRegistration();}catch(err){rep('checking the offline copy',err);}}
+ const ver=String(window.fbVersion||'').replace(/\.\d{6}$/,'');
+ if(inClaude())out.push({k:'offline',lv:'o',t:T('Version ','Phiên bản ')+ver,s:T('Offline copy and updates work on the family link','Bản ngoại tuyến và cập nhật chạy trên đường link gia đình')});
+ else if(reg&&reg.waiting)out.push({k:'offline',lv:'a',t:T('A new version is ready','Có phiên bản mới'),s:T('Close and reopen Trucefit to get it','Đóng rồi mở lại Trucefit để cập nhật')});
+ else out.push(reg&&reg.active?{k:'offline',lv:'g',t:T('Works offline · version ','Dùng được khi mất mạng · bản ')+ver,s:T('Saved on this phone, up to date','Đã lưu trên máy, mới nhất')}:{k:'offline',lv:'o',t:T('Version ','Phiên bản ')+ver,s:T('Offline copy not ready yet','Bản ngoại tuyến chưa sẵn sàng')});
+ /* problems */
+ const lines=typeof window.fbErrorLines==='function'?fbErrorLines():[];
+ const wk=lines.filter(l=>{const d=new Date(l.slice(0,10)+'T00:00:00');return !isNaN(d)&&Date.now()-d.getTime()<7*864e5;}).length;
+ out.push(wk?{k:'errors',lv:'a',t:wk+T(wk===1?' problem this week':' problems this week',' sự cố tuần này'),s:T('Send a report so it can be fixed','Gửi báo cáo để được sửa'),fix:'report'}:{k:'errors',lv:'g',t:T('No problems this week','Không có sự cố tuần này'),s:T('0 errors in the last 7 days','0 lỗi trong 7 ngày qua')});
+ /* backup and daily copies */
+ const b=backupState(data);
+ out.push(!b.has?{k:'backup',lv:'o',t:T('Nothing to back up yet','Chưa có gì để sao lưu'),s:''}:!b.m.last?{k:'backup',lv:'a',t:T('No backup yet','Chưa sao lưu'),s:T('Do one now to be safe','Hãy sao lưu ngay cho an toàn'),fix:'backup'}
+  :b.due?{k:'backup',lv:'a',t:T('Backup ','Sao lưu ')+agoTxt(b.m.last),s:T('Do one now to be safe','Hãy sao lưu ngay cho an toàn'),fix:'backup'}:{k:'backup',lv:'g',t:T('Backup ','Sao lưu ')+agoTxt(b.m.last),s:T('Up to date','Đã cập nhật')});
+ await tmSave('check');await tmCount();
+ out.push(TM.ok===false?{k:'copies',lv:'a',t:T('Daily copies are off here','Bản sao hằng ngày không chạy ở đây'),s:T('Private mode or no room','Chế độ riêng tư hoặc hết chỗ')}:{k:'copies',lv:'g',t:T('Daily copies: ','Bản sao hằng ngày: ')+TM.count,s:T('Go back up to 7 days','Quay lại tối đa 7 ngày'),fix:'time'});
+ return out;
+}
+const ICON={g:'✓',a:'!',r:'!',o:'•'};
+const FIXTXT=()=>({backup:T('Fix','Sửa'),home:T('How','Cách làm'),report:T('Send','Gửi'),time:T('Open','Mở')});
+async function healthOpen(){
+ try{
+  const rows=await health(),F=FIXTXT();
+  const body='<p class="s38Lead">'+T('One look to see Trucefit is working well on this phone.','Xem nhanh Trucefit có chạy tốt trên điện thoại này không.')+'</p><div class="s38List" id="s38Health">'
+   +rows.map(r=>'<div class="s38Row" data-s38k="'+r.k+'" data-lv="'+r.lv+'"><span class="s38Ic '+r.lv+'" aria-hidden="true">'+ICON[r.lv]+'</span><span class="s38Tx"><b>'+esc(r.t)+'</b>'+(r.bar!=null?'<span class="s38Bar"><i style="width:'+r.bar+'%"></i></span>':'')+(r.s?'<small>'+esc(r.s)+'</small>':'')+'</span>'
+    +(r.fix&&r.lv!=='g'?mini(r.fix==='home'?'data-h31open="1"':'data-s38="'+r.fix+'"',esc(F[r.fix])):'')+'</div>').join('')+'</div>'
+   +'<p class="s38Small">'+T('“Send a problem report” makes a short note with the version, phone type and error list. It never includes your workouts, food or photos.','“Gửi báo cáo sự cố” tạo một ghi chú ngắn gồm phiên bản, loại điện thoại và danh sách lỗi. Không bao giờ có buổi tập, món ăn hay ảnh của bạn.')+'</p>';
+  U2().sheet('s38Health',T('Health check','Kiểm tra sức khoẻ ứng dụng'),body,'<button class="minor" data-s38="report">'+T('Send a problem report','Gửi báo cáo sự cố')+'</button><button class="cta" data-u2close="1">'+T('Done','Xong')+'</button>','s38Sheet');
+  setCfg({checked:Date.now()});
+ }catch(err){rep('running the health check',err);say(T('The health check could not run. The error is in the log.','Không kiểm tra được. Lỗi đã được ghi lại.'));}
+}
+async function reportText(){
+ const rows=await health();
+ const lines=typeof window.fbErrorLines==='function'?fbErrorLines().slice(-30):[];
+ const d=snapshot(),counts=summary(d).join(', ');
+ return ['Trucefit problem report','Version: '+(window.fbVersion||'?'),'When: '+new Date().toString(),'Phone: '+navigator.userAgent,'Screen: '+screen.width+'x'+screen.height+' · window '+innerWidth+'x'+innerHeight+' · '+(standalone()?'Home Screen app':inClaude()?'Claude link':'browser'),
+  'Language: '+(vi()?'vi':'en'),'Saved: '+(counts||'nothing'),'Checks: '+rows.map(r=>r.k+'='+r.lv).join(', '),'','Errors ('+lines.length+'):'].concat(lines.length?lines:['none']).join('\n');
+}
+async function report(){
+ let text='';
+ try{text=await reportText();}catch(err){rep('making a problem report',err);return;}
+ try{if(navigator.share&&!inClaude()){await navigator.share({title:'Trucefit problem report',text});return;}}
+ catch(err){if(err&&err.name==='AbortError')return;/* AbortError expected: the share sheet was closed */rep('sharing the problem report',err);}
+ const body='<p class="s38Lead">'+T('Copy this and paste it in a message to the person who looks after the app.','Sao chép rồi dán vào tin nhắn gửi người lo ứng dụng.')+'</p><textarea id="s38RepTx" class="s38Rep" readonly rows="10">'+esc(text)+'</textarea>';
+ U2().sheet('s38Report',T('Problem report','Báo cáo sự cố'),body,'<button class="cta" data-s38="copyrep">'+T('Copy','Sao chép')+'</button>','s38Sheet');
+}
+
+/* ---------------------------------------------------------------- 5. Moving to a new phone */
+function moveOpen(){
+ const st=(n,ic,cls,h,p)=>'<div class="s38Step"><div class="s38Ph '+cls+'" aria-hidden="true">'+ic+'<small>'+(cls==='new'?T('NEW','MỚI'):T('OLD','CŨ'))+'</small></div><div><b>'+n+' · '+h+'</b><p>'+p+'</p></div></div>';
+ const body='<p class="s38Lead">'+T('Three steps. Everyone on this phone comes along: workouts, food, plans and settings.','Ba bước. Mọi người trên điện thoại này đều được chuyển: buổi tập, món ăn, giáo án và cài đặt.')+'</p><div class="s38Steps">'
+  +st(1,'📱','old',T('Send it to yourself','Gửi cho chính bạn'),T('Tap Send backup below and pick WhatsApp, Google Drive, email or AirDrop.','Chạm Gửi bản sao lưu bên dưới rồi chọn WhatsApp, Google Drive, email hoặc AirDrop.'))
+  +st(2,'📲','new',T('Open the family link','Mở đường link gia đình'),T('On the new phone, scan the code below or open ','Trên điện thoại mới, quét mã bên dưới hoặc mở ')+'<b>teel89.github.io/Formbook</b>')
+  +st(3,'✓','new',T('Tap “I have a backup”','Chạm “Tôi có bản sao lưu”'),T('It\'s on the first welcome screen. Pick the file and everything is back.','Nút này ở màn hình chào đầu tiên. Chọn tệp là mọi thứ trở lại.'))
+  +'</div><div id="s38Qr" class="s38Qr" hidden></div><p class="s38Small">'+T('Photos stay on the old phone unless you save them yourself.','Ảnh vẫn ở điện thoại cũ trừ khi bạn tự lưu.')+'</p>';
+ U2().sheet('s38Move',T('Moving to a new phone','Chuyển sang điện thoại mới'),body,'<button class="minor" data-s38="qr">'+T('Show code','Hiện mã')+'</button><button class="cta" data-s38="send">'+T('Send backup','Gửi bản sao lưu')+'</button>','s38Sheet');
+}
+function sendBackup(){
+ const b=BK();if(!b||!b.open){rep('sending a backup',new Error('backup screen is missing'));return;}
+ b.open();
+ const sh=$('bkShare'),sv=$('bkSave');
+ if(sh&&!sh.hidden)sh.click();else if(sv)sv.click();
+}
+function showQr(){
+ const box=$('s38Qr');if(!box)return;
+ try{const q=window.fbEasy20&&fbEasy20.qrSvg;box.innerHTML=(q?q(FAMILY_LINK):'')+'<small>'+esc(FAMILY_LINK)+'</small>';box.hidden=false;setTimeout(()=>box.scrollIntoView({block:'nearest'}),30);}
+ catch(err){rep('drawing the family link code',err);}
+}
+/* "I have a backup" on the welcome screen */
+function wzHook(){
+ const wz=$('u3Wz');if(!wz)return;
+ const name=wz.querySelector('#u3WzName'),bodyEl=wz.querySelector('.u3WzBody');
+ if(!name||!bodyEl)return;
+ const lb=wz.querySelector('[data-wz=lang][aria-pressed=true]'),v=lb?lb.dataset.v==='vi':vi(),L=(en,x)=>v?x:en;
+ const old=bodyEl.querySelector('.s38Have');if(old&&old.dataset.lang===(v?'vi':'en'))return;if(old)old.remove();
+ bodyEl.insertAdjacentHTML('beforeend','<button type="button" class="s38Have" data-s38="have" data-u2="1" data-lang="'+(v?'vi':'en')+'"><span aria-hidden="true">📦</span><span><b>'+esc(L('I have a backup','Tôi có bản sao lưu'))+'</b><small>'+esc(L('From another phone? Bring everything back','Từ điện thoại khác? Lấy lại mọi thứ'))+'</small></span><i aria-hidden="true">›</i></button>');
+}
+function haveBackup(){
+ const wz=$('u3Wz');const sk=wz&&wz.querySelector('[data-wz="skip"]');
+ if(sk)sk.click();
+ const b=BK();if(!b||!b.open){rep('opening restore from the welcome screen',new Error('backup screen is missing'));return;}
+ b.open();const r=$('bkRestore');if(r)r.click();
+}
+
+/* ---------------------------------------------------------------- Me › Your data rows */
+const li=(id,act,ic,en,v,sen,svi)=>'<button type="button" class="u4Li" id="'+id+'" data-s38="'+act+'"><span class="u4Ic">'+ic+'</span><span class="u4Grow"><b>'+T(en,v)+'</b><small>'+T(sen,svi)+'</small></span><span class="u4Gt">›</span></button>';
+function meRows(){return li('s38MeHealth','health','🩺','Health check','Kiểm tra ứng dụng','Is everything working and safe?','Mọi thứ có chạy tốt và an toàn?')
+ +li('s38MeTime','time','🕰️','Go back in time','Quay lại thời gian','Daily copies of the last 7 days','Bản sao hằng ngày trong 7 ngày qua')
+ +li('s38MeMove','move','📲','Moving to a new phone','Chuyển sang điện thoại mới','Bring everyone\'s data across','Mang dữ liệu của mọi người sang');}
+function hookMe(y){
+ const b=y.querySelector('.sxBody');if(!b||b.querySelector('#s38MeHealth'))return;
+ const anchor=b.querySelector('[data-u4me=backup]')||b.querySelector('#abMeRow');
+ if(anchor)anchor.insertAdjacentHTML('afterend',meRows());
+ else{const list=b.querySelector('.u4Me .u4List');if(list)list.insertAdjacentHTML('beforeend',meRows());else b.insertAdjacentHTML('beforeend','<div class="u4List abList">'+meRows()+'</div>');}
+ if(window.fbEasy20&&fbEasy20.meGroups)fbEasy20.meGroups();
+}
+const hookY=()=>{const y=$('u3You');if(y&&!y.__s38){y.__s38=1;new MutationObserver(()=>{try{hookMe(y);}catch(err){rep('adding 2.38 rows to Me',err);}}).observe(y,{childList:true,subtree:true});hookMe(y);}};
+
+/* ---------------------------------------------------------------- 14. Picture plans */
+const GROUP_VI={Chest:'Ngực',Back:'Lưng',Legs:'Chân',Shoulders:'Vai',Arms:'Tay',Core:'Bụng','Full body':'Toàn thân',Mobility:'Giãn cơ'};
+function planMin(t){try{const P=window.fbTrain35;if(P&&P.planRows&&P.estimate)return P.estimate(P.planRows(t));}catch(err){rep('timing a plan',err);}
+ const n=(t.items||[]).reduce((a,x)=>a+(Number(x&&x.sets)||3),0);return Math.max(5,Math.round(n*2.2));}
+function pics(){
+ if(!on('pics'))return;
+ const log=$('log');if(!log||typeof templates==='undefined')return;
+ log.querySelectorAll('.tplCard:not(.u9SP)').forEach(c=>{
+  const go=c.querySelector('[data-tpl-start]');if(!go)return;
+  const t=templates[Number(go.dataset.tplStart)];if(!t)return;
+  const items=(t.items||[]).filter(x=>x&&exOf(x.id));
+  const imgs=items.map(x=>{const e=exOf(x.id);return e&&e.images&&e.images[0]||'';});
+  const key=t.id+'|'+items.map(x=>x.id+':'+(x.sets||'')).join(',')+'|'+imgs.map(s=>s?1:0).join('')+'|'+(vi()?'v':'e');
+  if(c.dataset.s38p===key)return;
+  const shown=items.slice(0,4),more=items.length-shown.length;
+  const groups={};items.forEach(x=>{const g=exOf(x.id).group;if(g&&g!=='Mobility')groups[g]=(groups[g]||0)+(Number(x.sets)||3);});
+  const top=Object.entries(groups).sort((a,b)=>b[1]-a[1]).slice(0,2).map(([g])=>vi()?(GROUP_VI[g]||g):g);
+  const strip='<div class="s38Strip" aria-hidden="true">'+shown.map((x,i)=>'<figure>'+(imgs[i]?'<img src="'+esc(imgs[i])+'" alt="" loading="lazy" decoding="async">':'<span>'+esc((exOf(x.id).name||'?').slice(0,1))+'</span>')+'<figcaption>'+(Number(x.sets)||3)+'×</figcaption>'+(i===3&&more>0?'<em>+'+more+'</em>':'')+'</figure>').join('')+'</div>'
+   +'<div class="s38Meta"><span>≈ '+planMin(t)+' '+esc(T('min','phút'))+'</span>'+top.map(g=>'<span class="m">'+esc(g)+'</span>').join('')+'</div>';
+  let box=c.querySelector(':scope > .s38Pics');
+  if(!box){box=document.createElement('div');box.className='s38Pics';box.dataset.u2='1';const list=c.querySelector('.tplList');if(list)list.after(box);else go.before(box);}
+  box.innerHTML=strip;c.dataset.s38p=key;c.classList.add('s38Pic');
+ });
+}
+
+/* ---------------------------------------------------------------- clicks */
+document.addEventListener('click',ev=>{
+ const g=ev.target.closest&&ev.target.closest('[data-s38g]');
+ if(g){try{guardPick(g.dataset.s38g);}catch(err){rep('answering the typo check',err);}return;}
+ const d=ev.target.closest&&ev.target.closest('[data-s38day]');
+ if(d){try{const i=Number(d.dataset.s38day);tmPick=tmPick===i?null:i;tmDraw();}catch(err){rep('picking a day to go back to',err);}return;}
+ const b=ev.target.closest&&ev.target.closest('[data-s38]');if(!b)return;
+ try{
+  const a=b.dataset.s38,close=()=>{const dl=b.closest('dialog');if(dl&&dl.open)dl.close();const y=$('u3You');if(y&&y.open)y.close();};
+  if(a==='backup'){close();const k=BK();if(k&&k.open)k.open();return;}
+  if(a==='health'){close();healthOpen();return;}
+  if(a==='time'){close();timeOpen();return;}
+  if(a==='move'){close();moveOpen();return;}
+  if(a==='report'){report();return;}
+  if(a==='copyrep'){const t=$('s38RepTx');if(!t)return;t.select();Promise.resolve(navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t.value):Promise.reject(new Error('no clipboard'))).then(()=>say(T('Copied','Đã sao chép'))).catch(()=>{/* expected: clipboard blocked (Claude link); the text is selected for a long-press copy */say(T('Text selected: hold it and tap Copy','Đã chọn chữ: giữ và chạm Sao chép'));});return;}
+  if(a==='send'){sendBackup();return;}
+  if(a==='qr'){showQr();return;}
+  if(a==='have'){haveBackup();return;}
+  if(a==='redlater'){setCfg({redLater:Date.now()+3*864e5});const c=$('s38Red');if(c)c.remove();return;}
+  if(a==='tmcancel'){tmPick=null;tmDraw();return;}
+  if(a==='tmgo'){tmGo();return;}
+ }catch(err){rep('using the 2.38 safety screens',err);}
+});
+/* the Backup pill opens the shield sheet (the backup screen is one tap away) */
+window.addEventListener('click',ev=>{
+ const c=ev.target.closest&&ev.target.closest('#bkChip');if(!c||!on('shield'))return;
+ const lv=c.dataset.s38;if(!lv||lv==='none'||lv==='off')return;
+ ev.preventDefault();ev.stopImmediatePropagation();
+ shieldOpen().catch(err=>{rep('opening the safe shield',err);const k=BK();if(k&&k.open)k.open();});
+},true);
+
+/* ---------------------------------------------------------------- start */
+function start(){
+ chip();
+ const P=window.fbPage;
+ if(P){
+  P.today.add('s38 red data card',el=>drawRed(el),86);P.today.request();
+  P.on('s38 plans and welcome',{child:true,attrs:['aria-pressed']},recs=>{
+   if(recs.some(m=>m.target&&m.target.closest&&m.target.closest('#log')))queueMicrotask(()=>{try{pics();}catch(err){rep('drawing picture plans',err);}});
+   if($('u3Wz'))try{wzHook();}catch(err){rep('adding I have a backup',err);}
+  });
+  P.bodyChild('s38 Me rows',hookY);
+ }
+ hookY();wzHook();pics();
+ window.addEventListener('hashchange',()=>setTimeout(()=>{try{pics();chip();}catch(err){rep('updating 2.38 after a tab change',err);}},0));
+ setTimeout(()=>{askKeep();tmSave('open');},6000);
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')tmSave('hide');else chip();});
+ setInterval(()=>{if(document.visibilityState==='visible')tmSave('timer');},15*60e3);
+ /* picture packs arrive after the first draw on the family link */
+ let tries=0;const iv=setInterval(()=>{try{pics();}catch(err){rep('drawing picture plans',err);}if(++tries>20)clearInterval(iv);},1500);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+window.fbSafe38={chip,level,shieldOpen,timeOpen,healthOpen,moveOpen,health,reportText,checkSet,tmSave,tmAll,pics,held:()=>held,cfg,setCfg,snapshot};
 })();
 </script>
 </body></html>
