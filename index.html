@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.38.261219', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.39.261219', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -1726,7 +1726,7 @@ html[data-theme=journal] .photo.u5Drawn img,html[data-theme=journal] .u5Study im
 .u5Pb::before{content:"★ "}
 </style></head><body>
 <script type="application/json" id="u3Muscles">{"Barbell_Bench_Press_-_Medium_Grip":[["chest"],["shoulders","triceps"]],"Barbell_Squat":[["quadriceps"],["calves","glutes","hamstrings","lower back"]],"Seated_Cable_Rows":[["middle back"],["biceps","lats","shoulders"]],"Dumbbell_Shoulder_Press":[["shoulders"],["triceps"]],"Dumbbell_Bicep_Curl":[["biceps"],["forearms"]],"Plank":[["abdominals"],[]],"Barbell_Deadlift":[["lower back"],["calves","forearms","glutes","hamstrings","lats","middle back","quadriceps","traps"]],"Incline_Dumbbell_Press":[["chest"],["shoulders","triceps"]],"Goblet_Squat":[["quadriceps"],["calves","glutes","hamstrings","shoulders"]],"Wide-Grip_Lat_Pulldown":[["lats"],["biceps","middle back","shoulders"]],"Side_Lateral_Raise":[["shoulders"],[]],"Hammer_Curls":[["biceps"],[]],"Pushups":[["chest"],["shoulders","triceps"]],"Leg_Press":[["quadriceps"],["calves","glutes","hamstrings"]],"One-Arm_Dumbbell_Row":[["middle back"],["biceps","lats","shoulders"]],"Triceps_Pushdown":[["triceps"],[]],"Crunches":[["abdominals"],[]],"Flat_Bench_Lying_Leg_Raise":[["abdominals"],[]],"Dumbbell_Lunges":[["quadriceps"],["calves","glutes","hamstrings"]],"Pullups":[["lats"],["biceps","middle back"]],"Leg_Extensions":[["quadriceps"],[]],"Lying_Leg_Curls":[["hamstrings"],[]],"Standing_Calf_Raises":[["calves"],[]],"Bodyweight_Squat":[["quadriceps"],["glutes","hamstrings"]],"Romanian_Deadlift":[["hamstrings"],["calves","glutes","lower back"]],"Split_Squat_with_Dumbbells":[["quadriceps"],["glutes","hamstrings"]],"Barbell_Hip_Thrust":[["glutes"],["calves","hamstrings"]],"Hack_Squat":[["quadriceps"],["calves","glutes","hamstrings"]],"Seated_Leg_Curl":[["hamstrings"],[]],"Butterfly":[["chest"],[]],"Dumbbell_Bench_Press":[["chest"],["shoulders","triceps"]],"Cable_Crossover":[["chest"],["shoulders"]],"Leverage_Chest_Press":[["chest"],["shoulders","triceps"]],"Lying_T-Bar_Row":[["middle back"],["biceps","lats"]],"Bent_Over_Barbell_Row":[["middle back"],["biceps","lats","shoulders"]],"Chin-Up":[["lats"],["biceps","forearms","middle back"]],"Close-Grip_Front_Lat_Pulldown":[["lats"],["biceps","middle back","shoulders"]],"Face_Pull":[["shoulders"],["middle back"]],"Reverse_Machine_Flyes":[["shoulders"],[]],"Cable_Seated_Lateral_Raise":[["shoulders"],["middle back","traps"]],"Preacher_Curl":[["biceps"],[]],"Cable_Rope_Overhead_Triceps_Extension":[["triceps"],[]],"EZ-Bar_Skullcrusher":[["triceps"],["forearms"]],"Barbell_Curl":[["biceps"],["forearms"]],"Cable_Crunch":[["abdominals"],[]],"Ab_Roller":[["abdominals"],["shoulders"]],"Hanging_Leg_Raise":[["abdominals"],[]],"Dead_Bug":[["abdominals"],[]],"Incline_Push-Up":[["chest"],["shoulders","triceps"]],"Barbell_Incline_Bench_Press_-_Medium_Grip":[["chest"],["shoulders","triceps"]],"Dumbbell_Flyes":[["chest"],[]],"Dips_-_Chest_Version":[["chest"],["shoulders","triceps"]],"Decline_Dumbbell_Bench_Press":[["chest"],["shoulders","triceps"]],"Barbell_Overhead_Press":[["shoulders"],["triceps","traps"]],"Arnold_Press":[["shoulders"],["triceps"]],"Dumbbell_Front_Raise":[["shoulders"],[]],"Machine_Shoulder_Press":[["shoulders"],["triceps","traps"]],"Bent_Over_Dumbbell_Reverse_Fly":[["shoulders"],["middle back"]],"Band_Pull_Apart":[["shoulders"],["middle back","traps"]],"Band_External_Rotation":[["shoulders"],[]],"Pike_Push-Up":[["shoulders"],["triceps","chest"]],"Close-Grip_Barbell_Bench_Press":[["triceps"],["chest","shoulders"]],"Bench_Dip":[["triceps"],["chest","shoulders"]],"Standing_Cable_Curl":[["biceps"],["forearms"]],"Incline_Dumbbell_Curl":[["biceps"],[]],"Band_Biceps_Curl":[["biceps"],["forearms"]],"Dumbbell_Overhead_Triceps_Extension":[["triceps"],[]],"Dumbbell_Wrist_Curl":[["forearms"],[]],"Reverse_Barbell_Curl":[["biceps"],["forearms"]],"Inverted_Row":[["middle back"],["lats"]],"Straight-Arm_Cable_Pulldown":[["lats"],["triceps"]],"Band_Seated_Row":[["middle back"],["lats","biceps"]],"Back_Extension":[["lower back"],["glutes","hamstrings"]],"Dumbbell_Shrug":[["traps"],[]],"Superman":[["lower back"],["glutes","hamstrings"]],"Assisted_Pull-Up_Machine":[["lats"],["biceps","middle back"]],"Glute_Bridge":[["glutes"],["hamstrings"]],"Cable_Glute_Kickback":[["glutes"],["hamstrings"]],"Hip_Abduction_Machine":[["abductors"],["glutes"]],"Hip_Adduction_Machine":[["adductors"],[]],"Seated_Calf_Raise":[["calves"],[]],"Single-Leg_Calf_Raise":[["calves"],[]],"Dumbbell_Step-Up":[["quadriceps"],["glutes","hamstrings","calves"]],"Barbell_Front_Squat":[["quadriceps"],["glutes","abdominals"]],"Kettlebell_Swing":[["hamstrings"],["glutes","lower back","shoulders"]],"Band_Lateral_Walk":[["abductors"],["glutes"]],"Wall_Sit":[["quadriceps"],["glutes"]],"Nordic_Hamstring_Curl":[["hamstrings"],["glutes","calves"]],"Single-Leg_Romanian_Deadlift":[["hamstrings"],["glutes"]],"Band_Chest_Press":[["chest"],["triceps","shoulders"]],"Side_Plank":[["abdominals"],["abductors","shoulders"]],"Russian_Twist":[["abdominals"],["lower back"]],"Pallof_Press":[["abdominals"],["chest","shoulders","triceps"]],"Bicycle_Crunch":[["abdominals"],[]],"Bird_Dog":[["abdominals"],["lower back"]],"Hollow_Body_Hold":[["abdominals"],[]],"Mountain_Climber":[["abdominals"],["shoulders"]],"Cable_Woodchop":[["abdominals"],["shoulders"]],"Burpee":[["quadriceps"],["chest","shoulders"]],"Farmers_Carry":[["forearms"],["traps","abdominals"]],"Dumbbell_Thruster":[["quadriceps"],["shoulders","glutes","triceps"]],"Jump_Rope":[["calves"],["shoulders"]],"Kettlebell_Turkish_Get-Up":[["shoulders"],["abdominals","glutes"]],"Cat_Cow":[["lower back"],["middle back"]],"Worlds_Greatest_Stretch":[["hamstrings"],["calves","glutes","quadriceps"]],"Ninety_Ninety_Hip_Switch":[["glutes"],["abductors","adductors"]],"Half-Kneeling_Hip_Flexor_Stretch":[["quadriceps"],[]],"Thoracic_Open_Book":[["middle back"],["chest"]],"Deep_Squat_Hold":[["quadriceps"],["adductors","calves"]],"Knee_To_Wall_Ankle_Mobilisation":[["calves"],[]],"Doorway_Chest_Stretch":[["chest"],["shoulders"]],"Band_Shoulder_Pass-Through":[["shoulders"],["chest"]]}</script>
-<script type="text/plain" id="u2SpinData" data-pack="packs/spin-2.38.261219.json"></script>
+<script type="text/plain" id="u2SpinData" data-pack="packs/spin-2.39.261219.json"></script>
 <noscript><p style="padding:1rem;background:#ceff53;color:#191d18">Open this file in a browser with JavaScript enabled to browse exercises and log workouts.</p></noscript>
 <header><div class="wrap bar"><a class="brand" href="#library" aria-label="Trucefit 8996 home"><span class="lgStamp" aria-hidden="true"></span>TRUCEFIT</a><nav aria-label="Main navigation"><a href="#library">Library</a><a href="#saved">Saved</a><a href="#workout">Workout log</a><a href="#food">Food</a></nav><button id="bkChip" class="bkChip" aria-haspopup="dialog"><i aria-hidden="true"></i>Backup<small id="bkWhen"></small></button><button id="errChip" class="errChip" hidden></button><span class="signature">8996</span></div></header>
 <main>
@@ -1747,7 +1747,7 @@ html[data-theme=journal] .photo.u5Drawn img,html[data-theme=journal] .u5Study im
 <div class="actions"><button class="minor" id="bkRestore">Choose a backup file…</button></div><input type="file" id="bkFile" hidden>
 <div id="bkPreview" hidden></div><div id="bkMsg" class="bkMsg" role="status" hidden></div><div id="bkUndoBox" hidden></div>
 <p class="bkTip">Trucefit keeps your data in this browser, at this web address. Opened the link inside WhatsApp? Open it in Safari or Chrome first, so your data stays in one place.</p></div></dialog><!-- end of backup and restore --><div id="toast" role="status"></div>
-<script type="application/json" id="u5Frames" data-pack="packs/frames-2.38.261219.json"></script><script id="td27Hub">
+<script type="application/json" id="u5Frames" data-pack="packs/frames-2.39.261219.json"></script><script id="td27Hub">
 /* Formbook 2.27 (tidy-up item 23): one page watcher and one Today manager.
    Before 2.27, 12 add-on layers each watched the page on their own (40 MutationObservers). After a Today redraw
    they ran one after another over several frames, and one of them rebuilt the top box a second time (losing the
@@ -2495,6 +2495,7 @@ async function shareFinish(idx,btn){
  btn.disabled=true;const was=btn.textContent;btn.textContent='Making picture…';
  try {
   const blob=await finishImage(f);
+  if(window.fbG39&&fbG39.frameOn()){const im=await createImageBitmap(blob),c2=document.createElement('canvas');c2.width=im.width;c2.height=im.height;c2.getContext('2d').drawImage(im,0,0);await fbG39.frame(c2,'formbook-workout-'+dk(f.date)+'.png','My Formbook workout',null);return;}/*g39*/
   const name='formbook-workout-'+dk(f.date)+'.png';
   const file=new File([blob],name,{type:'image/png'});
   if(navigator.canShare&&navigator.canShare({files:[file]})){
@@ -2994,6 +2995,7 @@ function closeOverlay(id){const o=$(id);if(o)o.remove();if(!document.querySelect
 
 /* share or save a canvas picture */
 async function sharePic(cv,name,text){
+ if(window.fbG39&&!cv.dataset.g39&&fbG39.frameOn())return fbG39.frame(cv,name,text,sharePic);/*g39*/
  const blob=await new Promise(ok=>cv.toBlob(ok,'image/png'));
  if(!blob){fbError('making a picture to share',new Error('canvas gave no picture'));return;}
  const file=new File([blob],name,{type:'image/png'});
@@ -3448,7 +3450,7 @@ const BADGES=[
 const badgeSt=()=>ld(BADGE,{seen:{},first:false},v=>isObj(v)&&isObj(v.seen),'badges');
 function medal(b,size,locked){
  const [c1,c2]=b[4],g='u2g'+b[0]+(size||'');
- return '<div class="medal'+(locked?' lock':'')+'"'+(size?' style="width:'+size+'px;height:'+size+'px"':'')+'><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 60 L18 98 L34 90 L42 100 L50 66Z" fill="#7a1a10"/><path d="M70 60 L82 98 L66 90 L58 100 L50 66Z" fill="#a8341f"/><defs><linearGradient id="'+g+'" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="'+c1+'"/><stop offset="1" stop-color="'+c2+'"/></linearGradient></defs><circle cx="50" cy="44" r="38" fill="url(#'+g+')"/><circle cx="50" cy="44" r="31" fill="none" stroke="#fff8" stroke-width="2.5" stroke-dasharray="3 4"/></svg><span style="'+(size?'font-size:'+Math.round(size*.38)+'px':'')+'">'+b[3]+'</span></div>';
+ return '<div class="medal'+(locked?' lock':'')+'" data-b="'+b[0]+'"'/*g39*/+(size?' style="width:'+size+'px;height:'+size+'px"':'')+'><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 60 L18 98 L34 90 L42 100 L50 66Z" fill="#7a1a10"/><path d="M70 60 L82 98 L66 90 L58 100 L50 66Z" fill="#a8341f"/><defs><linearGradient id="'+g+'" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="'+c1+'"/><stop offset="1" stop-color="'+c2+'"/></linearGradient></defs><circle cx="50" cy="44" r="38" fill="url(#'+g+')"/><circle cx="50" cy="44" r="31" fill="none" stroke="#fff8" stroke-width="2.5" stroke-dasharray="3 4"/></svg><span style="'+(size?'font-size:'+Math.round(size*.38)+'px':'')+'">'+b[3]+'</span></div>';
 }
 function earned(){const s=stats();return BADGES.map(b=>({b,v:b[5](s),got:b[5](s)>=b[6]}));}
 function badgeStrip(){
@@ -3825,6 +3827,7 @@ U3.say=say;
 /* Vietnamese greeting by time of day */
 function greeting(){
  const h=new Date().getHours(),n=firstName(),vi=profile().greetVi!==false;
+ const g39=window.fbG39&&fbG39.greet(vi,n);if(g39)return g39;/*g39*/
  const [a,b,em]=h<11?['Chào buổi sáng','Good morning','👋']:h<13?['Chào buổi trưa','Good afternoon','☀️']:h<18?['Chào buổi chiều','Good afternoon','👋']:['Chào buổi tối','Good evening','🌙'];
  return (vi?a:b)+(n?', '+n:'')+' '+em;
 }
@@ -3995,7 +3998,7 @@ function openYou(){
  const p=profile();
  const seg=(k,list,val,lbl)=>'<div class="u3Seg" role="group" aria-label="'+lbl+'">'+list.map(o=>'<button type="button" data-you="'+k+'" data-v="'+o[0]+'" aria-pressed="'+(String(val)===String(o[0]))+'">'+o[1]+' '+o[2]+'</button>').join('')+'</div>';
  const body='<div class="u3YouTop"><div class="u3Av">'+meBadge()+'</div><div class="u3Grow"><label class="u3Lbl" for="u3YouName">Name</label><input id="u3YouName" class="u3Field" maxlength="30" value="'+esc(p.name)+'" placeholder="Your name">'
-  +'<div class="u3Row"><button type="button" class="minor" data-you="photo">📷 Photo</button>'+(p.avatar?'<button type="button" class="minor" data-you="nophoto">Use initials</button>':'')+'</div><input type="file" id="u3YouPic" accept="image/*" hidden></div></div>'
+  +'<div class="u3Row"><button type="button" class="minor" data-you="photo">📷 Photo</button>'+(window.fbG39?'<button type="button" class="minor" data-g39ava="open">🐯 '+fbG39.T('Picture','Hình')+'</button>':'')/*g39*/+(p.avatar?'<button type="button" class="minor" data-you="nophoto">Use initials</button>':'')+'</div><input type="file" id="u3YouPic" accept="image/*" hidden></div></div>'
   +'<div class="u3Lbl">Accent colour</div><div class="u3Sws">'+ACCENTS.map(c=>swatch(c,(p.accent||'')===c)).join('')+'</div>'
   +'<label class="u3Lbl" for="u3YouGym">Your gym</label><input id="u3YouGym" class="u3Field" maxlength="40" value="'+esc(p.gym)+'" placeholder="Garage gym, Anytime Fitness…">'
   +'<div class="u3Lbl">Language · Ngôn ngữ</div>'+seg('lang',[['en','🇦🇺','English'],['vi','🇻🇳','Tiếng Việt']],p.lang,'Language')
@@ -5981,7 +5984,7 @@ catch(err){ fbError('starting the movement study',err); }
 
 render();
 </script>
-<script type="application/json" id="foodData" data-pack="packs/food-2.38.261219.json"></script><script>/* Formbook Food tab: food search, portions, daily calories, protein, carbs, fat, free sugar and salt.
+<script type="application/json" id="foodData" data-pack="packs/food-2.39.261219.json"></script><script>/* Formbook Food tab: food search, portions, daily calories, protein, carbs, fat, free sugar and salt.
    Food data: FSANZ AUSNUT 2023 and AFCD Release 3 (per 100 g), plus Formbook's Vietnamese recipe estimates.
    Saved in localStorage 'formbook-food-v1'. Uses $, escapeText, notice and fbError from the main script. */
 (function(){ /* wrapped so food names never clash with other Formbook scripts; only renderFoodTab and FOOD_LIST are global */
@@ -6864,7 +6867,7 @@ window.renderFoodTab=renderFoodTab; window.FOOD_LIST=FOOD_LIST;
 window.fbFood={day:()=>foodDay,/*b20*/refresh:()=>{if(foodBuilt)refreshDay();},dropT:(d,ts)=>{const l=food.days[d]||[];const n=l.length;food.days[d]=l.filter(e=>!(e&&ts.includes(e.t)));if(!food.days[d].length)delete food.days[d];if(n!==(food.days[d]||[]).length){persistFood();if(foodBuilt&&d===foodDay)refreshDay();}},putBack:(d,items)=>{const l=food.days[d]=food.days[d]||[];items.forEach(x=>{if(x&&!l.some(e=>e&&e.t===x.t))l.push(x);});l.sort((a,b)=>a.t-b.t);persistFood();if(foodBuilt&&d===foodDay)refreshDay();},/*nvcopy*/copyDay:(from,to)=>{const src=(food.days[from]||[]).filter(e=>e&&!e.sp);if(!src.length||from===to)return 0;let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));const l=food.days[to]=food.days[to]||[],added=[];src.forEach(e=>{l.push(Object.assign({},e,{t}));added.push(t);t++;});persistFood();if(foodBuilt&&to===foodDay)refreshDay();if(typeof showUndo==='function')showUndo(src.length+(src.length===1?' food':' foods')+' copied from yesterday',{day:to,added});return src.length;},list:d=>food.days[d]||[],suppSet:(d,sp,x)=>{const l=food.days[d]=food.days[d]||[];const i=l.findIndex(e=>e&&e.sp===sp);if(i>=0)l.splice(i,1);if(x){let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));l.push(Object.assign({t,sp,id:'supp:'+sp,meal:'Snacks',grams:0,q:1,u:'serve',s:0,na:0},x));}if(!l.length)delete food.days[d];persistFood();if(foodBuilt&&d===foodDay)refreshDay();},hasTarget:()=>!!food.target,/*fv*/target:()=>food.target,water:()=>loadWater(),goal:()=>food.target&&food.target.prof?Number(food.target.prof.goal):null,favourites:ids=>{const ok=ids.filter(id=>foodById.has(id));if(!ok.length)return 0;food.recent=[...ok,...food.recent.filter(x=>!ok.includes(x))].slice(0,30);persistFood();return ok.length;}};
 if(view()==='food') render();
 })();
-</script><script type="text/plain" id="zxingLib" data-pack="packs/zxing-2.38.261219.js"></script><script type="text/plain" id="zxing-license">ZXing for JavaScript (@zxing/library 0.23.0), https://github.com/zxing-js/library
+</script><script type="text/plain" id="zxingLib" data-pack="packs/zxing-2.39.261219.js"></script><script type="text/plain" id="zxing-license">ZXing for JavaScript (@zxing/library 0.23.0), https://github.com/zxing-js/library
 Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -7592,7 +7595,12 @@ function initials(p){
  const w=nameOf(p).trim().split(/\s+/).filter(Boolean);
  return w.length?(w[0][0]+(w.length>1?w[w.length-1][0]:'')).toUpperCase():'☺';
 }
-const av=(p,big)=>'<span class="ppAv'+(big?' big':'')+'" style="background:'+esc(p.color)+'" aria-hidden="true">'+esc(initials(p))+'</span>';
+function avatarOf(p){/*g39: the picture or photo from that person's own profile*/
+ if(p.id===P.reg().active)return String(prof().avatar||'');
+ try{const o=JSON.parse(localStorage.getItem(P.stashKey(p.id,'formbook-profile-v1'))||'null');return o&&typeof o.avatar==='string'?o.avatar:'';}
+ catch(err){fbError('reading a family picture',err);return '';}
+}
+const av=(p,big)=>{const a=avatarOf(p),img=/^data:image\//.test(a);return '<span class="ppAv'+(big?' big':'')+(img?' g39Img':'')+'" style="background:'+esc(p.color)+'" aria-hidden="true">'+(img?'<img src="'+esc(a)+'" alt="">':esc(initials(p)))+'</span>';};
 function save(r,what){
  try { P.save(r); return true; }
  catch(err){ fbError(what,err); notice(T('This phone is out of storage space. Nothing changed.','Điện thoại hết dung lượng. Không có gì thay đổi.')); return false; }
@@ -11766,7 +11774,7 @@ function startSw(){
  }).catch(err=>report('saving Trucefit for offline use',err));
 }
 /* "What's new" after an update (both links) */
-const NOTES={/*s38*/'2.38':[['Safe shield: the Backup pill turns green, amber or red. Tap it to see what keeps your data safe','Khiên an toàn: nút Sao lưu chuyển xanh, vàng hoặc đỏ. Chạm để xem điều gì giữ dữ liệu an toàn'],['Me › Your data: Health check, Go back in time (7 daily copies) and Moving to a new phone','Tôi › Dữ liệu: Kiểm tra ứng dụng, Quay lại thời gian (7 bản sao hằng ngày) và Chuyển sang điện thoại mới'],['Typo guard: 725 kg instead of 72.5? Trucefit asks before saving. Plan cards show the exercise pictures','Chặn gõ nhầm: 725 kg thay vì 72.5? Trucefit hỏi trước khi lưu. Thẻ giáo án có hình bài tập']],/*fx37*/'2.37':[['Train fixes from a full check on phones, tablets and computers: Undo no longer covers Log set, extra sets wrap onto a new row, the rest bar and Focus fit small phones with big words, and the coach tips under each exercise are in Vietnamese','Sửa lỗi tab Tập sau khi kiểm tra trên điện thoại, máy tính bảng và máy tính: nút Hoàn tác không che nút Ghi hiệp, hiệp thêm xuống dòng mới, thanh nghỉ và chế độ Tập trung vừa màn hình nhỏ khi chữ to, và gợi ý dưới mỗi bài tập đã có tiếng Việt']],/*t35*/'2.35':[['Train: during a workout the exercise comes first, with a strip to jump between exercises, round set stamps you can tap to fix, and Undo on the rest bar','Tập: khi đang tập, bài tập lên đầu, có dải để chuyển bài, con dấu cho mỗi hiệp (chạm để sửa) và nút Hoàn tác trên thanh nghỉ'],['Train: a big rest screen with what comes next, a small form picture with one tip, and Train turns dark while you train','Tập: màn hình nghỉ lớn kèm bài tiếp theo, hình kỹ thuật nhỏ với một mẹo, và tab Tập chuyển tối khi đang tập'],['Train: your next plan comes first, 20/30/45 min buttons when you are short on time, “Something hurts?”, and a reminder to finish a forgotten workout. Switch any of it off in Me › Look','Tập: giáo án tiếp theo lên đầu, nút 20/30/45 phút khi ít thời gian, “Có chỗ đau?”, và nhắc kết thúc buổi tập bị quên. Tắt bất kỳ mục nào trong Tôi › Giao diện']],/*t35*/'2.36':[['Train: Focus mode’s rest screen says what it is for, labels the workout clock and shows extra sets as “Extra set”; on a computer the set stamps and the reps and weight boxes line up','Tập: màn hình nghỉ của chế độ Tập trung ghi rõ công dụng, có nhãn cho đồng hồ buổi tập và ghi “Hiệp thêm” cho hiệp thêm; trên máy tính con dấu hiệp và ô số lần, mức tạ thẳng hàng']],/*fv*/'2.34':[['Food: meals come first, with short dish names and a protein / carbs / fat bar under each food','Ăn uống: các bữa lên đầu, tên món ngắn gọn và thanh đạm / tinh bột / béo dưới mỗi món'],['Food: the calorie ring shows each meal, plus salt and sugar gauges that tell you where the salt came from','Ăn uống: vòng calo chia theo bữa, thêm đồng hồ muối và đường cho biết muối đến từ món nào'],['Food: water is a bottle you can tap, and an ink stamp lands when you reach your protein or water goal','Ăn uống: nước là một chai bạn chạm để thêm, và có con dấu khi bạn đạt mục tiêu đạm hoặc nước']],/*fx33*/'2.33':[['Night look: Me rows (You, Look and text, Help, Your data) are dark and readable again','Giao diện đêm: các mục trong Tôi đã tối và dễ đọc lại'],['Night look: Food\'s + Add buttons are readable','Giao diện đêm: nút + Thêm ở Ăn uống dễ đọc hơn']],/*s32*/'2.32':[['New people start simple: Today, Train and Learn, then more opens as they train. Change it in Me › What you see','Người mới bắt đầu đơn giản: Hôm nay, Tập và Học, rồi mở dần khi tập. Đổi trong Tôi › Bạn muốn thấy gì'],['Welcome is now 2 questions, with Vietnamese fixed','Phần chào mừng còn 2 câu hỏi, đã sửa tiếng Việt']],/*h31*/'2.31':[['iPhone: put Trucefit on your Home Screen. Steps any time in Me › Help','iPhone: đưa Trucefit ra màn hình chính. Xem các bước trong Tôi › Trợ giúp'],['Exercise page: the muscle map switches with Man / Woman','Trang bài tập: bản đồ cơ đổi theo Nam / Nữ']],/*w30*/'2.30':[['Train: a barbell loads up with a plate for every set, and a new best gets an ink stamp','Tập: thanh đòn thêm bánh tạ mỗi hiệp, kỷ lục mới có con dấu mực'],['Today: a water glass that fills, and your streak as a brush stroke','Hôm nay: ly nước đầy dần và chuỗi ngày tập là một nét cọ'],['Progress › Lifts: what you lifted this week, from a car to a jet plane','Tiến bộ › Sức mạnh: tuần này bạn nâng được gì, từ ô tô đến máy bay']],/*fx29*/'2.29':[['Train: the + button and notes no longer cover the rest timer','Tập: nút + và ghi chú không còn che đồng hồ nghỉ'],['A removed exercise can be brought back from What I changed','Bài đã bỏ có thể lấy lại trong Những gì tôi đã đổi']],/*lg28*/'2.28':[['New name and logo: Trucefit 8996','Tên và logo mới: Trucefit 8996']],/*td27*/'2.27':[['Today draws in one go: smoother, and the Quick log row stays after adding water','Trang Hôm nay vẽ một lần: mượt hơn, dòng Ghi nhanh không bị mất khi thêm nước'],['Behind the scenes: the add-ons share one page watcher','Phía sau: các phần bổ sung dùng chung một bộ theo dõi trang']],/*td26*/'2.26':[['Me is four short groups: You, Look and text, Help, Your data','Tôi gọn thành 4 nhóm: Bạn, Giao diện và chữ, Trợ giúp, Dữ liệu'],['One Look page with Journal, Night and Auto','Một trang Giao diện: Nhật ký, Ban đêm, Tự động'],['A lighter app: old layout and the turning body removed','App nhẹ hơn: bỏ bố cục cũ và cơ thể xoay']],/*td25*/'2.25':[['Progress has it all: Weight, Body, Lifts, Records','Tiến bộ gom hết: Cân nặng, Cơ thể, Sức mạnh, Kỷ lục'],['One My muscles map with Week, Month and Year','Một bản đồ Cơ bắp của tôi theo Tuần, Tháng, Năm'],['One Plans list, a shorter Learn and exercise page','Một danh sách giáo án, trang Học và bài tập gọn hơn']],/*td24*/'2.24':[['Today has one box that tells you the next step','Hôm nay có một ô chỉ bạn việc tiếp theo'],['Exercises come first while you train','Bài tập hiện lên đầu khi bạn đang tập'],['Simpler Today, Train and Me','Hôm nay, Tập và Tôi gọn hơn']],/*cd23*/'2.23':[['Tidier exercise cards: smaller labels, more picture','Thẻ bài tập gọn hơn: nhãn nhỏ hơn, hình rõ hơn'],['New Grid / List switch on Learn','Nút mới Lưới / Danh sách ở tab Học']],'2.22':[['Fixed: Simple mode\'s big Today buttons no longer disappear','Đã sửa: các nút lớn ở Hôm nay (chế độ đơn giản) không còn biến mất']],'2.21':[['Opens much faster: Today first, pictures follow','Mở nhanh hơn nhiều: Hôm nay hiện trước, hình theo sau'],['Works with no signal (family link)','Dùng được khi không có sóng (link gia đình)'],['Tabs switch faster and remember where you were','Chuyển tab nhanh hơn và nhớ chỗ bạn đang xem'],['Buttons press down the moment you touch them','Nút lún xuống ngay khi bạn chạm']]};
+const NOTES={/*g39*/'2.39':[['New pictures: ink seal badges, plan covers, friendly empty screens and drawings of gear','Hình mới: huy hiệu con dấu mực, hình giáo án, màn hình trống thân thiện và hình dụng cụ'],['Me › You › Picture: pick a zodiac animal or a family face. Shared pictures can get a lotus or lantern frame','Tôi › Bạn › Hình: chọn con giáp hoặc gương mặt gia đình. Ảnh chia sẻ có thể có khung sen hoặc đèn lồng'],['Today changes for Tết, Trung Thu, Christmas and summer. Switches in Me › Look › Pictures','Hôm nay đổi hình dịp Tết, Trung Thu, Giáng sinh và mùa hè. Bật tắt ở Tôi › Giao diện › Hình ảnh']],/*s38*/'2.38':[['Safe shield: the Backup pill turns green, amber or red. Tap it to see what keeps your data safe','Khiên an toàn: nút Sao lưu chuyển xanh, vàng hoặc đỏ. Chạm để xem điều gì giữ dữ liệu an toàn'],['Me › Your data: Health check, Go back in time (7 daily copies) and Moving to a new phone','Tôi › Dữ liệu: Kiểm tra ứng dụng, Quay lại thời gian (7 bản sao hằng ngày) và Chuyển sang điện thoại mới'],['Typo guard: 725 kg instead of 72.5? Trucefit asks before saving. Plan cards show the exercise pictures','Chặn gõ nhầm: 725 kg thay vì 72.5? Trucefit hỏi trước khi lưu. Thẻ giáo án có hình bài tập']],/*fx37*/'2.37':[['Train fixes from a full check on phones, tablets and computers: Undo no longer covers Log set, extra sets wrap onto a new row, the rest bar and Focus fit small phones with big words, and the coach tips under each exercise are in Vietnamese','Sửa lỗi tab Tập sau khi kiểm tra trên điện thoại, máy tính bảng và máy tính: nút Hoàn tác không che nút Ghi hiệp, hiệp thêm xuống dòng mới, thanh nghỉ và chế độ Tập trung vừa màn hình nhỏ khi chữ to, và gợi ý dưới mỗi bài tập đã có tiếng Việt']],/*t35*/'2.35':[['Train: during a workout the exercise comes first, with a strip to jump between exercises, round set stamps you can tap to fix, and Undo on the rest bar','Tập: khi đang tập, bài tập lên đầu, có dải để chuyển bài, con dấu cho mỗi hiệp (chạm để sửa) và nút Hoàn tác trên thanh nghỉ'],['Train: a big rest screen with what comes next, a small form picture with one tip, and Train turns dark while you train','Tập: màn hình nghỉ lớn kèm bài tiếp theo, hình kỹ thuật nhỏ với một mẹo, và tab Tập chuyển tối khi đang tập'],['Train: your next plan comes first, 20/30/45 min buttons when you are short on time, “Something hurts?”, and a reminder to finish a forgotten workout. Switch any of it off in Me › Look','Tập: giáo án tiếp theo lên đầu, nút 20/30/45 phút khi ít thời gian, “Có chỗ đau?”, và nhắc kết thúc buổi tập bị quên. Tắt bất kỳ mục nào trong Tôi › Giao diện']],/*t35*/'2.36':[['Train: Focus mode’s rest screen says what it is for, labels the workout clock and shows extra sets as “Extra set”; on a computer the set stamps and the reps and weight boxes line up','Tập: màn hình nghỉ của chế độ Tập trung ghi rõ công dụng, có nhãn cho đồng hồ buổi tập và ghi “Hiệp thêm” cho hiệp thêm; trên máy tính con dấu hiệp và ô số lần, mức tạ thẳng hàng']],/*fv*/'2.34':[['Food: meals come first, with short dish names and a protein / carbs / fat bar under each food','Ăn uống: các bữa lên đầu, tên món ngắn gọn và thanh đạm / tinh bột / béo dưới mỗi món'],['Food: the calorie ring shows each meal, plus salt and sugar gauges that tell you where the salt came from','Ăn uống: vòng calo chia theo bữa, thêm đồng hồ muối và đường cho biết muối đến từ món nào'],['Food: water is a bottle you can tap, and an ink stamp lands when you reach your protein or water goal','Ăn uống: nước là một chai bạn chạm để thêm, và có con dấu khi bạn đạt mục tiêu đạm hoặc nước']],/*fx33*/'2.33':[['Night look: Me rows (You, Look and text, Help, Your data) are dark and readable again','Giao diện đêm: các mục trong Tôi đã tối và dễ đọc lại'],['Night look: Food\'s + Add buttons are readable','Giao diện đêm: nút + Thêm ở Ăn uống dễ đọc hơn']],/*s32*/'2.32':[['New people start simple: Today, Train and Learn, then more opens as they train. Change it in Me › What you see','Người mới bắt đầu đơn giản: Hôm nay, Tập và Học, rồi mở dần khi tập. Đổi trong Tôi › Bạn muốn thấy gì'],['Welcome is now 2 questions, with Vietnamese fixed','Phần chào mừng còn 2 câu hỏi, đã sửa tiếng Việt']],/*h31*/'2.31':[['iPhone: put Trucefit on your Home Screen. Steps any time in Me › Help','iPhone: đưa Trucefit ra màn hình chính. Xem các bước trong Tôi › Trợ giúp'],['Exercise page: the muscle map switches with Man / Woman','Trang bài tập: bản đồ cơ đổi theo Nam / Nữ']],/*w30*/'2.30':[['Train: a barbell loads up with a plate for every set, and a new best gets an ink stamp','Tập: thanh đòn thêm bánh tạ mỗi hiệp, kỷ lục mới có con dấu mực'],['Today: a water glass that fills, and your streak as a brush stroke','Hôm nay: ly nước đầy dần và chuỗi ngày tập là một nét cọ'],['Progress › Lifts: what you lifted this week, from a car to a jet plane','Tiến bộ › Sức mạnh: tuần này bạn nâng được gì, từ ô tô đến máy bay']],/*fx29*/'2.29':[['Train: the + button and notes no longer cover the rest timer','Tập: nút + và ghi chú không còn che đồng hồ nghỉ'],['A removed exercise can be brought back from What I changed','Bài đã bỏ có thể lấy lại trong Những gì tôi đã đổi']],/*lg28*/'2.28':[['New name and logo: Trucefit 8996','Tên và logo mới: Trucefit 8996']],/*td27*/'2.27':[['Today draws in one go: smoother, and the Quick log row stays after adding water','Trang Hôm nay vẽ một lần: mượt hơn, dòng Ghi nhanh không bị mất khi thêm nước'],['Behind the scenes: the add-ons share one page watcher','Phía sau: các phần bổ sung dùng chung một bộ theo dõi trang']],/*td26*/'2.26':[['Me is four short groups: You, Look and text, Help, Your data','Tôi gọn thành 4 nhóm: Bạn, Giao diện và chữ, Trợ giúp, Dữ liệu'],['One Look page with Journal, Night and Auto','Một trang Giao diện: Nhật ký, Ban đêm, Tự động'],['A lighter app: old layout and the turning body removed','App nhẹ hơn: bỏ bố cục cũ và cơ thể xoay']],/*td25*/'2.25':[['Progress has it all: Weight, Body, Lifts, Records','Tiến bộ gom hết: Cân nặng, Cơ thể, Sức mạnh, Kỷ lục'],['One My muscles map with Week, Month and Year','Một bản đồ Cơ bắp của tôi theo Tuần, Tháng, Năm'],['One Plans list, a shorter Learn and exercise page','Một danh sách giáo án, trang Học và bài tập gọn hơn']],/*td24*/'2.24':[['Today has one box that tells you the next step','Hôm nay có một ô chỉ bạn việc tiếp theo'],['Exercises come first while you train','Bài tập hiện lên đầu khi bạn đang tập'],['Simpler Today, Train and Me','Hôm nay, Tập và Tôi gọn hơn']],/*cd23*/'2.23':[['Tidier exercise cards: smaller labels, more picture','Thẻ bài tập gọn hơn: nhãn nhỏ hơn, hình rõ hơn'],['New Grid / List switch on Learn','Nút mới Lưới / Danh sách ở tab Học']],'2.22':[['Fixed: Simple mode\'s big Today buttons no longer disappear','Đã sửa: các nút lớn ở Hôm nay (chế độ đơn giản) không còn biến mất']],'2.21':[['Opens much faster: Today first, pictures follow','Mở nhanh hơn nhiều: Hôm nay hiện trước, hình theo sau'],['Works with no signal (family link)','Dùng được khi không có sóng (link gia đình)'],['Tabs switch faster and remember where you were','Chuyển tab nhanh hơn và nhớ chỗ bạn đang xem'],['Buttons press down the moment you touch them','Nút lún xuống ngay khi bạn chạm']]};
 function whatsNew(){
  let seen=null;try{seen=localStorage.getItem(SEEN);}catch(err){report('reading the last version seen',err);return;}
  const v=String(window.fbVersion||'');if(!v)return;
@@ -14845,6 +14853,320 @@ function start(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 window.fbSafe38={chip,level,shieldOpen,timeOpen,healthOpen,moveOpen,health,reportText,checkSet,tmSave,tmAll,pics,held:()=>held,cfg,setCfg,snapshot};
+})();
+</script>
+<script type="application/json" id="g39Pics" data-pack="packs/pics-2.39.261219.json"></script>
+<style id="g39Css">/* ---- Trucefit 2.39 pictures (build/pics39). Every rule waits for html.g39-<switch>, which needs the pictures loaded (g39-ready). ---- */
+/* 3 badges: the seal replaces the ribbon medal; locked ones keep the app's grey (.medal.lock) */
+html.g39-badges .medal[data-b]>svg,html.g39-badges .medal[data-b]>span{visibility:hidden}
+/* 7 gear tiles */
+html.g39-gear .u8Tile>span{display:block;flex:none;width:64px;height:64px;margin:0 auto 4px;font-size:0;background-position:center;background-size:contain;background-repeat:no-repeat}
+html.g39-gear .u8Tiles .u8Tile{min-height:112px}
+/* 4 plan covers: a picture band on top of each plan card */
+html.g39-covers .tplCard[data-g39k]::before,html.g39-covers .tplCard.u9SP::before{content:"";display:block;flex:none;height:78px;margin:-14px -16px 10px;background-color:#efe9dc;background-position:center;background-size:cover;background-repeat:no-repeat;border-bottom:1.5px solid #171611;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0}
+html.g39-covers .tplCard.u9SP::before{margin:-14px -16px 8px}
+html.g39-covers .tplCard.u9SP .u9PI{display:none}
+html.g39-covers .u9Plan .u9PI{flex:none;width:96px;height:74px;font-size:0;background-color:#efe9dc;background-position:center;background-size:cover;background-repeat:no-repeat;border:1.5px solid #171611;border-radius:6px;align-self:center}
+html[data-theme=journal].g39-covers .tplCard[data-g39k]::before,html[data-theme=journal].g39-covers .tplCard.u9SP::before{border-radius:3px 3px 0 0}
+/* 5 empty screens */
+html.g39-empty #log p.empty:has(+ .actions)::before,html.g39-empty #log p.tplEmpty::before,html.g39-empty #cards:not(:has(#nvESaved))>p.empty::before,html.g39-empty #u2PhBody>p.secondary:first-child:has(+ .u2Btns)::before{content:"";display:block;height:150px;margin:0 0 10px;background-position:center;background-size:contain;background-repeat:no-repeat;mix-blend-mode:multiply}
+html.g39-empty #nvEHist .nvEIc,html.g39-empty #nvECharts .nvEIc,html.g39-empty #nvESaved .nvEIc,html.g39-empty #nvEFood .nvEIc{font-size:0;height:150px;background-position:center;background-size:contain;background-repeat:no-repeat;mix-blend-mode:multiply}
+html.g39-empty #log p.empty:has(+ .actions){text-align:center}
+html.v18Night.g39-empty #log p.empty:has(+ .actions)::before,html.v18Night.g39-empty #log p.tplEmpty::before,html.v18Night.g39-empty #cards>p.empty::before,html.v18Night.g39-empty #u2PhBody>p.secondary::before,html.v18Night.g39-empty .nvEmpty .nvEIc{mix-blend-mode:normal;filter:brightness(.85);border-radius:8px}
+/* 9 seasonal Today header: full colour, stronger than the grey drawing */
+html.g39-season[data-g39s] .hero .v18Ph[data-t="today"]{filter:none;mix-blend-mode:normal;opacity:1;width:72%;background-size:cover;background-position:72% 50%;
+ -webkit-mask-image:linear-gradient(to left,#000 55%,transparent 98%);mask-image:linear-gradient(to left,#000 55%,transparent 98%)}
+html.v18Night.g39-season[data-g39s] .hero .v18Ph[data-t="today"]{filter:brightness(.7) saturate(.9);mix-blend-mode:normal;opacity:.9}
+@media(min-width:900px){html.g39-season[data-g39s] .hero .v18Ph[data-t="today"]{width:52%}}
+/* 6 family pictures */
+.u3Me img,.ppAv img{object-fit:cover}
+.ppAv.g39Img{overflow:hidden;background:#f6f2e6!important}.ppAv.g39Img img{width:100%;height:100%;display:block}
+.g39AvGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 14px}
+.g39AvB{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:96px;padding:6px 2px;border:1.5px solid #d9d1bf;border-radius:12px;background:#fbf8ef;color:#171611;font:600 12px/1.2 system-ui,sans-serif;cursor:pointer}
+.g39AvB img{width:60px;height:60px;display:block}
+.g39AvB small{font-size:12px;text-align:center}
+.g39AvB[aria-pressed=true]{border:2px solid #171611;background:var(--acid,#d2ff3c)}
+.g39AvTip{margin:0 0 6px}
+html.v18Night .g39AvB{background:#24221c;color:#ece7d8;border-color:#4a463a}html.v18Night .g39AvB[aria-pressed=true]{color:#171611}
+/* 8 share frames */
+.g39Prev{display:grid;place-items:center;margin:4px 0 12px}
+.g39Prev canvas{max-width:100%;height:auto;max-height:min(46vh,420px);border:1.5px solid #171611;border-radius:6px;box-shadow:4px 4px 0 #171611}
+.g39Frames{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.g39Fr{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:76px;padding:4px;border:1.5px solid #d9d1bf;border-radius:10px;background:#fbf8ef;color:#171611;font:600 12px/1.2 system-ui,sans-serif;cursor:pointer}
+.g39Fr img{width:100%;height:44px;object-fit:cover;border-radius:6px;display:block}
+.g39Fr.none span{height:44px;display:grid;place-items:center;font-size:20px}
+.g39Fr[aria-pressed=true]{border:2px solid #171611;background:var(--acid,#d2ff3c)}
+html.v18Night .g39Fr{background:#24221c;color:#ece7d8;border-color:#4a463a}html.v18Night .g39Fr[aria-pressed=true]{color:#171611}
+.g39Look{margin:14px 0 6px}
+</style>
+<script id="g39Js">
+/* ---- Trucefit 2.39: Trex's GPT pictures (build/pics39/patch.py). Prefix g39, window.fbG39, key formbook-pics39-v1. ----
+ 3 ink seal badges · 4 plan covers · 5 empty-screen drawings · 6 family pictures · 7 gear drawings · 8 share frames · 9 seasonal Today art.
+ The pictures live in the JSON script block g39Pics (on the family link a pack file the app fetches after Today).
+ They become blob URLs in one generated style sheet (#g39Dyn); switches in Me › Look add html classes g39-badges, g39-covers… */
+(function(){
+const $=id=>document.getElementById(id);
+const KEY='formbook-pics39-v1';
+const DEF={badges:true,covers:true,empty:true,gear:true,frame:true,season:true,frameK:'lanterns'};
+const SW=['badges','covers','empty','gear','frame','season'];
+function rep(what,err){if(typeof fbError==='function')fbError(what,err);else console.error(what,err);}
+function prof(){
+ if(window.fbUp3&&fbUp3.profile)return fbUp3.profile();
+ try{return JSON.parse(localStorage.getItem('formbook-profile-v1')||'{}')||{};}catch(err){rep('reading your profile for the pictures',err);return {};}
+}
+const vi=()=>prof().lang==='vi';
+const T=(en,v)=>vi()?v:en;
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function cfg(){
+ let c=null;
+ try{c=JSON.parse(localStorage.getItem(KEY)||'null');}catch(err){rep('reading the picture settings',err);}
+ return Object.assign({},DEF,c&&typeof c==='object'&&!Array.isArray(c)?c:{});
+}
+function save(c){try{localStorage.setItem(KEY,JSON.stringify(c));}catch(err){rep('saving the picture settings',err);}}
+
+/* ---------------------------------------------------------------- pictures */
+let PICS=null;const URLS={};let loading=null;
+function load(){
+ if(PICS)return Promise.resolve(PICS);
+ if(loading)return loading;
+ const el=$('g39Pics');
+ if(!el)return Promise.reject(new Error('the picture block is missing'));
+ const go=()=>{PICS=JSON.parse(el.textContent);return PICS;};
+ if(el.textContent)loading=Promise.resolve().then(go);
+ else if(window.fbSpeed&&fbSpeed.pack)loading=fbSpeed.pack(el).then(go);
+ else return Promise.reject(new Error('the pictures are not in this copy of the app'));
+ loading=loading.catch(err=>{loading=null;throw err;});
+ return loading;
+}
+function blobUrl(d){
+ const i=d.indexOf(','),bin=atob(d.slice(i+1)),a=new Uint8Array(bin.length);
+ for(let j=0;j<bin.length;j++)a[j]=bin.charCodeAt(j);
+ return URL.createObjectURL(new Blob([a],{type:d.slice(5,d.indexOf(';'))}));
+}
+const url=k=>{if(!PICS||!PICS[k])return '';if(!URLS[k])URLS[k]=blobUrl(PICS[k]);return URLS[k];};
+
+/* ---------------------------------------------------------------- the style sheet */
+const BADGES=['first','w10','w50','w100','streak4','streak12','week4','squat100','bench60','bench100','dead140','ton','ton100','early','night','explorer','food7','protein7','ontarget','water5','pho','vn5','chef','scanner','weigh10','lost5'];
+const GEAR=['dumbbell','barbell','kettlebell','bands','bars','machine','cable','other'];
+const COVERS=['beginner','home','gym','push','pull','legs','upper','lower','full','core','cardio'];
+const STARTER={begin:'beginner',home:'home',gym:'gym'};
+/* where each empty-screen drawing goes */
+const EMPTY=[
+ ['empty-train','html.g39-empty #log p.empty:has(+ .actions)::before'],
+ ['empty-plans','html.g39-empty #log p.tplEmpty::before'],
+ ['empty-search','html.g39-empty #cards:not(:has(#nvESaved))>p.empty::before'],
+ ['empty-history','html.g39-empty #nvEHist .nvEIc'],
+ ['empty-progress','html.g39-empty #nvECharts .nvEIc'],
+ ['empty-plans','html.g39-empty #nvESaved .nvEIc'],
+ ['empty-food','html.g39-empty #nvEFood .nvEIc'],
+ ['empty-photos','html.g39-empty #u2PhBody>p.secondary:first-child:has(+ .u2Btns)::before']];
+function sheetCss(){
+ const r=[];
+ BADGES.forEach(b=>{const u=url('badge-'+b);if(u)r.push('html.g39-badges .medal[data-b="'+b+'"]{background:url("'+u+'") center/contain no-repeat}');});
+ GEAR.forEach(g=>{const u=url('gear-'+g);if(u)r.push('html.g39-gear .u8Tile[data-u8gear="'+g+'"]>span{background-image:url("'+u+'")}');});
+ COVERS.forEach(c=>{const u=url('plan-'+c);if(u)r.push('html.g39-covers .tplCard[data-g39k="'+c+'"]::before{background-image:url("'+u+'")}');});
+ Object.entries(STARTER).forEach(([k,c])=>{const u=url('plan-'+c);if(u)r.push('html.g39-covers .tplCard.u9SP[data-u9plan="'+k+'"]::before,html.g39-covers .u9Plan[data-u9plan="'+k+'"] .u9PI{background-image:url("'+u+'")}');});
+ EMPTY.forEach(([k,sel])=>{const u=url(k);if(u)r.push(sel+'{background-image:url("'+u+'")}');});
+ Object.keys(SEASONS).forEach(s=>{const u=url('season-'+s);if(u)r.push('html.g39-season[data-g39s="'+s+'"] .hero .v18Ph[data-t="today"]{background-image:url("'+u+'")!important}');});
+ return r.join('\n');
+}
+let ready=false;
+function build(){
+ return load().then(()=>{
+  let st=$('g39Dyn');
+  if(!st){st=document.createElement('style');st.id='g39Dyn';const base=$('g39Css');if(base)base.after(st);else document.head.appendChild(st);}/* after #g39Css so the pictures win */
+  st.textContent=sheetCss();
+  ready=true;document.documentElement.classList.add('g39-ready');
+  apply();
+  try{greetNow();}catch(err){rep('showing the seasonal greeting',err);}
+ });
+}
+
+/* ---------------------------------------------------------------- switches → html classes */
+function apply(){
+ const c=cfg(),h=document.documentElement;
+ SW.forEach(k=>h.classList.toggle('g39-'+k,!!c[k]&&ready));
+ const s=c.season?season(new Date()):'';
+ if(s&&ready)h.dataset.g39s=s;else delete h.dataset.g39s;
+ covers();
+}
+
+/* ---------------------------------------------------------------- 9 seasons (phone's own date) */
+const TET={2027:'02-06',2028:'01-26',2029:'02-13',2030:'02-03',2031:'01-23'};
+const MOON={2026:'09-25',2027:'09-15',2028:'10-03',2029:'09-22',2030:'09-12',2031:'10-01'};
+const SEASONS={
+ tet:{vi:'Chúc mừng năm mới',en:'Happy Lunar New Year',em:'🧧'},
+ trungthu:{vi:'Trung Thu vui vẻ',en:'Happy Mid-Autumn',em:'🏮'},
+ christmas:{vi:'Giáng sinh vui vẻ',en:'Merry Christmas',em:'🎄'},
+ summer:{vi:'',en:'',em:''}};
+function near(d,y,mmdd,before,after){
+ if(!mmdd)return false;
+ const [m,dd]=mmdd.split('-').map(Number),t=new Date(y,m-1,dd),x=new Date(d.getFullYear(),d.getMonth(),d.getDate());
+ const diff=Math.round((x-t)/864e5);return diff>=-before&&diff<=after;
+}
+function season(d){
+ const y=d.getFullYear(),m=d.getMonth()+1,day=d.getDate();
+ if(near(d,y,TET[y],3,4))return 'tet';
+ if(near(d,y,MOON[y],2,1))return 'trungthu';
+ if(m===12&&day>=15&&day<=26)return 'christmas';
+ if(m===1&&day>=2)return 'summer';
+ return '';
+}
+/* the greeting on Today (core3 greeting() asks this first) */
+function greet(viGreet,name){
+ const c=cfg(),s=c.season&&ready?season(new Date()):'';const S=SEASONS[s];
+ if(!S||!S.en)return '';
+ return (viGreet?S.vi:S.en)+(name?', '+name:'')+' '+S.em;
+}
+
+/* ---------------------------------------------------------------- 4 plan covers */
+const WORDS=[['push',/push|đẩy|chest|ngực|bench/i],['pull',/pull|kéo|back|lưng|row/i],['legs',/leg|chân|squat|đùi/i],['upper',/upper|thân trên|arm|tay|shoulder|vai/i],['lower',/lower|thân dưới|glute|mông/i],
+ ['core',/core|abs|bụng|plank/i],['cardio',/cardio|run|chạy|hiit|jump|nhảy/i],['full',/full|toàn thân|whole/i],['home',/home|nhà|band|dây/i],['gym',/gym/i],['beginner',/begin|người mới|easy|start/i]];
+const GROUPS={Chest:'push',Back:'pull',Legs:'legs',Shoulders:'upper',Arms:'upper',Core:'core','Full body':'full',Mobility:'core'};
+function coverKey(t){
+ const n=String(t&&t.name||'');
+ for(const [k,re] of WORDS)if(re.test(n))return k;
+ const cnt={};(t.items||[]).forEach(x=>{const e=typeof exercises!=='undefined'&&exercises.find(z=>z.id===(x&&x.id));const g=e&&GROUPS[e.group];if(g)cnt[g]=(cnt[g]||0)+1;});
+ const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0];return top?top[0]:'full';
+}
+function covers(){
+ if(!cfg().covers||typeof templates==='undefined')return;
+ document.querySelectorAll('#log .tplCard:not(.u9SP)').forEach(card=>{
+  const go=card.querySelector('[data-tpl-start]');const t=go&&templates[Number(go.dataset.tplStart)];if(!t)return;
+  const k=coverKey(t);if(card.dataset.g39k!==k)card.dataset.g39k=k;
+ });
+}
+
+/* ---------------------------------------------------------------- 6 family pictures */
+const ZOO=[['ty-rat','Rat','Tý'],['suu-buffalo','Buffalo','Sửu'],['dan-tiger','Tiger','Dần'],['mao-cat','Cat','Mão'],['thin-dragon','Dragon','Thìn'],['ty-snake','Snake','Tỵ'],
+ ['ngo-horse','Horse','Ngọ'],['mui-goat','Goat','Mùi'],['than-monkey','Monkey','Thân'],['dau-rooster','Rooster','Dậu'],['tuat-dog','Dog','Tuất'],['hoi-pig','Pig','Hợi']];
+const FOLK=[['ba','Grandma','Bà'],['ong','Grandpa','Ông'],['me','Mum','Mẹ'],['bo','Dad','Bố'],['girl-teen','Girl','Con gái'],['boy-teen','Boy','Con trai'],['girl-kid','Little girl','Bé gái'],['boy-kid','Little boy','Bé trai']];
+function avaOpen(){
+ return load().then(()=>{
+  const cur=prof().avatar||'';
+  const btn=([k,en,v])=>{const d=PICS['ava-'+k];return '<button type="button" class="g39AvB" data-g39ava="'+k+'" aria-pressed="'+(cur===d)+'"><img src="'+esc(url('ava-'+k))+'" alt=""><small>'+esc(vi()?v:en+' · '+v)+'</small></button>';};
+  const body='<p class="secondary g39AvTip">'+esc(T('Tap a picture. It shows on the Me button and in Who’s training, so kids and grandparents can find themselves without reading.','Chạm vào một hình. Hình hiện ở nút Tôi và trong Ai đang tập, để trẻ em và ông bà tìm ra mình mà không cần đọc.'))+'</p>'
+   +'<div class="v18Lbl">'+esc(T('12 con giáp · zodiac animals','12 con giáp'))+'</div><div class="g39AvGrid">'+ZOO.map(btn).join('')+'</div>'
+   +'<div class="v18Lbl">'+esc(T('Family','Gia đình'))+'</div><div class="g39AvGrid">'+FOLK.map(btn).join('')+'</div>';
+  fbUp2.sheet('g39Ava',esc(T('Pick your picture','Chọn hình của bạn')),body,'<button type="button" class="minor" data-u2close="1">'+esc(T('Close','Đóng'))+'</button>','g39AvSheet');
+ }).catch(err=>{rep('opening the pictures to pick from',err);if(typeof notice==='function')notice(T('The pictures have not arrived yet. Try again in a moment.','Hình chưa tải xong. Thử lại sau giây lát.'));});
+}
+function avaPick(k){
+ const d=PICS&&PICS['ava-'+k];if(!d)return;
+ const p=prof();p.avatar=d;fbUp3.saveProfile(p);fbUp3.applyLook();
+ if(window.fbPeopleUI&&fbPeopleUI.badge)fbPeopleUI.badge();
+ const dl=$('g39Ava');if(dl&&dl.open)dl.close();
+ const y=$('u3You');if(y&&y.open){const sb=y.querySelector('.sxBody'),top=sb?sb.scrollTop:0;fbUp3.openYou();const sb2=$('u3You').querySelector('.sxBody');if(sb2)sb2.scrollTop=top;}
+ if(typeof notice==='function')notice(T('Picture saved','Đã lưu hình'));
+}
+
+/* ---------------------------------------------------------------- 8 share frames */
+const FRAMES=[['lanterns','Lanterns','Đèn lồng'],['lotus','Lotus','Sen'],['rice','Rice fields','Ruộng lúa'],['halong','Hạ Long','Hạ Long'],['pho','Phở','Phở'],['tet','Tết','Tết'],['none','No frame','Không khung']];
+const frameOn=()=>!!cfg().frame;
+function compose(cv,k){
+ if(k==='none'||!PICS||!PICS['share-'+k])return Promise.resolve(cv);
+ return new Promise((ok,fail)=>{
+  const im=new Image();
+  im.onload=()=>{
+   const W=1080,artH=Math.round(W*im.naturalHeight/im.naturalWidth),inset=24,cw=W-inset*2,ch=Math.round(cv.height*cw/cv.width),top=artH-56;
+   const out=document.createElement('canvas');out.width=W;out.height=top+ch+inset;out.dataset.g39='1';
+   const g=out.getContext('2d');g.fillStyle='#f0eadd';g.fillRect(0,0,out.width,out.height);g.drawImage(im,0,0,W,artH);
+   g.fillStyle='rgba(23,22,17,.18)';g.fillRect(inset+8,top+8,cw,ch);g.drawImage(cv,inset,top,cw,ch);
+   ok(out);
+  };
+  im.onerror=()=>fail(new Error('the frame picture did not load'));
+  im.src=url('share-'+k);
+ });
+}
+let pending=null;
+function frame(cv,name,text,sharer){
+ sharer=sharer||(window.fbUp2&&fbUp2.sharePic);
+ const direct=()=>{cv.dataset.g39='1';return sharer(cv,name,text);};
+ return load().then(()=>new Promise(done=>{
+  const c=cfg();let pick=FRAMES.some(f=>f[0]===c.frameK)?c.frameK:'lanterns';
+  pending={cv,name,text,sharer,done};
+  const body='<div class="g39Prev"><canvas id="g39PrevCv" aria-label="'+esc(T('Preview of the picture','Xem trước hình'))+'"></canvas></div>'
+   +'<div class="g39Frames" role="group" aria-label="'+esc(T('Picture frame','Khung hình'))+'">'+FRAMES.map(([k,en,v])=>'<button type="button" class="g39Fr'+(k==='none'?' none':'')+'" data-g39fr="'+k+'" aria-pressed="'+(k===pick)+'">'+(k==='none'?'<span>✕</span>':'<img src="'+esc(url('share-'+k))+'" alt="">')+'<small>'+esc(T(en,v))+'</small></button>').join('')+'</div>';
+  const d=fbUp2.sheet('g39Frame',esc(T('Add a picture frame','Thêm khung hình')),body,'<button type="button" class="cta" data-g39fr="go">'+esc(T('Share picture','Chia sẻ ảnh'))+'</button>','g39FrSheet');
+  d.dataset.pick=pick;
+  if(!d.dataset.g39){d.dataset.g39='1';d.addEventListener('close',()=>{if(pending&&!pending.sharing){const p=pending;pending=null;p.done();}});}
+  preview(pick);
+ })).catch(err=>{rep('adding a picture frame',err);return direct();});
+}
+function preview(k){
+ const p=pending,cvs=$('g39PrevCv');if(!p||!cvs)return;
+ compose(p.cv,k).then(out=>{const s=Math.min(1,420/out.height);cvs.width=Math.round(out.width*s);cvs.height=Math.round(out.height*s);cvs.getContext('2d').drawImage(out,0,0,cvs.width,cvs.height);})
+  .catch(err=>rep('drawing the frame preview',err));
+}
+function frameGo(){
+ const p=pending,d=$('g39Frame');if(!p||!d)return;
+ const k=d.dataset.pick||'none';const c=cfg();c.frameK=k;save(c);
+ p.sharing=true;
+ compose(p.cv,k).then(out=>{out.dataset.g39='1';d.close();return p.sharer(out,p.name,p.text);})
+  .catch(err=>{rep('sharing the framed picture',err);if(typeof notice==='function')notice(T('The picture could not be made. The error is in the log.','Không tạo được hình. Lỗi đã được ghi lại.'));})
+  .finally(()=>{pending=null;if(d.open)d.close();p.done();});
+}
+
+/* ---------------------------------------------------------------- Me › Look: switches */
+const ROWS=[['badges',['Ink seal badges','Huy hiệu con dấu mực'],['Progress › Records: hand-drawn badges','Tiến bộ › Kỷ lục: huy hiệu vẽ tay']],
+ ['covers',['Plan pictures','Hình giáo án'],['Train: a picture on top of every plan','Tập: một hình trên mỗi giáo án']],
+ ['empty',['Friendly empty screens','Màn hình trống thân thiện'],['A drawing when there is nothing to show yet','Một hình vẽ khi chưa có gì']],
+ ['gear',['Gear drawings','Hình dụng cụ'],['Where are you training? shows real gear','Bạn tập ở đâu? hiện hình dụng cụ thật']],
+ ['frame',['Frames for shared pictures','Khung cho ảnh chia sẻ'],['Lotus, lanterns, rice fields… above your numbers','Sen, đèn lồng, ruộng lúa… phía trên số liệu']],
+ ['season',['Seasonal pictures','Hình theo mùa'],['Today: Tết, Trung Thu, Christmas and summer','Hôm nay: Tết, Trung Thu, Giáng sinh và mùa hè']]];
+function lookBlock(){
+ const d=$('v18LookDlg');if(!d||!d.open)return;
+ const body=d.querySelector('.sxBody')||d;if(body.querySelector('.g39Look'))return;
+ const c=cfg();
+ const h='<div class="g39Look" data-u2="1"><div class="v18Lbl">'+esc(T('Pictures','Hình ảnh'))+'</div>'+ROWS.map(([k,a,b])=>'<button type="button" class="nvTog v18Tog" data-g39set="'+k+'" aria-pressed="'+!!c[k]+'"><span><span><b>'+esc(T(a[0],a[1]))+'</b><small>'+esc(T(b[0],b[1]))+'</small></span></span><i></i></button>').join('')+'</div>';
+ const notes=body.querySelectorAll('.v18Note');const last=notes[notes.length-1];
+ if(last)last.insertAdjacentHTML('beforebegin',h);else body.insertAdjacentHTML('beforeend',h);
+}
+
+/* ---------------------------------------------------------------- clicks */
+document.addEventListener('click',ev=>{
+ const t=ev.target.closest&&ev.target.closest('[data-g39set],[data-g39ava],[data-g39fr]');
+ if(t){
+  try{
+   if(t.dataset.g39set){const c=cfg(),k=t.dataset.g39set;c[k]=!c[k];save(c);t.setAttribute('aria-pressed',String(c[k]));apply();if(typeof render==='function')render();return;}
+   if(t.dataset.g39ava==='open'){avaOpen();return;}
+   if(t.dataset.g39ava){avaPick(t.dataset.g39ava);return;}
+   if(t.dataset.g39fr==='go'){frameGo();return;}
+   if(t.dataset.g39fr){const d=$('g39Frame');d.dataset.pick=t.dataset.g39fr;d.querySelectorAll('[data-g39fr]').forEach(b=>{if(b.dataset.g39fr!=='go')b.setAttribute('aria-pressed',String(b===t));});preview(t.dataset.g39fr);return;}
+  }catch(err){rep('using the 2.39 pictures',err);}
+  return;
+ }
+ setTimeout(()=>{try{lookBlock();}catch(err){rep('adding the picture switches',err);}},0);
+});
+
+/* ---------------------------------------------------------------- start */
+/* Today's first greeting was drawn before this script ran: swap only its words (a full redraw here could close a sheet or the rest screen) */
+function greetNow(){
+ const hi=document.querySelector('#title .u3Hi');if(!hi||!window.fbUp3||!fbUp3.profile)return;
+ const p=fbUp3.profile(),g=greet(p.greetVi!==false,(p.name||'').trim().split(/\s+/)[0]||'');
+ if(g&&hi.textContent!==g)hi.textContent=g;
+}
+function start(){
+ apply();
+ try{greetNow();}catch(err){rep('showing the seasonal greeting',err);}
+ const P=window.fbPage;
+ if(P)P.on('g39 plan covers',{child:true},recs=>{if(recs.some(m=>m.target&&m.target.closest&&m.target.closest('#log')))queueMicrotask(()=>{try{covers();}catch(err){rep('adding plan pictures',err);}});});
+ window.addEventListener('hashchange',()=>setTimeout(()=>{try{covers();}catch(err){rep('adding plan pictures',err);}},0));
+ let leaving=false;addEventListener('pagehide',()=>{leaving=true;});addEventListener('beforeunload',()=>{leaving=true;});
+ /* like the 2.21 packs: a page that is closing or has no signal is expected to miss the pack; it tries again when the signal is back */
+ const go=()=>build().catch(err=>{const m=String(err&&err.message);if(/not in this copy/.test(m))return;if(leaving||!navigator.onLine||(err&&err.name==='AbortError'))return;rep('loading the 2.39 pictures',err);});
+ const el=$('g39Pics');
+ if(el&&el.textContent)go();
+ else{
+  /* family link: fetch the picture pack once the exercise drawings are in */
+  let started=false;const once=()=>{if(!started){started=true;go();}};
+  document.addEventListener('fb:pack',ev=>{if(ev.detail==='u5Frames')once();});
+  setTimeout(once,4000);
+  addEventListener('online',()=>{if(!ready){started=false;once();}});
+ }
+}
+window.fbG39={cfg,save,apply,load,build,season,greet,coverKey,covers,avaOpen,avaPick,frame,frameOn,compose,T,ready:()=>ready,url};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 </script>
 </body></html>
