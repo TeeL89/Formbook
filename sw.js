@@ -1,8 +1,8 @@
-/* Formbook offline copy, version 2.40.261219 (written by build/deploy/make_site.py from sw_template.js).
+/* Formbook offline copy, version 2.41.261220 (written by build/deploy/make_site.py from sw_template.js).
    Keeps the app on the phone so it opens instantly and with no signal. A new version waits until the app's
    "New version ready" bar sends 'skip' (never in the middle of a workout). Saved workouts live in localStorage, not here. */
-const V='formbook-2.40.261219';
-const FILES=["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "packs/frames-2.40.261219.json", "packs/food-2.40.261219.json", "packs/spin-2.40.261219.json", "packs/zxing-2.40.261219.js", "packs/pics-2.40.261219.json"];
+const V='formbook-2.41.261220';
+const FILES=["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "packs/frames-2.41.261220.json", "packs/food-2.41.261220.json", "packs/spin-2.41.261220.json", "packs/zxing-2.41.261220.js", "packs/pics-2.41.261220.json"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)));});
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('formbook-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
