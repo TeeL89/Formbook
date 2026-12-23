@@ -135,7 +135,7 @@ dialog{padding:0;border:0;border-radius:16px;width:min(690px,95vw);max-height:90
 'use strict';
 /* Formbook error log: window errors and reported failures go to localStorage 'formbook-errors' and a red chip in the header. */
 (function(){
- const VERSION='2.50.261222', KEY='formbook-errors', KEEP=500, CUT_AT=600;
+ const VERSION='2.51.261223', KEY='formbook-errors', KEEP=500, CUT_AT=600;
  window.fbVersion=VERSION;
  const session=[];
  let stored=[];
@@ -1726,7 +1726,7 @@ html[data-theme=journal] .photo.u5Drawn img,html[data-theme=journal] .u5Study im
 .u5Pb::before{content:"★ "}
 </style></head><body>
 <script type="application/json" id="u3Muscles">{"Barbell_Bench_Press_-_Medium_Grip":[["chest"],["shoulders","triceps"]],"Barbell_Squat":[["quadriceps"],["calves","glutes","hamstrings","lower back"]],"Seated_Cable_Rows":[["middle back"],["biceps","lats","shoulders"]],"Dumbbell_Shoulder_Press":[["shoulders"],["triceps"]],"Dumbbell_Bicep_Curl":[["biceps"],["forearms"]],"Plank":[["abdominals"],[]],"Barbell_Deadlift":[["lower back"],["calves","forearms","glutes","hamstrings","lats","middle back","quadriceps","traps"]],"Incline_Dumbbell_Press":[["chest"],["shoulders","triceps"]],"Goblet_Squat":[["quadriceps"],["calves","glutes","hamstrings","shoulders"]],"Wide-Grip_Lat_Pulldown":[["lats"],["biceps","middle back","shoulders"]],"Side_Lateral_Raise":[["shoulders"],[]],"Hammer_Curls":[["biceps"],[]],"Pushups":[["chest"],["shoulders","triceps"]],"Leg_Press":[["quadriceps"],["calves","glutes","hamstrings"]],"One-Arm_Dumbbell_Row":[["middle back"],["biceps","lats","shoulders"]],"Triceps_Pushdown":[["triceps"],[]],"Crunches":[["abdominals"],[]],"Flat_Bench_Lying_Leg_Raise":[["abdominals"],[]],"Dumbbell_Lunges":[["quadriceps"],["calves","glutes","hamstrings"]],"Pullups":[["lats"],["biceps","middle back"]],"Leg_Extensions":[["quadriceps"],[]],"Lying_Leg_Curls":[["hamstrings"],[]],"Standing_Calf_Raises":[["calves"],[]],"Bodyweight_Squat":[["quadriceps"],["glutes","hamstrings"]],"Romanian_Deadlift":[["hamstrings"],["calves","glutes","lower back"]],"Split_Squat_with_Dumbbells":[["quadriceps"],["glutes","hamstrings"]],"Barbell_Hip_Thrust":[["glutes"],["calves","hamstrings"]],"Hack_Squat":[["quadriceps"],["calves","glutes","hamstrings"]],"Seated_Leg_Curl":[["hamstrings"],[]],"Butterfly":[["chest"],[]],"Dumbbell_Bench_Press":[["chest"],["shoulders","triceps"]],"Cable_Crossover":[["chest"],["shoulders"]],"Leverage_Chest_Press":[["chest"],["shoulders","triceps"]],"Lying_T-Bar_Row":[["middle back"],["biceps","lats"]],"Bent_Over_Barbell_Row":[["middle back"],["biceps","lats","shoulders"]],"Chin-Up":[["lats"],["biceps","forearms","middle back"]],"Close-Grip_Front_Lat_Pulldown":[["lats"],["biceps","middle back","shoulders"]],"Face_Pull":[["shoulders"],["middle back"]],"Reverse_Machine_Flyes":[["shoulders"],[]],"Cable_Seated_Lateral_Raise":[["shoulders"],["middle back","traps"]],"Preacher_Curl":[["biceps"],[]],"Cable_Rope_Overhead_Triceps_Extension":[["triceps"],[]],"EZ-Bar_Skullcrusher":[["triceps"],["forearms"]],"Barbell_Curl":[["biceps"],["forearms"]],"Cable_Crunch":[["abdominals"],[]],"Ab_Roller":[["abdominals"],["shoulders"]],"Hanging_Leg_Raise":[["abdominals"],[]],"Dead_Bug":[["abdominals"],[]],"Incline_Push-Up":[["chest"],["shoulders","triceps"]],"Barbell_Incline_Bench_Press_-_Medium_Grip":[["chest"],["shoulders","triceps"]],"Dumbbell_Flyes":[["chest"],[]],"Dips_-_Chest_Version":[["chest"],["shoulders","triceps"]],"Decline_Dumbbell_Bench_Press":[["chest"],["shoulders","triceps"]],"Barbell_Overhead_Press":[["shoulders"],["triceps","traps"]],"Arnold_Press":[["shoulders"],["triceps"]],"Dumbbell_Front_Raise":[["shoulders"],[]],"Machine_Shoulder_Press":[["shoulders"],["triceps","traps"]],"Bent_Over_Dumbbell_Reverse_Fly":[["shoulders"],["middle back"]],"Band_Pull_Apart":[["shoulders"],["middle back","traps"]],"Band_External_Rotation":[["shoulders"],[]],"Pike_Push-Up":[["shoulders"],["triceps","chest"]],"Close-Grip_Barbell_Bench_Press":[["triceps"],["chest","shoulders"]],"Bench_Dip":[["triceps"],["chest","shoulders"]],"Standing_Cable_Curl":[["biceps"],["forearms"]],"Incline_Dumbbell_Curl":[["biceps"],[]],"Band_Biceps_Curl":[["biceps"],["forearms"]],"Dumbbell_Overhead_Triceps_Extension":[["triceps"],[]],"Dumbbell_Wrist_Curl":[["forearms"],[]],"Reverse_Barbell_Curl":[["biceps"],["forearms"]],"Inverted_Row":[["middle back"],["lats"]],"Straight-Arm_Cable_Pulldown":[["lats"],["triceps"]],"Band_Seated_Row":[["middle back"],["lats","biceps"]],"Back_Extension":[["lower back"],["glutes","hamstrings"]],"Dumbbell_Shrug":[["traps"],[]],"Superman":[["lower back"],["glutes","hamstrings"]],"Assisted_Pull-Up_Machine":[["lats"],["biceps","middle back"]],"Glute_Bridge":[["glutes"],["hamstrings"]],"Cable_Glute_Kickback":[["glutes"],["hamstrings"]],"Hip_Abduction_Machine":[["abductors"],["glutes"]],"Hip_Adduction_Machine":[["adductors"],[]],"Seated_Calf_Raise":[["calves"],[]],"Single-Leg_Calf_Raise":[["calves"],[]],"Dumbbell_Step-Up":[["quadriceps"],["glutes","hamstrings","calves"]],"Barbell_Front_Squat":[["quadriceps"],["glutes","abdominals"]],"Kettlebell_Swing":[["hamstrings"],["glutes","lower back","shoulders"]],"Band_Lateral_Walk":[["abductors"],["glutes"]],"Wall_Sit":[["quadriceps"],["glutes"]],"Nordic_Hamstring_Curl":[["hamstrings"],["glutes","calves"]],"Single-Leg_Romanian_Deadlift":[["hamstrings"],["glutes"]],"Band_Chest_Press":[["chest"],["triceps","shoulders"]],"Side_Plank":[["abdominals"],["abductors","shoulders"]],"Russian_Twist":[["abdominals"],["lower back"]],"Pallof_Press":[["abdominals"],["chest","shoulders","triceps"]],"Bicycle_Crunch":[["abdominals"],[]],"Bird_Dog":[["abdominals"],["lower back"]],"Hollow_Body_Hold":[["abdominals"],[]],"Mountain_Climber":[["abdominals"],["shoulders"]],"Cable_Woodchop":[["abdominals"],["shoulders"]],"Burpee":[["quadriceps"],["chest","shoulders"]],"Farmers_Carry":[["forearms"],["traps","abdominals"]],"Dumbbell_Thruster":[["quadriceps"],["shoulders","glutes","triceps"]],"Jump_Rope":[["calves"],["shoulders"]],"Kettlebell_Turkish_Get-Up":[["shoulders"],["abdominals","glutes"]],"Cat_Cow":[["lower back"],["middle back"]],"Worlds_Greatest_Stretch":[["hamstrings"],["calves","glutes","quadriceps"]],"Ninety_Ninety_Hip_Switch":[["glutes"],["abductors","adductors"]],"Half-Kneeling_Hip_Flexor_Stretch":[["quadriceps"],[]],"Thoracic_Open_Book":[["middle back"],["chest"]],"Deep_Squat_Hold":[["quadriceps"],["adductors","calves"]],"Knee_To_Wall_Ankle_Mobilisation":[["calves"],[]],"Doorway_Chest_Stretch":[["chest"],["shoulders"]],"Band_Shoulder_Pass-Through":[["shoulders"],["chest"]],"Iso-Lateral_Machine_Row":[["middle back"],["lats","biceps","shoulders"]]}</script>
-<script type="text/plain" id="u2SpinData" data-pack="packs/spin-2.50.261222.json"></script>
+<script type="text/plain" id="u2SpinData" data-pack="packs/spin-2.51.261223.json"></script>
 <noscript><p style="padding:1rem;background:#ceff53;color:#191d18">Open this file in a browser with JavaScript enabled to browse exercises and log workouts.</p></noscript>
 <header><div class="wrap bar"><a class="brand" href="#library" aria-label="Trucefit 8996 home"><span class="lgStamp" aria-hidden="true"></span>TRUCEFIT</a><nav aria-label="Main navigation"><a href="#library">Library</a><a href="#saved">Saved</a><a href="#workout">Workout log</a><a href="#food">Food</a></nav><button id="bkChip" class="bkChip" aria-haspopup="dialog"><i aria-hidden="true"></i>Backup<small id="bkWhen"></small></button><button id="errChip" class="errChip" hidden></button><span class="signature">8996</span></div></header>
 <main>
@@ -1747,7 +1747,7 @@ html[data-theme=journal] .photo.u5Drawn img,html[data-theme=journal] .u5Study im
 <div class="actions"><button class="minor" id="bkRestore">Choose a backup file…</button></div><input type="file" id="bkFile" hidden>
 <div id="bkPreview" hidden></div><div id="bkMsg" class="bkMsg" role="status" hidden></div><div id="bkUndoBox" hidden></div>
 <p class="bkTip">Trucefit keeps your data in this browser, at this web address. Opened the link inside WhatsApp? Open it in Safari or Chrome first, so your data stays in one place.</p></div></dialog><!-- end of backup and restore --><div id="toast" role="status"></div>
-<script type="application/json" id="u5Frames" data-pack="packs/frames-2.50.261222.json"></script><script id="td27Hub">
+<script type="application/json" id="u5Frames" data-pack="packs/frames-2.51.261223.json"></script><script id="td27Hub">
 /* Formbook 2.27 (tidy-up item 23): one page watcher and one Today manager.
    Before 2.27, 12 add-on layers each watched the page on their own (40 MutationObservers). After a Today redraw
    they ran one after another over several frames, and one of them rebuilt the top box a second time (losing the
@@ -2068,13 +2068,15 @@ function heatSets(){
 }
 const heatFull=()=>heatRange==='month'&&td25New()?40:heatRange==='year'&&td25New()?300:10;
 function heatSeg(){return '<span class="bodyPick td25Range" role="group" aria-label="Time range">'+[['week','Week'],['month','Month'],['year','Year']].map(([k,l])=>'<button type="button" data-heatrange="'+k+'" aria-pressed="'+(heatRange===k)+'">'+l+'</button>').join('')+'</span>';}
+/*p51: light red for a few sets, dark red for many, like the map*/
+function chip51(n){const f=Math.min(1,Math.max(0,(n*10/heatFull()-1)/9)),m=(a,b)=>Math.round(a+(b-a)*f);return 'background:rgb('+m(248,150)+','+m(206,24)+','+m(196,14)+')!important;color:'+(f>.42?'#fff':'#3b0d07')+'!important';}
 function weekSection(){
  const c=heatSets();/*td25*/const done=heatRegions.filter(r=>c[r]>0).sort((a,b)=>c[b]-c[a]);const skipped=heatRegions.filter(r=>!c[r]);
  const from=new Date(heatFrom()).toLocaleDateString('en-AU',heatRange==='year'&&td25New()?{day:'numeric',month:'short',year:'numeric'}:{weekday:'short',day:'numeric',month:'short'});/*td25*/
  return '<section class="week" aria-labelledby="weekTitle"><div class="weekHead"><h2 id="weekTitle">'+(td25New()?'My muscles':'This week')+'</h2><span class="secondary">Since '+from+' · '+done.length+' of '+heatRegions.length+' muscle areas trained</span>'+(td25New()?heatSeg():'<span class="bodyPick" role="group" aria-label="Body shown"><button type="button" data-body="male" aria-pressed="'+(heatBody==='male')+'">Male</button><button type="button" data-body="female" aria-pressed="'+(heatBody==='female')+'">Female</button></span>')+'</div>'
   +'<div class="weekBody"><div class="bodies"><figure><canvas id="heatFront" width="400" height="786" role="img" aria-label="Front of body: '+(done.length?escapeText(done.map(pretty).join(', '))+' trained':'nothing trained yet')+'"></canvas><figcaption>Front</figcaption></figure><figure><canvas id="heatBack" width="400" height="786" role="img" aria-label="Back of body"></canvas><figcaption>Back</figcaption></figure></div>'
   +'<div class="weekSide"><div class="heatKey"><span>1 set</span><i></i><span>'+heatFull()+'+ sets</span></div>'
-  +(done.length?'<h3 class="weekSub">Trained</h3><p class="mChips">'+done.map(r=>'<span class="mChip on">'+pretty(r)+' <b>'+c[r]+'</b></span>').join('')+'</p>':'<p class="secondary">Log a set and the muscles you work light up here.</p>')
+  +(done.length?'<h3 class="weekSub">Trained</h3><p class="mChips">'+done.map(r=>'<span class="mChip on" style="'+chip51(c[r])+'">'+pretty(r)+' <b>'+c[r]+'</b></span>').join('')+'</p>':'<p class="secondary">Log a set and the muscles you work light up here.</p>')
   +(skipped.length?'<h3 class="weekSub">Not trained yet</h3><p class="mChips">'+skipped.map(r=>'<span class="mChip">'+pretty(r)+'</span>').join('')+'</p>':'<p class="secondary">Every area trained this week. Nice work.</p>')
   +'</div></div></section>';
 }
@@ -2350,7 +2352,7 @@ function lineChart(o){
  if(o.pts.length>1) g+='<path d="'+d+' L'+X(o.pts[o.pts.length-1].x).toFixed(1)+' '+(H-B)+' L'+X(o.pts[0].x).toFixed(1)+' '+(H-B)+' Z" fill="url(#'+id+')"/><path class="ln" pathLength="1" d="'+d+'" fill="none" stroke="'+col+'" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>';
  if(o.dots!==false) o.pts.forEach(p=>{const cx=X(p.x).toFixed(1),cy=Y(p.y).toFixed(1);g+='<circle cx="'+cx+'" cy="'+cy+'" r="'+(p.pb?6:4)+'" class="'+(p.pb?'pbDot':'dot')+'" style="stroke:'+(p.pb?'':col)+'"/>'+(p.pb?'<text x="'+cx+'" y="'+(cy-11)+'" text-anchor="middle" font-size="15">🏆</text>':'');});
  else {const p=o.pts[o.pts.length-1];g+='<circle cx="'+X(p.x).toFixed(1)+'" cy="'+Y(p.y).toFixed(1)+'" r="6" fill="'+col+'" stroke="white" stroke-width="3"/>';}
- return '<svg class="upChart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+escapeText(o.label||'Chart')+'">'+g+'</svg>';
+ return '<svg class="upChart" data-p51x="'+escapeText(o.ex||'')+'" data-p51c="'+escapeText(JSON.stringify(o.pts.map(p=>[r1(X(p.x)),r1(Y(p.y)),p.x,p.raw!=null?p.raw:null,p.i!=null?p.i:null,p.pb?1:0,p.y])))+'" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+escapeText(o.label||'Chart')+'">'+g+'</svg>';
 }
 const chartW=()=>window.innerWidth<600?360:640;
 function niceStep(raw){const p=Math.pow(10,Math.floor(Math.log10(raw||1)));const n=raw/p;return (n<=1?1:n<=2?2:n<=2.5?2.5:n<=5?5:10)*p;}
@@ -2441,7 +2443,7 @@ function progressSection(){
   +(weighted?'<div class="seg upSeg">'+[['best','Best weight'],['e1rm','Est. 1-rep max'],['volume','Volume']].map(m=>'<button type="button" data-upm="'+m[0]+'" aria-pressed="'+(metric===m[0])+'">'+m[1]+'</button>').join('')+'</div>':'')
   +(last?'<div class="bigStat"><strong data-count="'+last.y+'">'+kgTxt(last.y)+unit+'</strong>'+(pts.length>1?'<span class="'+(change>=0?'up':'down')+'">'+(change>=0?'▲ ':'▼ ')+kgTxt(Math.abs(change))+unit+' since '+shortDate(new Date(first.x))+'</span>':'')+'</div>':'')
   +'<p class="secondary">'+what+'</p>'
-  +(pts.length?'<div class="chartBox">'+lineChart({pts,xl,pb:true,w:chartW(),h:chartW()<500?250:240,label:e.name+' progress'})+'</div>':'<p class="empty">No workouts with this exercise in this period. Pick a longer range.</p>')
+  +(pts.length?'<div class="chartBox">'+lineChart({pts,xl,pb:true,ex:P.id/*p51*/,w:chartW(),h:chartW()<500?250:240,label:e.name+' progress'})+'</div>':'<p class="empty">No workouts with this exercise in this period. Pick a longer range.</p>')
   +(pts.length===1?'<p class="secondary upOne">Log this exercise again to see your line.</p>':'')
   +'<div class="seg upSeg upRange">'+[[30,'1M'],[90,'3M'],[365,'1Y'],[0,'All']].map(r=>'<button type="button" data-upr="'+r[0]+'" aria-pressed="'+(P.range===r[0])+'">'+r[1]+'</button>').join('')+'</div></div>'
   +'<div><h3 class="upSub">Personal bests</h3><p class="secondary">Your best set for each exercise.</p><div class="pbList">'
@@ -3948,7 +3950,7 @@ const VI={/*s50*/'Scan barcode':'Quét mã vạch','Type the number':'Nhập s�
 };
 const MON_VI={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,sept:9,oct:10,nov:11,dec:12};
 const WD_VI={mon:'T2',tue:'T3',wed:'T4',thu:'T5',fri:'T6',sat:'T7',sun:'CN'};
-const VI_RULES=[/*m49*/[/^exercises$/,'bài tập'],[/^groups$/,'nhóm cơ'],[/^in 30 days$/,'trong 30 ngày'],[/^goal$/,'mục tiêu'],[/^Your weekly check-in is ready$/,'Tổng kết tuần đã sẵn sàng'],[/^Best: weigh in after waking, before breakfast\. The line shows a 7-day average, so one salty dinner won’t spoil it\.$/,'Tốt nhất: cân sau khi ngủ dậy, trước bữa sáng. Đường kẻ là trung bình 7 ngày, nên một bữa tối mặn không làm hỏng kết quả.'],[/^([▼▲]) ([\d.,]+) kg a week$/,(m,s,n)=>s+' '+n+' kg mỗi tuần'],[/^Goal ([\d.,]+) kg$/,(m,n)=>'Mục tiêu '+n+' kg'],[/^Change goal weight \(([\d.,]+) kg\)$/,(m,n)=>'Đổi cân nặng mục tiêu ('+n+' kg)'],[/^Heaviest set each workout\. 🏆 marks a new personal best\.$/,'Hiệp nặng nhất mỗi buổi. 🏆 là kỷ lục cá nhân mới.'],[/^best set · tap for history$/,'hiệp tốt nhất · chạm để xem lịch sử'],[/^weeks? in a row$/,'tuần liên tiếp'],[/^week of (\d+) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)$/,(m,d,k)=>'tuần từ '+d+'/'+(({Sept:9})[k]||(['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].indexOf(k)+1))],[/^(\d+) workouts? in the last 12 months$/,(m,n)=>n+' buổi tập trong 12 tháng qua'],[/^Take one progress photo a month \(below\)\. Each month becomes a page of your story, with your weight, waist, workouts and best lift\.$/,'Chụp một ảnh tiến bộ mỗi tháng (bên dưới). Mỗi tháng thành một trang trong câu chuyện của bạn, với cân nặng, vòng eo, số buổi tập và mức tạ tốt nhất.'],[/^Photos stay in this browser on this phone\. They are$/,'Ảnh chỉ nằm trong trình duyệt của máy này và'],[/^in backups, so they won’t move to a new phone\.$/,'có trong bản sao lưu, nên sẽ không chuyển sang máy mới.'],[/^not$/,'không'],/*m49end*//*hp47*/[/^A\ big\ plate\.\ NIN\ left\ carbs\ blank:\ worked\ out\ from\ the\ kcal\.$/,"Đĩa lớn. NIN để trống tinh bột: tính từ kcal."],[/^A\ big\ serving\ \(over\ 750\ kcal\):\ pick\ ½\ if\ yours\ was\ smaller\.$/,"Suất lớn (trên 750 kcal): chọn ½ nếu phần của bạn nhỏ hơn."],[/^A\ big\ serving\ with\ several\ fried\ spring\ rolls\.$/,"Suất lớn, có vài chiếc nem rán."],[/^A\ big\ serving\.$/,"Suất lớn."],[/^A\ small\ bread\ roll\.$/,"Ổ bánh mì nhỏ."],[/^A\ small\ serving\.$/,"Suất nhỏ."],[/^A\ whole\ fish\.$/,"Cả con cá."],[/^About\ one\ slice\.\ A\ whole\ medium\ bánh\ chưng\ is\ far\ more\.$/,"Khoảng một miếng. Cả chiếc bánh chưng vừa nhiều hơn nhiều."],[/^Average\ of\ 2\ Hải\ Phòng\ samples\.$/,"Trung bình 2 mẫu ở Hải Phòng."],[/^Average\ of\ 2\ NIN\ samples\.$/,"Trung bình 2 mẫu của NIN."],[/^Average\ of\ 3\ Hải\ Phòng\ samples\.$/,"Trung bình 3 mẫu ở Hải Phòng."],[/^Average\ of\ 4\ Hải\ Phòng\ samples\.$/,"Trung bình 4 mẫu ở Hải Phòng."],[/^Big\ plate\ with\ several\ nem\ cua\ bể\.$/,"Đĩa lớn, có nhiều nem cua bể."],[/^Carbs\ 51\ g:\ probably\ served\ with\ bread\ or\ noodles\.$/,"Tinh bột 51 g: có lẽ ăn kèm bánh mì hoặc bún."],[/^High\ protein\ for\ this\ dish\.$/,"Đạm cao so với món này."],[/^NIN\ left\ carbs\ blank:\ worked\ out\ from\ the\ kcal\.$/,"NIN để trống tinh bột: tính từ kcal."],[/^One\ big\ Asian\ pear\.$/,"Một quả lê lớn."],[/^Salt\ looks\ low\ for\ this\ dish\.$/,"Muối có vẻ thấp so với món này."],[/^Salt\ looks\ low:\ the\ mắm\ tôm\ dip\ is\ probably\ not\ counted\.\ Average\ of\ 4\ Hải\ Phòng\ samples\.$/,"Muối có vẻ thấp: có lẽ chưa tính bát mắm tôm. Trung bình 4 mẫu ở Hải Phòng."],[/^The\ whole\ dish\ for\ the\ table:\ pick\ your\ share\.$/,"Cả món cho cả bàn: chọn phần của bạn."],[/^The\ whole\ dish\ for\ the\ table:\ pick\ your\ share\.\ NIN\ left\ carbs\ blank:\ worked\ out\ from\ the\ kcal\.$/,"Cả món cho cả bàn: chọn phần của bạn. NIN để trống tinh bột: tính từ kcal."],[/^Very\ salty:\ the\ broth\ is\ counted\ in\ full\.$/,"Rất mặn: đã tính cả nước dùng."],[/^From\ Viện\ Dinh\ dưỡng\ \(NIN\):\ one\ serving\ as\ sold\ in\ Hải\ Phòng\.\ Grams\ are\ an\ estimate;\ sugar\ is\ not\ listed\.$/,"Theo Viện Dinh dưỡng (NIN): một suất như bán ở Hải Phòng. Số gram là ước tính; không có số liệu đường."],[/^From\ Viện\ Dinh\ dưỡng\ \(NIN\):\ one\ standard\ serving\ from\ its\ nationwide\ list\.\ Grams\ are\ an\ estimate;\ sugar\ is\ not\ listed\.$/,"Theo Viện Dinh dưỡng (NIN): một suất chuẩn trong danh sách toàn quốc. Số gram là ước tính; không có số liệu đường."],[/^‹ (Back|Search)$/,'‹ Tìm kiếm'],[/^grams$/,'gram'],[/^(\d+(?:½)?|½) (bowl|bowls|plate|plates|glass|glasses|serving|servings|piece|pieces|pot|pots) \(about (\d+(?:\.\d+)?) g\)$/,(m,n,u,g)=>n+' '+({bowl:'bát',bowls:'bát',plate:'đĩa',plates:'đĩa',glass:'cốc',glasses:'cốc',serving:'suất',servings:'suất',piece:'cái',pieces:'cái',pot:'hộp',pots:'hộp'})[u]+' (khoảng '+g+' g)'],[/^(1 dish to share|¼ dish|⅓ dish|½ dish) \(about (\d+(?:\.\d+)?) g\)$/,(m,u,g)=>({'1 dish to share':'Cả món','¼ dish':'¼ món','⅓ dish':'⅓ món','½ dish':'½ món'})[u]+' (khoảng '+g+' g)'],/*hp47end*//*f45*/[/^Set your goals and the rings fill up as you eat\.$/,'Đặt mục tiêu, các vòng sẽ đầy dần khi bạn ăn.'],[/^Change food$/i,m=>m===m.toUpperCase()?'SỬA MÓN':'Sửa món'],[/^Make my own version of this dish$/,'Tạo phiên bản riêng của món này'],[/^Delete$/,'Xoá'],[/^Save · (.+) kcal$/,'Lưu · $1 kcal'],[/^Sugar$/,'Đường'],[/^How much$/i,m=>m===m.toUpperCase()?'BAO NHIÊU':'Bao nhiêu'],[/^Meal$/i,m=>m===m.toUpperCase()?'BỮA':'Bữa'],[/^What’s in this estimate$/,'Món ước tính này gồm những gì'],[/^What's in this estimate$/,'Món ước tính này gồm những gì'],[/^Enter an amount above 0$/,'Nhập lượng lớn hơn 0'],[/^Plan for (Breakfast|Lunch|Dinner|Snacks) · (.+) kcal$/,(m,x,k)=>'Lên kế hoạch '+({Breakfast:'bữa sáng',Lunch:'bữa trưa',Dinner:'bữa tối',Snacks:'ăn vặt'})[x]+' · '+k+' kcal'],[/^Add to (Breakfast|Lunch|Dinner|Snacks) · (.+) kcal$/,(m,x,k)=>'Thêm vào '+({Breakfast:'bữa sáng',Lunch:'bữa trưa',Dinner:'bữa tối',Snacks:'ăn vặt'})[x]+' · '+k+' kcal'],[/^No goals yet$/,'Chưa có mục tiêu'],[/^Set my goals$/,'Đặt mục tiêu'],/*fx37*/[/^Today try$/,'Hôm nay thử'],[/^Not today$/,'Bỏ qua'],[/^Use (.+) kg for this set$/,'Dùng $1 kg cho hiệp này'],[/^Use (.+) kg$/,'Dùng $1 kg'],[/^Use (\d+) reps$/,'Dùng $1 lần'],[/^Use (\d+) s$/,'Dùng $1 giây'],
+const VI_RULES=[/*p51*/[/^Dots are your weigh-ins; the line is the 7-day average\.( Set a goal weight to see the finish line\.)?$/,(m,g)=>'Chấm là các lần cân; đường là trung bình 7 ngày.'+(g?' Đặt cân nặng mục tiêu để thấy vạch đích.':'')],[/^Set a goal weight$/,'Đặt cân nặng mục tiêu'],[/^(\d+) weeks?$/,'$1 tuần'],[/^(\d+) days?$/,'$1 ngày'],[/^(\d+) records?$/,'$1 kỷ lục'],[/^(since|ended) (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)$/,(m,a,d,mo)=>(a==='since'?'từ ':'đến ')+d+'/'+MON_VI[mo.toLowerCase()]],[/^Since (Mon|Tue|Wed|Thu|Fri|Sat|Sun), (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec) · (\d+) of 16 muscle areas trained$/,(m,w,d,mo,n)=>'Từ '+d+'/'+MON_VI[mo.toLowerCase()]+' · '+n+'/16 nhóm cơ đã tập'],[/^(January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})$/,(m,mo,y)=>'tháng '+MON_VI[mo.slice(0,3).toLowerCase()]+'/'+y],[/^(Mon|Wed|Fri)$/,m=>({Mon:'T2',Wed:'T4',Fri:'T6'})[m]],[/^(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)$/,m=>'Th'+MON_VI[m.toLowerCase()]],/*p51end*//*m49*/[/^exercises$/,'bài tập'],[/^groups$/,'nhóm cơ'],[/^in 30 days$/,'trong 30 ngày'],[/^goal$/,'mục tiêu'],[/^Your weekly check-in is ready$/,'Tổng kết tuần đã sẵn sàng'],[/^Best: weigh in after waking, before breakfast\. The line shows a 7-day average, so one salty dinner won’t spoil it\.$/,'Tốt nhất: cân sau khi ngủ dậy, trước bữa sáng. Đường kẻ là trung bình 7 ngày, nên một bữa tối mặn không làm hỏng kết quả.'],[/^([▼▲]) ([\d.,]+) kg a week$/,(m,s,n)=>s+' '+n+' kg mỗi tuần'],[/^Goal ([\d.,]+) kg$/,(m,n)=>'Mục tiêu '+n+' kg'],[/^Change goal weight \(([\d.,]+) kg\)$/,(m,n)=>'Đổi cân nặng mục tiêu ('+n+' kg)'],[/^Heaviest set each workout\. 🏆 marks a new personal best\.$/,'Hiệp nặng nhất mỗi buổi. 🏆 là kỷ lục cá nhân mới.'],[/^best set · tap for history$/,'hiệp tốt nhất · chạm để xem lịch sử'],[/^weeks? in a row$/,'tuần liên tiếp'],[/^week of (\d+) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)$/,(m,d,k)=>'tuần từ '+d+'/'+(({Sept:9})[k]||(['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].indexOf(k)+1))],[/^(\d+) workouts? in the last 12 months$/,(m,n)=>n+' buổi tập trong 12 tháng qua'],[/^Take one progress photo a month \(below\)\. Each month becomes a page of your story, with your weight, waist, workouts and best lift\.$/,'Chụp một ảnh tiến bộ mỗi tháng (bên dưới). Mỗi tháng thành một trang trong câu chuyện của bạn, với cân nặng, vòng eo, số buổi tập và mức tạ tốt nhất.'],[/^Photos stay in this browser on this phone\. They are$/,'Ảnh chỉ nằm trong trình duyệt của máy này và'],[/^in backups, so they won’t move to a new phone\.$/,'có trong bản sao lưu, nên sẽ không chuyển sang máy mới.'],[/^not$/,'không'],/*m49end*//*hp47*/[/^A\ big\ plate\.\ NIN\ left\ carbs\ blank:\ worked\ out\ from\ the\ kcal\.$/,"Đĩa lớn. NIN để trống tinh bột: tính từ kcal."],[/^A\ big\ serving\ \(over\ 750\ kcal\):\ pick\ ½\ if\ yours\ was\ smaller\.$/,"Suất lớn (trên 750 kcal): chọn ½ nếu phần của bạn nhỏ hơn."],[/^A\ big\ serving\ with\ several\ fried\ spring\ rolls\.$/,"Suất lớn, có vài chiếc nem rán."],[/^A\ big\ serving\.$/,"Suất lớn."],[/^A\ small\ bread\ roll\.$/,"Ổ bánh mì nhỏ."],[/^A\ small\ serving\.$/,"Suất nhỏ."],[/^A\ whole\ fish\.$/,"Cả con cá."],[/^About\ one\ slice\.\ A\ whole\ medium\ bánh\ chưng\ is\ far\ more\.$/,"Khoảng một miếng. Cả chiếc bánh chưng vừa nhiều hơn nhiều."],[/^Average\ of\ 2\ Hải\ Phòng\ samples\.$/,"Trung bình 2 mẫu ở Hải Phòng."],[/^Average\ of\ 2\ NIN\ samples\.$/,"Trung bình 2 mẫu của NIN."],[/^Average\ of\ 3\ Hải\ Phòng\ samples\.$/,"Trung bình 3 mẫu ở Hải Phòng."],[/^Average\ of\ 4\ Hải\ Phòng\ samples\.$/,"Trung bình 4 mẫu ở Hải Phòng."],[/^Big\ plate\ with\ several\ nem\ cua\ bể\.$/,"Đĩa lớn, có nhiều nem cua bể."],[/^Carbs\ 51\ g:\ probably\ served\ with\ bread\ or\ noodles\.$/,"Tinh bột 51 g: có lẽ ăn kèm bánh mì hoặc bún."],[/^High\ protein\ for\ this\ dish\.$/,"Đạm cao so với món này."],[/^NIN\ left\ carbs\ blank:\ worked\ out\ from\ the\ kcal\.$/,"NIN để trống tinh bột: tính từ kcal."],[/^One\ big\ Asian\ pear\.$/,"Một quả lê lớn."],[/^Salt\ looks\ low\ for\ this\ dish\.$/,"Muối có vẻ thấp so với món này."],[/^Salt\ looks\ low:\ the\ mắm\ tôm\ dip\ is\ probably\ not\ counted\.\ Average\ of\ 4\ Hải\ Phòng\ samples\.$/,"Muối có vẻ thấp: có lẽ chưa tính bát mắm tôm. Trung bình 4 mẫu ở Hải Phòng."],[/^The\ whole\ dish\ for\ the\ table:\ pick\ your\ share\.$/,"Cả món cho cả bàn: chọn phần của bạn."],[/^The\ whole\ dish\ for\ the\ table:\ pick\ your\ share\.\ NIN\ left\ carbs\ blank:\ worked\ out\ from\ the\ kcal\.$/,"Cả món cho cả bàn: chọn phần của bạn. NIN để trống tinh bột: tính từ kcal."],[/^Very\ salty:\ the\ broth\ is\ counted\ in\ full\.$/,"Rất mặn: đã tính cả nước dùng."],[/^From\ Viện\ Dinh\ dưỡng\ \(NIN\):\ one\ serving\ as\ sold\ in\ Hải\ Phòng\.\ Grams\ are\ an\ estimate;\ sugar\ is\ not\ listed\.$/,"Theo Viện Dinh dưỡng (NIN): một suất như bán ở Hải Phòng. Số gram là ước tính; không có số liệu đường."],[/^From\ Viện\ Dinh\ dưỡng\ \(NIN\):\ one\ standard\ serving\ from\ its\ nationwide\ list\.\ Grams\ are\ an\ estimate;\ sugar\ is\ not\ listed\.$/,"Theo Viện Dinh dưỡng (NIN): một suất chuẩn trong danh sách toàn quốc. Số gram là ước tính; không có số liệu đường."],[/^‹ (Back|Search)$/,'‹ Tìm kiếm'],[/^grams$/,'gram'],[/^(\d+(?:½)?|½) (bowl|bowls|plate|plates|glass|glasses|serving|servings|piece|pieces|pot|pots) \(about (\d+(?:\.\d+)?) g\)$/,(m,n,u,g)=>n+' '+({bowl:'bát',bowls:'bát',plate:'đĩa',plates:'đĩa',glass:'cốc',glasses:'cốc',serving:'suất',servings:'suất',piece:'cái',pieces:'cái',pot:'hộp',pots:'hộp'})[u]+' (khoảng '+g+' g)'],[/^(1 dish to share|¼ dish|⅓ dish|½ dish) \(about (\d+(?:\.\d+)?) g\)$/,(m,u,g)=>({'1 dish to share':'Cả món','¼ dish':'¼ món','⅓ dish':'⅓ món','½ dish':'½ món'})[u]+' (khoảng '+g+' g)'],/*hp47end*//*f45*/[/^Set your goals and the rings fill up as you eat\.$/,'Đặt mục tiêu, các vòng sẽ đầy dần khi bạn ăn.'],[/^Change food$/i,m=>m===m.toUpperCase()?'SỬA MÓN':'Sửa món'],[/^Make my own version of this dish$/,'Tạo phiên bản riêng của món này'],[/^Delete$/,'Xoá'],[/^Save · (.+) kcal$/,'Lưu · $1 kcal'],[/^Sugar$/,'Đường'],[/^How much$/i,m=>m===m.toUpperCase()?'BAO NHIÊU':'Bao nhiêu'],[/^Meal$/i,m=>m===m.toUpperCase()?'BỮA':'Bữa'],[/^What’s in this estimate$/,'Món ước tính này gồm những gì'],[/^What's in this estimate$/,'Món ước tính này gồm những gì'],[/^Enter an amount above 0$/,'Nhập lượng lớn hơn 0'],[/^Plan for (Breakfast|Lunch|Dinner|Snacks) · (.+) kcal$/,(m,x,k)=>'Lên kế hoạch '+({Breakfast:'bữa sáng',Lunch:'bữa trưa',Dinner:'bữa tối',Snacks:'ăn vặt'})[x]+' · '+k+' kcal'],[/^Add to (Breakfast|Lunch|Dinner|Snacks) · (.+) kcal$/,(m,x,k)=>'Thêm vào '+({Breakfast:'bữa sáng',Lunch:'bữa trưa',Dinner:'bữa tối',Snacks:'ăn vặt'})[x]+' · '+k+' kcal'],[/^No goals yet$/,'Chưa có mục tiêu'],[/^Set my goals$/,'Đặt mục tiêu'],/*fx37*/[/^Today try$/,'Hôm nay thử'],[/^Not today$/,'Bỏ qua'],[/^Use (.+) kg for this set$/,'Dùng $1 kg cho hiệp này'],[/^Use (.+) kg$/,'Dùng $1 kg'],[/^Use (\d+) reps$/,'Dùng $1 lần'],[/^Use (\d+) s$/,'Dùng $1 giây'],
 [/^Stay at (.+) kg$/,'Giữ $1 kg'],[/^(\d+) reps$/,'$1 lần'],[/^last time at (.+) kg$/,'lần trước $1 kg'],[/^last time$/,'lần trước'],
 [/^Easy week: about 15% lighter and one set fewer, so you come back stronger\.$/,'Tuần nhẹ: nhẹ hơn khoảng 15% và bớt một hiệp, để bạn trở lại khoẻ hơn.'],
 [/^You held every set for (\d+) s or more\. Add (\d+) seconds\.$/,'Bạn đã giữ mỗi hiệp $1 giây trở lên. Thêm $2 giây.'],
@@ -4233,7 +4235,7 @@ const recTxt=(id,s)=>UP.setText?UP.setText(id,s):(s.kg>0?kgTxt(s.kg)+' kg × '+s
 const shortD=d=>new Date(d).toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric'});
 function otherRecords(){
  const out=[];const asc=U2.histAsc?U2.histAsc():[];
- const st=U2.weekStreaks?U2.weekStreaks():{best:0};
+ const st=window.fbProg51&&fbProg51.on('weeks')?fbProg51.weeks():U2.weekStreaks?U2.weekStreaks():{best:0};/*p51*/
  if(st.best>0)out.push(['flame',plural(st.best,'week','weeks'),'Longest streak','weeks in a row',false]);
  const wk={};asc.forEach(h=>{const d=new Date(h.date);const k=dk(addDays(d,-((d.getDay()+6)%7)));const v=(h.items||[]).reduce((n,x)=>n+(x.sets||[]).reduce((m,s)=>m+(Number(s.kg)||0)*(Number(s.amount)||0),0),0);wk[k]=(wk[k]||0)+v;});
  const bw=Object.entries(wk).sort((a,b)=>b[1]-a[1])[0];
@@ -4932,7 +4934,7 @@ function openTodayEdit(){
 document.addEventListener('click',ev=>{
  const b=ev.target.closest&&ev.target.closest('[data-u4today],[data-u4tc],[data-u4weigh]');if(!b)return;
  try {
-  if(b.dataset.u4weigh){setTimeout(()=>{bodyPane='weight';const i=$('upWKg');if(i){i.scrollIntoView({block:'center'});i.focus({preventScroll:true});}},150);return;}
+  if(b.dataset.u4weigh){setTimeout(()=>{fbPane51('weight');/*p51*/const i=$('upWKg');if(i){i.scrollIntoView({block:'center'});i.focus({preventScroll:true});}},150);return;}
   if(b.dataset.u4today==='more'){todayAll=!todayAll;render();return;}
   if(b.dataset.u4today==='edit'){openTodayEdit();return;}
   if(b.dataset.u4tc){const c=cfg();c.today[b.dataset.u4tc]=!c.today[b.dataset.u4tc];saveCfg(c);openTodayEdit();if(view()==='today')render();}
@@ -5060,8 +5062,11 @@ document.addEventListener('click',ev=>{
   setTimeout(()=>{const w=document.querySelector('#log > section.week');if(w)w.scrollIntoView({block:'start'});},450);
  } catch(err){ fbError('opening My muscles',err); }
 });
-let bodyPane='weight';
+/*p51*/const now51=()=>{let v=null;try{v=JSON.parse(localStorage.getItem('formbook-prog51-v1')||'null');}catch{/* expected: storage blocked or damaged settings; build/prog51 reports it */}return !v||typeof v!=='object'||(v.on&&typeof v.on.now==='boolean'?v.on.now:v.all!==false);};
+let bodyPane=now51()?'now':'weight';
+window.fbPane51=(k,quiet)=>{if(k){bodyPane=k;if(!quiet&&view()==='body')bodyHook($('bodylog'));}return bodyPane;};
 const BODY_PANES=[['weight','Weight','Cân nặng'],['body','Body','Cơ thể'],['lifts','Lifts','Sức mạnh'],['records','Records','Kỷ lục']];/*td25*/
+const bodyPanes=()=>now51()?[['now','Now','Hiện tại'],...BODY_PANES]:BODY_PANES;/*p51*/
 function bodyHook(el){
  if(!el||!el.querySelector('.bodyGrid'))return;
  if(classic()){const sg=$('u4BodySeg');if(sg)sg.remove();delete el.dataset.u4b;return;}
@@ -5070,7 +5075,7 @@ function bodyHook(el){
  if(cols[0]){tag(cols[0].children[0],'weight');tag(cols[0].children[1],'weight');}
  if(cols[1]){tag(cols[1].children[0],'body')/*td25*/;tag(cols[1].children[1],'weight');}
  tag($('u3Rec'),'records');tag($('u3Story'),'body');tag($('u2Photos'),'body');/*td25*/
- if(!el.querySelector(':scope > .u4Seg')){const h=el.querySelector(':scope > .sectionHead');if(h)h.insertAdjacentHTML('afterend',paneSeg('u4BodySeg',BODY_PANES,bodyPane));else el.insertAdjacentHTML('afterbegin',paneSeg('u4BodySeg',BODY_PANES,bodyPane));}
+ if(!el.querySelector(':scope > .u4Seg')){const h=el.querySelector(':scope > .sectionHead');if(h)h.insertAdjacentHTML('afterend',paneSeg('u4BodySeg',bodyPanes(),bodyPane));else el.insertAdjacentHTML('afterbegin',paneSeg('u4BodySeg',bodyPanes(),bodyPane));}
  el.querySelectorAll('#u4BodySeg [data-u4pane]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.u4pane===bodyPane)));
  el.dataset.u4b=bodyPane;progLog();/*td25*/
  /* tap a weigh-in to change it */
@@ -5477,6 +5482,7 @@ try { start4(); } catch(err){ fbError('starting Trucefit 2.2 (easy to use)',err)
   check(THEME,v=>bkIsObj(v)&&typeof v.t==='string','Theme setting');
   check(PLATES,v=>bkIsObj(v)&&Array.isArray(v.have),'Plate settings');
   check('formbook-checkin-v1',bkIsObj,'Weekly check-in note');
+  check('formbook-prog51-v1',v=>bkIsObj(v)&&(v.on===undefined||bkIsObj(v.on)),'Progress settings');/*p51*/
   check('formbook-prog-v1',v=>bkIsObj(v)&&bkIsObj(v.rules),'Progression settings');
   check('formbook-badges-v1',v=>bkIsObj(v)&&bkIsObj(v.seen),'Badges');
   check('formbook-remind-v1',bkIsObj,'Reminder settings');
@@ -6023,7 +6029,7 @@ catch(err){ fbError('starting the movement study',err); }
 
 render();
 </script>
-<script type="application/json" id="foodData" data-pack="packs/food-2.50.261222.json"></script><script>/* Formbook Food tab: food search, portions, daily calories, protein, carbs, fat, free sugar and salt.
+<script type="application/json" id="foodData" data-pack="packs/food-2.51.261223.json"></script><script>/* Formbook Food tab: food search, portions, daily calories, protein, carbs, fat, free sugar and salt.
    Food data: FSANZ AUSNUT 2023 and AFCD Release 3 (per 100 g), plus Formbook's Vietnamese recipe estimates.
    Saved in localStorage 'formbook-food-v1'. Uses $, escapeText, notice and fbError from the main script. */
 (function(){ /* wrapped so food names never clash with other Formbook scripts; only renderFoodTab and FOOD_LIST are global */
@@ -6490,7 +6496,7 @@ function renderTarget(){
  ['tSex','tAge','tHeight','tWeight','tAct'].forEach(id=>$(id).addEventListener('input',fill));
  $('tKcal').addEventListener('input',()=>{tgtManual=true;show();});
  $('tGoalSeg').addEventListener('click',ev=>{const b=ev.target.closest('[data-goal]');if(!b)return;$('tGoalSeg').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));fill();});
- if(!tg||fromLog)fill();else show();
+ if(!tg||(fromLog&&!tg.burn/*p51: a goal from your real burn is not swapped back for the formula*/))fill();else show();
  $('tSave').onclick=()=>{
   const k=+$('tKcal').value, p=prof();
   if(!(k>=800&&k<=6000)){notice('Enter daily calories between 800 and 6,000');return;}
@@ -6921,10 +6927,10 @@ function renderFoodTab(){
  const fc=document.getElementById('foodCreditsClose'); if(fc) fc.addEventListener('click',()=>$('foodCreditsDlg').close());}
 window.renderFoodTab=renderFoodTab; window.FOOD_LIST=FOOD_LIST;
 /* 2.0: the welcome steps put favourite foods first in Recent */
-window.fbFood={/*s50*/scan:{open:m=>openScan(m),meal:()=>scanMeal,dlg:()=>scanDlg(),camera:()=>{const d=scanDlg();if(!d.open)d.showModal();scanView('camera');startCamera();},stop:()=>stopCamera(),get:c=>food.scans.find(x=>x&&x.code===c)||null,all:()=>food.scans.slice(),lookup:c=>lookupBarcode(String(c))},/*f43*/f43:(()=>{const info=f=>{const o=unitOptions(f)[0],q=o.v==='g'||o.v==='ml'?100:1;return {id:f.i,name:foodName(f),serve:o.v==='g'?'100 g':o.v==='ml'?'100 ml':o.label,kcal:nutrientsFor(f,q*o.grams).e};};const nextT=()=>{let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));return t;};const done=(ts,text)=>{persistFood();refreshDay();showUndo(text,{day:foodDay,added:ts});};return {search:(q,n)=>{q=foodNorm(String(q||'').trim());return q?rankFoods(FOOD_LIST,q).slice(0,n||5).map(info):[];},recent:n=>food.recent.map(id=>foodById.get(id)).filter(Boolean).slice(0,n||4).map(info),meal:()=>defaultMeal(),add:(id,meal)=>{const f=foodById.get(id);if(!f)throw new Error('food '+id+' not found');const o=unitOptions(f)[0],q=o.v==='g'||o.v==='ml'?100:1,grams=q*o.grams,nu=nutrientsFor(f,grams);const e={t:nextT(),id,n:foodName(f),meal:MEALS.includes(meal)?meal:defaultMeal(),label:o.v==='g'?'100 g':o.v==='ml'?'100 ml':o.label,grams:Math.round(grams*10)/10,q,u:o.v};for(const k of ['e','p','c','f','s','na'])e[k]=Math.round(nu[k]*10)/10;(food.days[foodDay]=food.days[foodDay]||[]).push(e);food.recent=[id,...food.recent.filter(x=>x!==id)].slice(0,30);done([e.t],'Added '+e.n.split(' (')[0]+' · '+fmt(e.e)+' kcal');return e;},addItems:(meal,items)=>{const l=(food.days[foodDay]=food.days[foodDay]||[]),ts=[];let t=nextT();(items||[]).forEach(it=>{if(!it||!it.id)return;const e=Object.assign({},it,{t,meal});delete e.sp;l.push(e);ts.push(t);t++;});if(!ts.length)return 0;food.recent=[...new Set([...items.map(x=>x.id),...food.recent])].slice(0,30);done(ts,'Added '+ts.length+(ts.length===1?' food':' foods')+' · '+fmt(items.reduce((a,x)=>a+(x.e||0),0))+' kcal');return ts.length;},pick:(id,meal)=>{openSheet({meal:MEALS.includes(meal)?meal:defaultMeal()});showPortion(id);}};})(),day:()=>foodDay,/*b20*/refresh:()=>{if(foodBuilt)refreshDay();},dropT:(d,ts)=>{const l=food.days[d]||[];const n=l.length;food.days[d]=l.filter(e=>!(e&&ts.includes(e.t)));if(!food.days[d].length)delete food.days[d];if(n!==(food.days[d]||[]).length){persistFood();if(foodBuilt&&d===foodDay)refreshDay();}},putBack:(d,items)=>{const l=food.days[d]=food.days[d]||[];items.forEach(x=>{if(x&&!l.some(e=>e&&e.t===x.t))l.push(x);});l.sort((a,b)=>a.t-b.t);persistFood();if(foodBuilt&&d===foodDay)refreshDay();},/*nvcopy*/copyDay:(from,to)=>{const src=(food.days[from]||[]).filter(e=>e&&!e.sp);if(!src.length||from===to)return 0;let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));const l=food.days[to]=food.days[to]||[],added=[];src.forEach(e=>{l.push(Object.assign({},e,{t}));added.push(t);t++;});persistFood();if(foodBuilt&&to===foodDay)refreshDay();if(typeof showUndo==='function')showUndo(src.length+(src.length===1?' food':' foods')+' copied from yesterday',{day:to,added});return src.length;},list:d=>food.days[d]||[],suppSet:(d,sp,x)=>{const l=food.days[d]=food.days[d]||[];const i=l.findIndex(e=>e&&e.sp===sp);if(i>=0)l.splice(i,1);if(x){let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));l.push(Object.assign({t,sp,id:'supp:'+sp,meal:'Snacks',grams:0,q:1,u:'serve',s:0,na:0},x));}if(!l.length)delete food.days[d];persistFood();if(foodBuilt&&d===foodDay)refreshDay();},hasTarget:()=>!!food.target,/*fv*/target:()=>food.target,water:()=>loadWater(),goal:()=>food.target&&food.target.prof?Number(food.target.prof.goal):null,favourites:ids=>{const ok=ids.filter(id=>foodById.has(id));if(!ok.length)return 0;food.recent=[...ok,...food.recent.filter(x=>!ok.includes(x))].slice(0,30);persistFood();return ok.length;}};
+window.fbFood={/*p51*/setGoal:(kcal,goal,kg)=>{const old=food.target?JSON.parse(JSON.stringify(food.target)):null,p=Object.assign({},old&&old.prof,{goal});if(kg>0)p.weight=kg;food.target=Object.assign(targetFromKcal(kcal,kg>0?kg:0,goal),{prof:p,at:new Date().toISOString(),burn:1});persistFood();if(foodBuilt)renderTotals();return old;},putGoal:o=>{food.target=o;persistFood();if(foodBuilt)renderTotals();},guess:p=>p&&p.age>0&&p.height>0&&p.weight>0&&p.activity>0?estimateKcal(Object.assign({},p,{goal:0})):0,/*s50*/scan:{open:m=>openScan(m),meal:()=>scanMeal,dlg:()=>scanDlg(),camera:()=>{const d=scanDlg();if(!d.open)d.showModal();scanView('camera');startCamera();},stop:()=>stopCamera(),get:c=>food.scans.find(x=>x&&x.code===c)||null,all:()=>food.scans.slice(),lookup:c=>lookupBarcode(String(c))},/*f43*/f43:(()=>{const info=f=>{const o=unitOptions(f)[0],q=o.v==='g'||o.v==='ml'?100:1;return {id:f.i,name:foodName(f),serve:o.v==='g'?'100 g':o.v==='ml'?'100 ml':o.label,kcal:nutrientsFor(f,q*o.grams).e};};const nextT=()=>{let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));return t;};const done=(ts,text)=>{persistFood();refreshDay();showUndo(text,{day:foodDay,added:ts});};return {search:(q,n)=>{q=foodNorm(String(q||'').trim());return q?rankFoods(FOOD_LIST,q).slice(0,n||5).map(info):[];},recent:n=>food.recent.map(id=>foodById.get(id)).filter(Boolean).slice(0,n||4).map(info),meal:()=>defaultMeal(),add:(id,meal)=>{const f=foodById.get(id);if(!f)throw new Error('food '+id+' not found');const o=unitOptions(f)[0],q=o.v==='g'||o.v==='ml'?100:1,grams=q*o.grams,nu=nutrientsFor(f,grams);const e={t:nextT(),id,n:foodName(f),meal:MEALS.includes(meal)?meal:defaultMeal(),label:o.v==='g'?'100 g':o.v==='ml'?'100 ml':o.label,grams:Math.round(grams*10)/10,q,u:o.v};for(const k of ['e','p','c','f','s','na'])e[k]=Math.round(nu[k]*10)/10;(food.days[foodDay]=food.days[foodDay]||[]).push(e);food.recent=[id,...food.recent.filter(x=>x!==id)].slice(0,30);done([e.t],'Added '+e.n.split(' (')[0]+' · '+fmt(e.e)+' kcal');return e;},addItems:(meal,items)=>{const l=(food.days[foodDay]=food.days[foodDay]||[]),ts=[];let t=nextT();(items||[]).forEach(it=>{if(!it||!it.id)return;const e=Object.assign({},it,{t,meal});delete e.sp;l.push(e);ts.push(t);t++;});if(!ts.length)return 0;food.recent=[...new Set([...items.map(x=>x.id),...food.recent])].slice(0,30);done(ts,'Added '+ts.length+(ts.length===1?' food':' foods')+' · '+fmt(items.reduce((a,x)=>a+(x.e||0),0))+' kcal');return ts.length;},pick:(id,meal)=>{openSheet({meal:MEALS.includes(meal)?meal:defaultMeal()});showPortion(id);}};})(),day:()=>foodDay,/*b20*/refresh:()=>{if(foodBuilt)refreshDay();},dropT:(d,ts)=>{const l=food.days[d]||[];const n=l.length;food.days[d]=l.filter(e=>!(e&&ts.includes(e.t)));if(!food.days[d].length)delete food.days[d];if(n!==(food.days[d]||[]).length){persistFood();if(foodBuilt&&d===foodDay)refreshDay();}},putBack:(d,items)=>{const l=food.days[d]=food.days[d]||[];items.forEach(x=>{if(x&&!l.some(e=>e&&e.t===x.t))l.push(x);});l.sort((a,b)=>a.t-b.t);persistFood();if(foodBuilt&&d===foodDay)refreshDay();},/*nvcopy*/copyDay:(from,to)=>{const src=(food.days[from]||[]).filter(e=>e&&!e.sp);if(!src.length||from===to)return 0;let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));const l=food.days[to]=food.days[to]||[],added=[];src.forEach(e=>{l.push(Object.assign({},e,{t}));added.push(t);t++;});persistFood();if(foodBuilt&&to===foodDay)refreshDay();if(typeof showUndo==='function')showUndo(src.length+(src.length===1?' food':' foods')+' copied from yesterday',{day:to,added});return src.length;},list:d=>food.days[d]||[],suppSet:(d,sp,x)=>{const l=food.days[d]=food.days[d]||[];const i=l.findIndex(e=>e&&e.sp===sp);if(i>=0)l.splice(i,1);if(x){let t=Date.now();Object.values(food.days).forEach(a=>(a||[]).forEach(e=>{if(e&&e.t>=t)t=e.t+1;}));l.push(Object.assign({t,sp,id:'supp:'+sp,meal:'Snacks',grams:0,q:1,u:'serve',s:0,na:0},x));}if(!l.length)delete food.days[d];persistFood();if(foodBuilt&&d===foodDay)refreshDay();},hasTarget:()=>!!food.target,/*fv*/target:()=>food.target,water:()=>loadWater(),goal:()=>food.target&&food.target.prof?Number(food.target.prof.goal):null,favourites:ids=>{const ok=ids.filter(id=>foodById.has(id));if(!ok.length)return 0;food.recent=[...ok,...food.recent.filter(x=>!ok.includes(x))].slice(0,30);persistFood();return ok.length;}};
 if(view()==='food') render();
 })();
-</script><script type="text/plain" id="zxingLib" data-pack="packs/zxing-2.50.261222.js"></script><script type="text/plain" id="zxing-license">ZXing for JavaScript (@zxing/library 0.23.0), https://github.com/zxing-js/library
+</script><script type="text/plain" id="zxingLib" data-pack="packs/zxing-2.51.261223.js"></script><script type="text/plain" id="zxing-license">ZXing for JavaScript (@zxing/library 0.23.0), https://github.com/zxing-js/library
 Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -9724,7 +9730,7 @@ const INFO={
  library:['Learn','Học','Every exercise with pictures and how-to steps. Search, pick a muscle group, or tap ▶ to watch one rep.','Tất cả bài tập kèm hình ảnh và hướng dẫn. Tìm kiếm, chọn nhóm cơ, hoặc chạm ▶ để xem một lần tập.'],
  workout:['Train','Tập','Start a workout, log each set and rest in between. Charts and History show how you are going.','Bắt đầu buổi tập, ghi từng hiệp và nghỉ giữa các hiệp. Biểu đồ và Lịch sử cho thấy tiến bộ của bạn.'],
  food:['Food','Ăn uống','Write down what you eat and drink. The rings show how many calories and how much protein you have left today.','Ghi lại món ăn và đồ uống. Vòng tròn cho biết bạn còn bao nhiêu calo và chất đạm hôm nay.'],
- body:['Progress','Tiến bộ','Track your weight, measurements, photos and best lifts over time.','Theo dõi cân nặng, số đo, ảnh và thành tích tốt nhất theo thời gian.']
+ body:['Progress','Tiến bộ','Now tells you if you are on track. The other tabs show your weight, body, lifts and records over time. Slide your finger on any chart to see a day.','Mục Hiện tại cho biết bạn có đúng hướng không. Các mục khác cho thấy cân nặng, cơ thể, bài tập và kỷ lục theo thời gian. Trượt ngón tay trên biểu đồ để xem từng ngày.']
 };
 function infoBtn(){
  const t=$('title');if(!t||t.querySelector('.nvInfo'))return;
@@ -9926,10 +9932,10 @@ function keys(){
  /* This week muscle map */
  const wk=document.querySelector('#log section.week');
  if(wk){
-  const want=vi()+'|'+keyHid('week');let k=wk.querySelector('[data-nvkey="week"]');
+  const want=vi()+'|'+keyHid('week')+'|'+heatRange+'|'+(window.fbLook&&fbLook.cfg().glow);/*p51*/let k=wk.querySelector('[data-nvkey="week"]');
   if(!k||k.dataset.w!==want){if(k)k.remove();
-   const body='<div class="nvKeyG">'+sw('#d6301c',T('Main muscle','Cơ chính'))+'<span><i class="nvHat"></i>'+T('Helped','Hỗ trợ')+'</span>'+sw('#b9babd',T('Not trained yet','Chưa tập'))+'</div>'
-    +'<div class="nvGrad"><small>'+T('1 set','1 hiệp')+'</small><i></i><small>'+T('10+ sets','10+ hiệp')+'</small></div><p class="nvKeyP">'+T('Darker red = more sets this week.','Đỏ đậm hơn = nhiều hiệp hơn trong tuần.')+'</p>';
+   const body='<div class="nvKeyG">'+sw('#d6301c',T('Main muscle','Cơ chính'))+'<span><i class="nvHat"></i>'+T('Helped','Hỗ trợ')+'</span>'+sw('#b9babd',T('Not trained yet','Chưa tập'))+(window.fbLook&&fbLook.cfg().glow?sw('#d2ff3c',T('Quick flash: trained today','Nháy sáng: tập hôm nay')):'')/*p51*/+'</div>'
+    +'<div class="nvGrad"><small>'+T('1 set','1 hiệp')+'</small><i></i><small>'+heatFull()+T('+ sets','+ hiệp')+'</small></div><p class="nvKeyP">'+T('Darker red = more sets'+(heatRange==='week'?' this week.':heatRange==='month'?' this month.':' this year.'),'Đỏ đậm hơn = nhiều hiệp hơn'+(heatRange==='week'?' trong tuần.':heatRange==='month'?' trong tháng.':' trong năm.'))/*p51*/+'</p>';
    const bodies=wk.querySelector('.bodies');
    if(bodies)bodies.insertAdjacentHTML('afterend',keyBox('week',T('What the colours mean','Ý nghĩa màu sắc'),body));else wk.insertAdjacentHTML('beforeend',keyBox('week',T('What the colours mean','Ý nghĩa màu sắc'),body));
    const n=wk.querySelector('[data-nvkey="week"]');if(n)n.dataset.w=want;wk.classList.add('nvKeyed');
@@ -11081,7 +11087,7 @@ document.addEventListener('click',ev=>{
   else if(k==='weigh')weighGo();
  }catch(err){fbError('using a Simple mode button',err);}
 });
-function weighGo(){go('body');setTimeout(()=>{const i=document.querySelector('#bodylog input[type=number],#bodylog input');if(i){i.scrollIntoView({block:'center'});if(!coarse())i.focus();}},500);}
+function weighGo(){if(window.fbPane51)fbPane51('weight',true);/*p51*/go('body');setTimeout(()=>{const i=document.querySelector('#bodylog input[type=number],#bodylog input');if(i){i.scrollIntoView({block:'center'});if(!coarse())i.focus();}},500);}
 /* Simple mode Train: one exercise at a time (Focus mode) as soon as a workout is going */
 let focusFor='';
 function simpleTrain(){
@@ -11832,7 +11838,7 @@ function startSw(){
  }).catch(err=>report('saving Trucefit for offline use',err));
 }
 /* "What's new" after an update (both links) */
-const NOTES={/*s50*/'2.50':[['Food: a Scan button in the “What did you eat?” box. The camera keeps a list of this shopping trip, with a torch on phones that have one','Ăn uống: nút Quét trong ô “Bạn đã ăn gì?”. Máy ảnh giữ danh sách chuyến mua sắm, có đèn pin nếu máy hỗ trợ'],['A scan shows a big card to read in the aisle: kcal per pack, traffic lights, Nutri-Score and how processed. Add it only if you want','Quét xong hiện thẻ lớn dễ đọc: kcal mỗi gói, đèn giao thông, Nutri-Score và mức chế biến. Chỉ thêm khi bạn muốn'],['Compare 2 or 3 packets side by side, and set things to avoid (allergies, pork, MSG) for a red warning. Switches: Me › Look and text','So sánh 2 hoặc 3 gói, và chọn thứ cần tránh (dị ứng, thịt heo, bột ngọt) để được cảnh báo đỏ. Công tắc: Tôi › Giao diện và chữ']],/*m49*/'2.49':[['Learn: smooth scrolling and quick taps; search, Filter and Grid / List in one row that stays at the top','Học: cuộn mượt, chạm là có ngay; ô tìm, Lọc và Lưới / Danh sách trên một hàng luôn ở đầu trang'],['On your phone: slim page titles, Reps and Weight side by side, bigger buttons and clearer tabs that slide away while you scroll','Trên điện thoại: tiêu đề gọn, số lần và mức tạ cạnh nhau, nút to hơn, thanh dưới dễ đọc và tự ẩn khi cuộn'],['While you type a search the box moves to the top. Switches: Me › Look and text › Look and motion','Khi bạn gõ tìm kiếm, ô tìm lên đầu trang. Công tắc: Tôi › Giao diện và chữ › Giao diện và chuyển động']],/*hp48*/'2.48':[['Food: 472 more NIN dishes from all over Vietnam: phở, bún bò Huế, hủ tiếu, bánh xèo, canh chua cá lóc, cơm suất and more. Hotpots and whole ducks let you pick your share (¼, ⅓, ½)','Ăn uống: thêm 472 món NIN khắp Việt Nam: phở, bún bò Huế, hủ tiếu, bánh xèo, canh chua cá lóc, cơm suất và nhiều món khác. Lẩu và vịt cả con: chọn phần của bạn (¼, ⅓, ½)']],/*hp47*/'2.47':[['Food: 131 Hải Phòng dishes from Vietnam’s National Institute of Nutrition (tagged NIN): bánh đa cua, bún cá cay, bún tôm, xôi, bánh mỳ cay and more','Ăn uống: 131 món Hải Phòng theo Viện Dinh dưỡng (nhãn NIN): bánh đa cua, bún cá cay, bún tôm, xôi, bánh mỳ cay và nhiều món khác']],/*f43*/'2.43':[['Food: a big “kcal left” ring, your meals as 4 tiles, one line per food (swipe left to remove) and swipe cards for the details','Ăn uống: vòng lớn “kcal còn lại”, bữa ăn thành 4 ô, mỗi món một dòng (vuốt trái để xoá) và thẻ vuốt cho chi tiết'],['Food: a “What did you eat?” box at the top, water in one row and a tidier bottom','Ăn uống: ô “Bạn đã ăn gì?” ở đầu trang, nước trên một hàng và phần cuối gọn hơn'],['Food: your usual meal in one tap, a stamp for each meal and a food streak','Ăn uống: bữa quen một chạm, dấu cho mỗi bữa và chuỗi ngày ăn đủ']],/*f43b*/'2.46':[['Food and Learn: the search box glows when you open the tab, so it is easy to find (switch in Me › Look)','Ăn uống và Học: ô tìm kiếm sáng lên khi mở trang để dễ thấy (công tắc trong Tôi › Giao diện)']],/*e42*/'2.42':[['Train: a ✕ to leave a workout (keep it for later, clear it or finish it), and a plan preview before you start','Tập: nút ✕ để rời buổi tập (để dành, xoá hoặc kết thúc), và xem trước giáo án trước khi bắt đầu'],['Train: only the exercise you are on is open; after its last set the next one opens, and finished ones move to a Done list','Tập: chỉ mở bài đang tập; sau hiệp cuối bài tiếp theo tự mở, bài đã xong chuyển xuống nhóm Xong'],['Train: Rest, Focus and More instead of a row of buttons, a ⋯ menu on the card, a one-line top bar (tap the name for the list) and tabs that hide while you scroll. Today says when a plan is not started','Tập: Nghỉ, Tập trung và Thêm thay cho hàng nút, menu ⋯ trên thẻ, thanh trên một dòng (chạm tên để xem danh sách) và các tab ẩn khi cuộn. Hôm nay ghi rõ khi giáo án chưa bắt đầu']],/*i40*/'2.41':[['New exercise: Iso-lateral machine row (the Hammer Strength row). Find it in Learn › Back or search "hammer"','Bài mới: Iso-lateral machine row (máy kéo Hammer Strength). Tìm ở Học › Lưng hoặc gõ "hammer"'],['It has man and woman drawings and a Movement study: Reach, Pull, Row','Có hình vẽ nam và nữ cùng phần Xem động tác']],/*g39*/'2.39':[['New pictures: ink seal badges, plan covers, friendly empty screens and drawings of gear','Hình mới: huy hiệu con dấu mực, hình giáo án, màn hình trống thân thiện và hình dụng cụ'],['Me › You › Picture: pick a zodiac animal or a family face. Shared pictures can get a lotus or lantern frame','Tôi › Bạn › Hình: chọn con giáp hoặc gương mặt gia đình. Ảnh chia sẻ có thể có khung sen hoặc đèn lồng'],['Today changes for Tết, Trung Thu, Christmas and summer. Switches in Me › Look › Pictures','Hôm nay đổi hình dịp Tết, Trung Thu, Giáng sinh và mùa hè. Bật tắt ở Tôi › Giao diện › Hình ảnh']],/*s38*/'2.38':[['Safe shield: the Backup pill turns green, amber or red. Tap it to see what keeps your data safe','Khiên an toàn: nút Sao lưu chuyển xanh, vàng hoặc đỏ. Chạm để xem điều gì giữ dữ liệu an toàn'],['Me › Your data: Health check, Go back in time (7 daily copies) and Moving to a new phone','Tôi › Dữ liệu: Kiểm tra ứng dụng, Quay lại thời gian (7 bản sao hằng ngày) và Chuyển sang điện thoại mới'],['Typo guard: 725 kg instead of 72.5? Trucefit asks before saving. Plan cards show the exercise pictures','Chặn gõ nhầm: 725 kg thay vì 72.5? Trucefit hỏi trước khi lưu. Thẻ giáo án có hình bài tập']],/*fx37*/'2.37':[['Train fixes from a full check on phones, tablets and computers: Undo no longer covers Log set, extra sets wrap onto a new row, the rest bar and Focus fit small phones with big words, and the coach tips under each exercise are in Vietnamese','Sửa lỗi tab Tập sau khi kiểm tra trên điện thoại, máy tính bảng và máy tính: nút Hoàn tác không che nút Ghi hiệp, hiệp thêm xuống dòng mới, thanh nghỉ và chế độ Tập trung vừa màn hình nhỏ khi chữ to, và gợi ý dưới mỗi bài tập đã có tiếng Việt']],/*t35*/'2.35':[['Train: during a workout the exercise comes first, with a strip to jump between exercises, round set stamps you can tap to fix, and Undo on the rest bar','Tập: khi đang tập, bài tập lên đầu, có dải để chuyển bài, con dấu cho mỗi hiệp (chạm để sửa) và nút Hoàn tác trên thanh nghỉ'],['Train: a big rest screen with what comes next, a small form picture with one tip, and Train turns dark while you train','Tập: màn hình nghỉ lớn kèm bài tiếp theo, hình kỹ thuật nhỏ với một mẹo, và tab Tập chuyển tối khi đang tập'],['Train: your next plan comes first, 20/30/45 min buttons when you are short on time, “Something hurts?”, and a reminder to finish a forgotten workout. Switch any of it off in Me › Look','Tập: giáo án tiếp theo lên đầu, nút 20/30/45 phút khi ít thời gian, “Có chỗ đau?”, và nhắc kết thúc buổi tập bị quên. Tắt bất kỳ mục nào trong Tôi › Giao diện']],/*t35*/'2.36':[['Train: Focus mode’s rest screen says what it is for, labels the workout clock and shows extra sets as “Extra set”; on a computer the set stamps and the reps and weight boxes line up','Tập: màn hình nghỉ của chế độ Tập trung ghi rõ công dụng, có nhãn cho đồng hồ buổi tập và ghi “Hiệp thêm” cho hiệp thêm; trên máy tính con dấu hiệp và ô số lần, mức tạ thẳng hàng']],/*fv*/'2.34':[['Food: meals come first, with short dish names and a protein / carbs / fat bar under each food','Ăn uống: các bữa lên đầu, tên món ngắn gọn và thanh đạm / tinh bột / béo dưới mỗi món'],['Food: the calorie ring shows each meal, plus salt and sugar gauges that tell you where the salt came from','Ăn uống: vòng calo chia theo bữa, thêm đồng hồ muối và đường cho biết muối đến từ món nào'],['Food: water is a bottle you can tap, and an ink stamp lands when you reach your protein or water goal','Ăn uống: nước là một chai bạn chạm để thêm, và có con dấu khi bạn đạt mục tiêu đạm hoặc nước']],/*fx33*/'2.33':[['Night look: Me rows (You, Look and text, Help, Your data) are dark and readable again','Giao diện đêm: các mục trong Tôi đã tối và dễ đọc lại'],['Night look: Food\'s + Add buttons are readable','Giao diện đêm: nút + Thêm ở Ăn uống dễ đọc hơn']],/*s32*/'2.32':[['New people start simple: Today, Train and Learn, then more opens as they train. Change it in Me › What you see','Người mới bắt đầu đơn giản: Hôm nay, Tập và Học, rồi mở dần khi tập. Đổi trong Tôi › Bạn muốn thấy gì'],['Welcome is now 2 questions, with Vietnamese fixed','Phần chào mừng còn 2 câu hỏi, đã sửa tiếng Việt']],/*h31*/'2.31':[['iPhone: put Trucefit on your Home Screen. Steps any time in Me › Help','iPhone: đưa Trucefit ra màn hình chính. Xem các bước trong Tôi › Trợ giúp'],['Exercise page: the muscle map switches with Man / Woman','Trang bài tập: bản đồ cơ đổi theo Nam / Nữ']],/*w30*/'2.30':[['Train: a barbell loads up with a plate for every set, and a new best gets an ink stamp','Tập: thanh đòn thêm bánh tạ mỗi hiệp, kỷ lục mới có con dấu mực'],['Today: a water glass that fills, and your streak as a brush stroke','Hôm nay: ly nước đầy dần và chuỗi ngày tập là một nét cọ'],['Progress › Lifts: what you lifted this week, from a car to a jet plane','Tiến bộ › Sức mạnh: tuần này bạn nâng được gì, từ ô tô đến máy bay']],/*fx29*/'2.29':[['Train: the + button and notes no longer cover the rest timer','Tập: nút + và ghi chú không còn che đồng hồ nghỉ'],['A removed exercise can be brought back from What I changed','Bài đã bỏ có thể lấy lại trong Những gì tôi đã đổi']],/*lg28*/'2.28':[['New name and logo: Trucefit 8996','Tên và logo mới: Trucefit 8996']],/*td27*/'2.27':[['Today draws in one go: smoother, and the Quick log row stays after adding water','Trang Hôm nay vẽ một lần: mượt hơn, dòng Ghi nhanh không bị mất khi thêm nước'],['Behind the scenes: the add-ons share one page watcher','Phía sau: các phần bổ sung dùng chung một bộ theo dõi trang']],/*td26*/'2.26':[['Me is four short groups: You, Look and text, Help, Your data','Tôi gọn thành 4 nhóm: Bạn, Giao diện và chữ, Trợ giúp, Dữ liệu'],['One Look page with Journal, Night and Auto','Một trang Giao diện: Nhật ký, Ban đêm, Tự động'],['A lighter app: old layout and the turning body removed','App nhẹ hơn: bỏ bố cục cũ và cơ thể xoay']],/*td25*/'2.25':[['Progress has it all: Weight, Body, Lifts, Records','Tiến bộ gom hết: Cân nặng, Cơ thể, Sức mạnh, Kỷ lục'],['One My muscles map with Week, Month and Year','Một bản đồ Cơ bắp của tôi theo Tuần, Tháng, Năm'],['One Plans list, a shorter Learn and exercise page','Một danh sách giáo án, trang Học và bài tập gọn hơn']],/*td24*/'2.24':[['Today has one box that tells you the next step','Hôm nay có một ô chỉ bạn việc tiếp theo'],['Exercises come first while you train','Bài tập hiện lên đầu khi bạn đang tập'],['Simpler Today, Train and Me','Hôm nay, Tập và Tôi gọn hơn']],/*cd23*/'2.23':[['Tidier exercise cards: smaller labels, more picture','Thẻ bài tập gọn hơn: nhãn nhỏ hơn, hình rõ hơn'],['New Grid / List switch on Learn','Nút mới Lưới / Danh sách ở tab Học']],'2.22':[['Fixed: Simple mode\'s big Today buttons no longer disappear','Đã sửa: các nút lớn ở Hôm nay (chế độ đơn giản) không còn biến mất']],'2.21':[['Opens much faster: Today first, pictures follow','Mở nhanh hơn nhiều: Hôm nay hiện trước, hình theo sau'],['Works with no signal (family link)','Dùng được khi không có sóng (link gia đình)'],['Tabs switch faster and remember where you were','Chuyển tab nhanh hơn và nhớ chỗ bạn đang xem'],['Buttons press down the moment you touch them','Nút lún xuống ngay khi bạn chạm']]};
+const NOTES={/*p51*/'2.51':[['Progress opens on Now: one look tells you if you are on track, with one thing to do','Tiến bộ mở ở mục Hiện tại: nhìn một lần là biết có đúng hướng không, kèm một việc nên làm'],['Slide your finger on any chart to see what you did that day. Every lift is in one list, and the weight chart comes first','Trượt ngón tay trên biểu đồ để xem ngày đó bạn làm gì. Mọi bài tập nằm trong một danh sách, biểu đồ cân nặng lên đầu'],['Your real daily burn sets your food goal, measure on the drawn body, compare then and now, and count weeks with a rest pass','Calo thực sự đốt giúp đặt mục tiêu ăn, đo trên hình người, so sánh trước và nay, đếm tuần với một vé nghỉ']],/*s50*/'2.50':[['Food: a Scan button in the “What did you eat?” box. The camera keeps a list of this shopping trip, with a torch on phones that have one','Ăn uống: nút Quét trong ô “Bạn đã ăn gì?”. Máy ảnh giữ danh sách chuyến mua sắm, có đèn pin nếu máy hỗ trợ'],['A scan shows a big card to read in the aisle: kcal per pack, traffic lights, Nutri-Score and how processed. Add it only if you want','Quét xong hiện thẻ lớn dễ đọc: kcal mỗi gói, đèn giao thông, Nutri-Score và mức chế biến. Chỉ thêm khi bạn muốn'],['Compare 2 or 3 packets side by side, and set things to avoid (allergies, pork, MSG) for a red warning. Switches: Me › Look and text','So sánh 2 hoặc 3 gói, và chọn thứ cần tránh (dị ứng, thịt heo, bột ngọt) để được cảnh báo đỏ. Công tắc: Tôi › Giao diện và chữ']],/*m49*/'2.49':[['Learn: smooth scrolling and quick taps; search, Filter and Grid / List in one row that stays at the top','Học: cuộn mượt, chạm là có ngay; ô tìm, Lọc và Lưới / Danh sách trên một hàng luôn ở đầu trang'],['On your phone: slim page titles, Reps and Weight side by side, bigger buttons and clearer tabs that slide away while you scroll','Trên điện thoại: tiêu đề gọn, số lần và mức tạ cạnh nhau, nút to hơn, thanh dưới dễ đọc và tự ẩn khi cuộn'],['While you type a search the box moves to the top. Switches: Me › Look and text › Look and motion','Khi bạn gõ tìm kiếm, ô tìm lên đầu trang. Công tắc: Tôi › Giao diện và chữ › Giao diện và chuyển động']],/*hp48*/'2.48':[['Food: 472 more NIN dishes from all over Vietnam: phở, bún bò Huế, hủ tiếu, bánh xèo, canh chua cá lóc, cơm suất and more. Hotpots and whole ducks let you pick your share (¼, ⅓, ½)','Ăn uống: thêm 472 món NIN khắp Việt Nam: phở, bún bò Huế, hủ tiếu, bánh xèo, canh chua cá lóc, cơm suất và nhiều món khác. Lẩu và vịt cả con: chọn phần của bạn (¼, ⅓, ½)']],/*hp47*/'2.47':[['Food: 131 Hải Phòng dishes from Vietnam’s National Institute of Nutrition (tagged NIN): bánh đa cua, bún cá cay, bún tôm, xôi, bánh mỳ cay and more','Ăn uống: 131 món Hải Phòng theo Viện Dinh dưỡng (nhãn NIN): bánh đa cua, bún cá cay, bún tôm, xôi, bánh mỳ cay và nhiều món khác']],/*f43*/'2.43':[['Food: a big “kcal left” ring, your meals as 4 tiles, one line per food (swipe left to remove) and swipe cards for the details','Ăn uống: vòng lớn “kcal còn lại”, bữa ăn thành 4 ô, mỗi món một dòng (vuốt trái để xoá) và thẻ vuốt cho chi tiết'],['Food: a “What did you eat?” box at the top, water in one row and a tidier bottom','Ăn uống: ô “Bạn đã ăn gì?” ở đầu trang, nước trên một hàng và phần cuối gọn hơn'],['Food: your usual meal in one tap, a stamp for each meal and a food streak','Ăn uống: bữa quen một chạm, dấu cho mỗi bữa và chuỗi ngày ăn đủ']],/*f43b*/'2.46':[['Food and Learn: the search box glows when you open the tab, so it is easy to find (switch in Me › Look)','Ăn uống và Học: ô tìm kiếm sáng lên khi mở trang để dễ thấy (công tắc trong Tôi › Giao diện)']],/*e42*/'2.42':[['Train: a ✕ to leave a workout (keep it for later, clear it or finish it), and a plan preview before you start','Tập: nút ✕ để rời buổi tập (để dành, xoá hoặc kết thúc), và xem trước giáo án trước khi bắt đầu'],['Train: only the exercise you are on is open; after its last set the next one opens, and finished ones move to a Done list','Tập: chỉ mở bài đang tập; sau hiệp cuối bài tiếp theo tự mở, bài đã xong chuyển xuống nhóm Xong'],['Train: Rest, Focus and More instead of a row of buttons, a ⋯ menu on the card, a one-line top bar (tap the name for the list) and tabs that hide while you scroll. Today says when a plan is not started','Tập: Nghỉ, Tập trung và Thêm thay cho hàng nút, menu ⋯ trên thẻ, thanh trên một dòng (chạm tên để xem danh sách) và các tab ẩn khi cuộn. Hôm nay ghi rõ khi giáo án chưa bắt đầu']],/*i40*/'2.41':[['New exercise: Iso-lateral machine row (the Hammer Strength row). Find it in Learn › Back or search "hammer"','Bài mới: Iso-lateral machine row (máy kéo Hammer Strength). Tìm ở Học › Lưng hoặc gõ "hammer"'],['It has man and woman drawings and a Movement study: Reach, Pull, Row','Có hình vẽ nam và nữ cùng phần Xem động tác']],/*g39*/'2.39':[['New pictures: ink seal badges, plan covers, friendly empty screens and drawings of gear','Hình mới: huy hiệu con dấu mực, hình giáo án, màn hình trống thân thiện và hình dụng cụ'],['Me › You › Picture: pick a zodiac animal or a family face. Shared pictures can get a lotus or lantern frame','Tôi › Bạn › Hình: chọn con giáp hoặc gương mặt gia đình. Ảnh chia sẻ có thể có khung sen hoặc đèn lồng'],['Today changes for Tết, Trung Thu, Christmas and summer. Switches in Me › Look › Pictures','Hôm nay đổi hình dịp Tết, Trung Thu, Giáng sinh và mùa hè. Bật tắt ở Tôi › Giao diện › Hình ảnh']],/*s38*/'2.38':[['Safe shield: the Backup pill turns green, amber or red. Tap it to see what keeps your data safe','Khiên an toàn: nút Sao lưu chuyển xanh, vàng hoặc đỏ. Chạm để xem điều gì giữ dữ liệu an toàn'],['Me › Your data: Health check, Go back in time (7 daily copies) and Moving to a new phone','Tôi › Dữ liệu: Kiểm tra ứng dụng, Quay lại thời gian (7 bản sao hằng ngày) và Chuyển sang điện thoại mới'],['Typo guard: 725 kg instead of 72.5? Trucefit asks before saving. Plan cards show the exercise pictures','Chặn gõ nhầm: 725 kg thay vì 72.5? Trucefit hỏi trước khi lưu. Thẻ giáo án có hình bài tập']],/*fx37*/'2.37':[['Train fixes from a full check on phones, tablets and computers: Undo no longer covers Log set, extra sets wrap onto a new row, the rest bar and Focus fit small phones with big words, and the coach tips under each exercise are in Vietnamese','Sửa lỗi tab Tập sau khi kiểm tra trên điện thoại, máy tính bảng và máy tính: nút Hoàn tác không che nút Ghi hiệp, hiệp thêm xuống dòng mới, thanh nghỉ và chế độ Tập trung vừa màn hình nhỏ khi chữ to, và gợi ý dưới mỗi bài tập đã có tiếng Việt']],/*t35*/'2.35':[['Train: during a workout the exercise comes first, with a strip to jump between exercises, round set stamps you can tap to fix, and Undo on the rest bar','Tập: khi đang tập, bài tập lên đầu, có dải để chuyển bài, con dấu cho mỗi hiệp (chạm để sửa) và nút Hoàn tác trên thanh nghỉ'],['Train: a big rest screen with what comes next, a small form picture with one tip, and Train turns dark while you train','Tập: màn hình nghỉ lớn kèm bài tiếp theo, hình kỹ thuật nhỏ với một mẹo, và tab Tập chuyển tối khi đang tập'],['Train: your next plan comes first, 20/30/45 min buttons when you are short on time, “Something hurts?”, and a reminder to finish a forgotten workout. Switch any of it off in Me › Look','Tập: giáo án tiếp theo lên đầu, nút 20/30/45 phút khi ít thời gian, “Có chỗ đau?”, và nhắc kết thúc buổi tập bị quên. Tắt bất kỳ mục nào trong Tôi › Giao diện']],/*t35*/'2.36':[['Train: Focus mode’s rest screen says what it is for, labels the workout clock and shows extra sets as “Extra set”; on a computer the set stamps and the reps and weight boxes line up','Tập: màn hình nghỉ của chế độ Tập trung ghi rõ công dụng, có nhãn cho đồng hồ buổi tập và ghi “Hiệp thêm” cho hiệp thêm; trên máy tính con dấu hiệp và ô số lần, mức tạ thẳng hàng']],/*fv*/'2.34':[['Food: meals come first, with short dish names and a protein / carbs / fat bar under each food','Ăn uống: các bữa lên đầu, tên món ngắn gọn và thanh đạm / tinh bột / béo dưới mỗi món'],['Food: the calorie ring shows each meal, plus salt and sugar gauges that tell you where the salt came from','Ăn uống: vòng calo chia theo bữa, thêm đồng hồ muối và đường cho biết muối đến từ món nào'],['Food: water is a bottle you can tap, and an ink stamp lands when you reach your protein or water goal','Ăn uống: nước là một chai bạn chạm để thêm, và có con dấu khi bạn đạt mục tiêu đạm hoặc nước']],/*fx33*/'2.33':[['Night look: Me rows (You, Look and text, Help, Your data) are dark and readable again','Giao diện đêm: các mục trong Tôi đã tối và dễ đọc lại'],['Night look: Food\'s + Add buttons are readable','Giao diện đêm: nút + Thêm ở Ăn uống dễ đọc hơn']],/*s32*/'2.32':[['New people start simple: Today, Train and Learn, then more opens as they train. Change it in Me › What you see','Người mới bắt đầu đơn giản: Hôm nay, Tập và Học, rồi mở dần khi tập. Đổi trong Tôi › Bạn muốn thấy gì'],['Welcome is now 2 questions, with Vietnamese fixed','Phần chào mừng còn 2 câu hỏi, đã sửa tiếng Việt']],/*h31*/'2.31':[['iPhone: put Trucefit on your Home Screen. Steps any time in Me › Help','iPhone: đưa Trucefit ra màn hình chính. Xem các bước trong Tôi › Trợ giúp'],['Exercise page: the muscle map switches with Man / Woman','Trang bài tập: bản đồ cơ đổi theo Nam / Nữ']],/*w30*/'2.30':[['Train: a barbell loads up with a plate for every set, and a new best gets an ink stamp','Tập: thanh đòn thêm bánh tạ mỗi hiệp, kỷ lục mới có con dấu mực'],['Today: a water glass that fills, and your streak as a brush stroke','Hôm nay: ly nước đầy dần và chuỗi ngày tập là một nét cọ'],['Progress › Lifts: what you lifted this week, from a car to a jet plane','Tiến bộ › Sức mạnh: tuần này bạn nâng được gì, từ ô tô đến máy bay']],/*fx29*/'2.29':[['Train: the + button and notes no longer cover the rest timer','Tập: nút + và ghi chú không còn che đồng hồ nghỉ'],['A removed exercise can be brought back from What I changed','Bài đã bỏ có thể lấy lại trong Những gì tôi đã đổi']],/*lg28*/'2.28':[['New name and logo: Trucefit 8996','Tên và logo mới: Trucefit 8996']],/*td27*/'2.27':[['Today draws in one go: smoother, and the Quick log row stays after adding water','Trang Hôm nay vẽ một lần: mượt hơn, dòng Ghi nhanh không bị mất khi thêm nước'],['Behind the scenes: the add-ons share one page watcher','Phía sau: các phần bổ sung dùng chung một bộ theo dõi trang']],/*td26*/'2.26':[['Me is four short groups: You, Look and text, Help, Your data','Tôi gọn thành 4 nhóm: Bạn, Giao diện và chữ, Trợ giúp, Dữ liệu'],['One Look page with Journal, Night and Auto','Một trang Giao diện: Nhật ký, Ban đêm, Tự động'],['A lighter app: old layout and the turning body removed','App nhẹ hơn: bỏ bố cục cũ và cơ thể xoay']],/*td25*/'2.25':[['Progress has it all: Weight, Body, Lifts, Records','Tiến bộ gom hết: Cân nặng, Cơ thể, Sức mạnh, Kỷ lục'],['One My muscles map with Week, Month and Year','Một bản đồ Cơ bắp của tôi theo Tuần, Tháng, Năm'],['One Plans list, a shorter Learn and exercise page','Một danh sách giáo án, trang Học và bài tập gọn hơn']],/*td24*/'2.24':[['Today has one box that tells you the next step','Hôm nay có một ô chỉ bạn việc tiếp theo'],['Exercises come first while you train','Bài tập hiện lên đầu khi bạn đang tập'],['Simpler Today, Train and Me','Hôm nay, Tập và Tôi gọn hơn']],/*cd23*/'2.23':[['Tidier exercise cards: smaller labels, more picture','Thẻ bài tập gọn hơn: nhãn nhỏ hơn, hình rõ hơn'],['New Grid / List switch on Learn','Nút mới Lưới / Danh sách ở tab Học']],'2.22':[['Fixed: Simple mode\'s big Today buttons no longer disappear','Đã sửa: các nút lớn ở Hôm nay (chế độ đơn giản) không còn biến mất']],'2.21':[['Opens much faster: Today first, pictures follow','Mở nhanh hơn nhiều: Hôm nay hiện trước, hình theo sau'],['Works with no signal (family link)','Dùng được khi không có sóng (link gia đình)'],['Tabs switch faster and remember where you were','Chuyển tab nhanh hơn và nhớ chỗ bạn đang xem'],['Buttons press down the moment you touch them','Nút lún xuống ngay khi bạn chạm']]};
 function whatsNew(){
  let seen=null;try{seen=localStorage.getItem(SEEN);}catch(err){report('reading the last version seen',err);return;}
  const v=String(window.fbVersion||'');if(!v)return;
@@ -14921,7 +14927,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 window.fbSafe38={chip,level,shieldOpen,timeOpen,healthOpen,moveOpen,health,reportText,checkSet,tmSave,tmAll,pics,held:()=>held,cfg,setCfg,snapshot};
 })();
 </script>
-<script type="application/json" id="g39Pics" data-pack="packs/pics-2.50.261222.json"></script>
+<script type="application/json" id="g39Pics" data-pack="packs/pics-2.51.261223.json"></script>
 <style id="g39Css">/* ---- Trucefit 2.39 pictures (build/pics39). Every rule waits for html.g39-<switch>, which needs the pictures loaded (g39-ready). ---- */
 /* 3 badges: the seal replaces the ribbon medal; locked ones keep the app's grey (.medal.lock) */
 html.g39-badges .medal[data-b]>svg,html.g39-badges .medal[data-b]>span{visibility:hidden}
@@ -17241,6 +17247,887 @@ window.addEventListener('hashchange',()=>setTimeout(()=>{try{scanBtn();}catch(er
 document.addEventListener('input',ev=>{if(ev.target&&ev.target.id==='f43Q'){const b=document.querySelector('#f43Search .s50Scan');if(b)b.hidden=!!ev.target.value.trim();}});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 window.fbScan50={card,view,cam,cfg:()=>C,reload:()=>{C=load();scanBtn();},lights,avoidCheck,amounts,bases,compare:drawCompare,draw:drawCard,waiting:()=>wait,version:1};
+})();
+</script>
+<style id="p51Css">
+/* Trucefit 2.51 Progress (build/prog51) */
+/* ---- panes ---- */
+#bodylog[data-u4b=now]>.bodyGrid,#bodylog[data-u4b=now]>[data-u4p]:not([data-u4p=now]){display:none!important}
+#u4BodySeg:has(>button:nth-child(5)){grid-auto-columns:auto;grid-template-columns:repeat(5,auto)}
+#u4BodySeg:has(>button:nth-child(5)) button{padding:0 6px;font-size:16px;white-space:nowrap}
+@media(max-width:380px){#u4BodySeg:has(>button:nth-child(5)) button{padding:0 3px;font-size:15px}}
+/* the biggest words: five tabs need two rows on a phone */
+@media(max-width:560px){html.b20Zoom #u4BodySeg:has(>button:nth-child(5)){display:flex;flex-wrap:wrap}html.b20Zoom #u4BodySeg:has(>button:nth-child(5)) button{flex:1 1 30%;padding:0 4px;font-size:15px;min-height:46px}html.b20Zoom #u4BodySeg:has(>button:nth-child(5)) button:nth-child(n+4){border-top:1.5px solid currentColor}html.b20Zoom #u4BodySeg:has(>button:nth-child(5)) button:nth-child(4){border-left:0}}
+.p51Hide{display:none!important}
+/* ---- shared ---- */
+.p51Card,.panel+.p51Card,.p51Card+.panel{margin-top:0}
+#p51Now,#p51Weeks,#p51Lifts,#p51Body,#p51Then,#p51Burn{font-size:16px;line-height:1.4}
+.p51H{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
+:is(.p51Card,.p51Weigh,.p51LiftHd) h3{font:italic 800 24px/1.05 var(--title);text-transform:uppercase;margin:0}
+.p51H small{font-size:14px;color:var(--muted);text-align:right}
+.p51H4{font:italic 800 20px/1.1 var(--title);text-transform:uppercase;margin:16px 0 8px}
+.p51P{margin:6px 0 0;line-height:1.45}
+.p51Sm{font-size:14px;color:var(--muted)}
+.p51B{display:block;width:100%;min-height:52px;margin-top:14px;padding:10px 14px;border:1.5px solid #171611;border-radius:12px;background:#d2ff3c;color:#171611;font:800 17px/1.2 system-ui,sans-serif;cursor:pointer}
+.p51B.o{background:transparent;color:inherit;border-color:currentColor}
+.p51B:disabled{opacity:1;background:transparent;color:inherit;border:1.5px dashed currentColor;font-weight:700}
+.p51Lk{min-height:44px;padding:0 4px;border:0;background:none;color:inherit;font:700 16px/1.2 system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.p51More{display:block;margin:4px auto 0}
+/* ---- the dark headline card (Now, Records) ---- */
+.p51Head{background:#171611;color:#fff;border:1px solid #171611;border-radius:14px;padding:16px 18px}
+.p51Head>span,.p51Need1{font:700 14px/1.3 ui-monospace,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;color:#d2ff3c}
+.p51Head h3{font:italic 800 34px/1 var(--title);text-transform:uppercase;margin:8px 0 6px;color:#fff}
+.p51Head p{margin:0;color:#e7e2d2}
+.p51Need1{display:block;min-height:44px;margin:-12px 0 -8px;padding:0;border:0;background:none;text-align:left;cursor:pointer}
+.p51Need1 u{text-transform:none;letter-spacing:0;color:#fff;text-underline-offset:3px;white-space:nowrap}
+.p51Ns{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:8px 0 4px}
+.p51Ns button{min-height:46px;padding:0;border:1.5px solid #6a6d62;border-radius:10px;background:transparent;color:#fff;font:800 18px/1 system-ui,sans-serif;cursor:pointer}
+.p51Ns button[aria-pressed=true]{background:#d2ff3c;border-color:#d2ff3c;color:#171611}
+/* ---- 1. Now ---- */
+.p51Now{display:grid;gap:14px;margin-top:0}
+.p51Rows{padding-top:6px!important;padding-bottom:6px!important}
+.p51R{display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;min-height:60px;padding:10px 0;border:0;border-top:1px solid #8a86742e;background:none;color:inherit;text-align:left;font:inherit;cursor:pointer}
+.p51R:first-child{border-top:0}
+.p51R b{display:block;font-weight:700;line-height:1.25}.p51R small{display:block;margin-top:2px;font-size:14px;line-height:1.3;color:var(--muted)}
+.p51R em,.p51L em{font:400 26px/1 system-ui;color:var(--muted)}
+.p51I{display:grid;place-items:center;width:34px;height:34px;border:1.5px solid #171611;border-radius:50%;font:800 19px/1 system-ui;color:#171611!important}
+.p51I svg{width:20px;height:20px}
+.p51I.ok{background:#d2ff3c!important}.p51I.mid{background:#ffd23f!important}
+.p51One p{margin:8px 0 0}
+@media(min-width:861px){.p51Now{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start}.p51Now .p51Head{grid-column:1/-1}.p51Now>.p51One:nth-child(2){grid-column:1/-1}}
+/* ---- 2. chart first ---- */
+.p51Weigh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:10px 12px!important}
+.p51Weigh>.pTitle{flex:1 1 74px;margin:0!important;min-width:0;display:flex;align-items:center}
+.p51Weigh>.pTitle>h3,.p51Weigh>.pTitle>.u4Q,.p51Weigh>p{display:none!important}
+.p51Day,.p51Pick{position:relative;display:inline-flex;align-items:center;gap:4px;min-height:44px;cursor:pointer}
+.p51Day b{font:italic 800 21px/1 var(--title);text-transform:uppercase;white-space:nowrap}
+.p51Day i,.p51Pick i{font:14px/1 system-ui;color:var(--muted)}
+.p51Day input,.p51Pick input{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;margin:0!important;padding:0!important;opacity:0;cursor:pointer;font-size:16px}
+.p51Day:focus-within,.p51Pick:focus-within{outline:3px solid #6ea8fe;outline-offset:2px;border-radius:8px}
+.p51Weigh>.weighIn{flex:0 0 auto;margin:0!important;display:flex;flex-wrap:nowrap;gap:8px;align-items:center;min-width:0}
+.p51Weigh .bigStep{align-items:center;min-width:0;margin:0!important;gap:3px!important}
+.p51Weigh .bigStep .stepBtn{width:44px!important;min-width:44px!important;min-height:44px!important;height:44px;border-radius:50%!important;border:1.5px solid currentColor!important;font-size:22px!important;padding:0;line-height:1}
+.p51Weigh .bigStep input{width:70px!important;min-height:48px;padding:0;border:0!important;background:transparent!important;font:italic 800 27px/1 var(--title)}
+.p51Weigh .weighIn .cta{flex:none;min-width:70px;min-height:48px;padding:0 14px;font-size:16px}
+@media(max-width:400px){.p51Weigh{padding:10px!important;gap:6px}.p51Weigh>.pTitle{flex-basis:62px}.p51Weigh .bigStep input{width:60px!important;font-size:25px}.p51Weigh .weighIn{gap:5px}.p51Weigh .weighIn .cta{min-width:62px;padding:0 10px}.p51Day b{font-size:19px}}
+html.b20Zoom .p51Weigh>.pTitle{flex:1 0 100%}
+.p51Trend>.upSeg{max-width:none;margin-top:6px}
+.p51Trend .pTitle{margin-bottom:2px}
+.p51Hist .pTitle{margin-bottom:0;align-items:center}
+.p51WL>div{grid-template-columns:minmax(0,1fr) auto 52px!important;min-height:46px}
+.p51WL>div>small{font-size:14px;color:var(--muted);text-align:right;white-space:nowrap}
+.p51WL>div>span{min-width:0}
+.p51WL .iconDel{display:none!important}
+.p51WL.all>div{grid-template-columns:minmax(0,1fr) auto 46px 48px!important}
+.p51WL.all .iconDel{display:grid!important;place-items:center;min-width:44px;min-height:44px}
+@media(hover:hover) and (pointer:fine){.p51WL>div{grid-template-columns:minmax(0,1fr) auto 46px 48px!important}.p51WL .iconDel{display:grid!important;place-items:center;min-width:44px;min-height:44px}}
+html.p51-chart #u4Fab.u4Fab[aria-label="Weigh in"],html.p51-chart #u4Fab.u4Fab[aria-label="Cân"]{display:none!important}
+/* ---- 4. lifts ---- */
+#log#log>#p51Lifts{display:none!important}
+#log#log.u4P-lifts>#p51Lifts{display:block!important}
+html.p51-lifts #log.u4P-lifts #upProg>.upHead{display:none!important}
+html.p51-lifts #log.u4P-lifts:not(.p51LiftOne) #upProg>.upProgGrid{display:none!important}
+#log.p51LiftOne #upProg>.w30Lift,#log.u4P-lifts.p51LiftOne>.week{display:none!important}
+html.p51-lifts #log.u4P-lifts{margin-top:0}
+html.p51-lifts #log.u4P-lifts #upProg{padding-top:0;margin-top:14px}
+html.p51-lifts #log.u4P-lifts.p51LiftOne #upProg{margin-top:8px}
+.p51Chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.p51Chips button{min-height:44px;padding:0 15px;border:1.5px solid currentColor;border-radius:999px;background:transparent;color:inherit;font:700 15px/1 system-ui,sans-serif;cursor:pointer}
+.p51Chips button[aria-pressed=true]{background:#d2ff3c;border-color:#171611;color:#171611}
+.p51L{display:grid;grid-template-columns:minmax(0,1fr) 76px minmax(58px,auto) auto;align-items:center;gap:8px;width:100%;min-height:62px;padding:9px 0;border:0;border-top:1px solid #8a86742e;background:none;color:inherit;text-align:left;font:inherit;cursor:pointer}
+.p51LN b{display:block;font-weight:700;line-height:1.2;overflow-wrap:anywhere}.p51LN small{display:block;margin-top:2px;font-size:14px;color:var(--muted)}
+.p51Sp{width:76px;height:30px;display:block}.p51Sp path{fill:none;stroke:#4f8314;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}.p51Sp circle{fill:#d2ff3c;stroke:#171611;stroke-width:1.6}
+.p51D{font:800 16px/1.15 system-ui,sans-serif;color:#35700f;text-align:right;white-space:nowrap}
+.p51D.d{color:#a03412}.p51D.n{color:var(--muted);font-weight:600}
+.p51Back{display:inline-flex;align-items:center;min-height:44px;padding:0 16px 0 10px;border:1.5px solid currentColor;border-radius:999px;background:transparent;color:inherit;font:700 16px/1 system-ui,sans-serif;cursor:pointer}
+.p51LiftHd h2{margin:14px 0 0;font:italic 800 32px/1 var(--title);text-transform:uppercase}
+@media(max-width:380px){.p51L{grid-template-columns:minmax(0,1fr) 54px minmax(56px,auto) auto;gap:6px}.p51Sp{width:54px;height:22px}}
+html.b20Zoom .p51L{grid-template-columns:minmax(0,1fr) auto auto}html.b20Zoom .p51Sp{display:none}
+/* ---- 5. slide on charts ---- */
+.p51Ch{position:relative;touch-action:pan-y;cursor:crosshair;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;border-radius:8px}
+.p51Cur{position:absolute;top:0;bottom:0;width:0;border-left:2px solid var(--ink);pointer-events:none}
+.p51Cur i{position:absolute;left:-11px;width:20px;height:20px;margin-top:-10px;border:2.5px solid #171611;border-radius:50%;background:#d2ff3c;box-shadow:0 0 0 4px #d2ff3c66}
+.p51Bub{position:absolute;top:2px;z-index:3;display:grid;gap:2px;width:max-content;max-width:62%;padding:10px 13px;border-radius:12px;background:#171611;color:#fff;font:15px/1.3 system-ui,sans-serif;box-shadow:0 4px 14px #0006;cursor:default}
+.p51Bub b{color:#d2ff3c;font-weight:700}.p51Bub strong{font:italic 800 21px/1.1 var(--title);color:#fff}.p51Bub span{color:#e7e2d2}
+.p51Bub button{min-height:44px;margin:0 0 -8px;padding:0;border:0;background:none;color:#fff;font:700 15px/1 system-ui,sans-serif;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.p51Live .p51Bub{pointer-events:none}
+.p51Hint{text-align:center;transition:opacity .3s}.p51Hint.off{opacity:0}
+/* ---- 6. burn ---- */
+.p51Big{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}.p51Big b{font:italic 800 56px/1 var(--title)}.p51Big span{font-weight:700}
+.p51Note{margin:10px 0 0;padding:10px 12px;border:1px dashed currentColor;border-radius:12px}
+.p51Opts{display:grid;gap:9px}
+.p51Opt{display:grid;grid-template-columns:26px minmax(0,1fr);align-items:center;gap:12px;min-height:60px;padding:10px 12px;border:1.5px solid #8a8674;border-radius:14px;background:transparent;color:inherit;text-align:left;font:inherit;cursor:pointer}
+.p51Opt b{display:block;line-height:1.25}.p51Opt small{display:block;margin-top:2px;font-size:14px;color:var(--muted)}
+.p51Opt i{width:24px;height:24px;border:2px solid currentColor;border-radius:50%}
+.p51Opt[aria-checked=true]{background:#eaffaf;border-color:#171611;color:#171611}.p51Opt[aria-checked=true] small{color:#3f4a24}
+.p51Opt[aria-checked=true] i{background:radial-gradient(#171611 0 38%,transparent 42%)}
+.p51Need{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;margin-top:12px}.p51Need b{white-space:nowrap}
+.p51Need i{grid-column:1/-1;height:12px;border:1.5px solid currentColor;border-radius:99px;overflow:hidden}.p51Need u{display:block;height:100%;background:#9fd01c}
+/* ---- 11. on the body ---- */
+#p51Body{padding-left:12px;padding-right:12px}#p51Body>.p51H{padding:0 6px}
+.p51BodyW{container-type:inline-size}
+.p51Body{position:relative;max-width:460px;margin:0 auto;aspect-ratio:351/308}
+.p51Body svg{position:absolute;inset:0;width:100%;height:100%}
+.p51Body svg path{stroke:currentColor;stroke-width:1.5;fill:none}.p51Body svg circle{fill:#d2ff3c;stroke:#171611;stroke-width:1.5}
+.p51M{position:absolute;display:block;width:29%;min-width:92px;min-height:76px;padding:6px 9px;border:1.5px solid #171611;border-radius:12px;background:#fffdf6;color:#171611;text-align:left;font:inherit;line-height:1.15;cursor:pointer}
+.p51M.L{left:0}.p51M.R{right:0}
+.p51M small{display:block;font-size:14px;color:#5a5546;line-height:1.2}.p51M b{display:block;margin:2px 0;font:italic 800 21px/1 var(--title);white-space:nowrap}.p51M b.p{font:700 15px/1.3 system-ui}
+.p51M .c{font-weight:700;color:#35500f}
+@container (max-width:330px){.p51M{min-height:66px;padding:4px 7px}.p51M b{font-size:19px;margin:0}}
+@container (max-width:284px){.p51Body{aspect-ratio:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.p51Body svg{position:static;grid-column:1/-1;height:auto}.p51Body svg path{display:none}.p51M{position:static;width:auto;min-width:0}}
+dialog.p51Sheet{margin-bottom:var(--p51kb,0px)}
+dialog.p51Sheet.kb{max-height:calc(var(--p51vh,92dvh) - 8px)}
+.p51In{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;margin-top:14px;font-size:17px}
+.p51In small{display:block;font-size:14px;color:var(--muted)}
+.p51Cm{display:flex;align-items:center;gap:6px}.p51Cm i{font-style:normal}
+.p51In input{height:52px;border:1.5px solid #8a8674;border-radius:10px;background:#fff;color:#171611;font:700 22px/1 system-ui,sans-serif;text-align:center}
+.p51Cm input{width:112px}.p51InD input{width:auto;padding:0 10px;font-size:17px}
+.p51In input::placeholder{color:#8f8b7c;font-weight:500}
+.p51Old>div{display:grid;grid-template-columns:minmax(0,1fr) auto 48px;align-items:center;gap:8px;border-top:1px solid #8a86742e}.p51Old b{font:800 20px/1 var(--title)}
+.p51Old button{min-width:44px;min-height:46px;border:0;background:none;font-size:18px;cursor:pointer}
+/* ---- 13. weeks ---- */
+#p51Weeks{display:grid;gap:14px;margin-bottom:16px}
+#bodylog:not([data-u4b=records])>#p51Weeks{display:none!important}
+.p51Ws{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;text-align:center;max-width:460px}
+.p51W i{display:grid;place-items:center;aspect-ratio:1;max-width:62px;margin:0 auto;border:2px solid currentColor;border-radius:50%;font:italic 800 23px/1 var(--title)}
+.p51W i svg{width:58%;height:58%}
+.p51W small{display:block;margin-top:5px;font-size:14px;line-height:1.15;color:var(--muted)}
+.p51W.ok i{background:#d2ff3c;border-color:#171611;color:#171611}.p51W.now i{border-style:dashed}.p51W.pass i{font-size:20px;font-style:normal}
+.p51Pass{display:flex;gap:12px;align-items:center;margin-top:14px;padding-top:12px;border-top:1px solid #8a86742e}.p51Pass span{font-size:32px}.p51Pass p{margin:0;font-size:15px;line-height:1.4}.p51Pass b{display:block;font-size:16px}
+.p51KV{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;margin-top:8px;border-top:1px solid #8a86742e;padding-top:8px}.p51KV b{font:italic 800 24px/1 var(--title);white-space:nowrap}
+.streak.p51Cal .stks{display:none!important}
+.streak.p51Cal .calWrap{margin-top:10px}
+@media(min-width:861px){#p51Weeks{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);align-items:start}}
+/* ---- 15. then and now ---- */
+.p51TN{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:center}
+.p51Pick{padding:0 16px;border:1.5px solid currentColor;border-radius:999px;font-weight:700}
+.p51Pick b{white-space:nowrap}
+.p51TN img,.p51NoP{display:block;width:100%;aspect-ratio:3/4;margin-top:10px;border:1.5px solid #171611;border-radius:14px;object-fit:cover;background:#fffdf6}
+.p51NoP{display:grid;place-items:center;padding:12px;font-size:14px;color:#5a5546;border-style:dashed}
+.p51TR{margin-top:10px}
+.p51TR>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:4px;min-height:56px;padding:7px 0;border-top:1px solid #8a86742e;text-align:center}
+.p51TR p{margin:0;line-height:1.2}.p51TR p b{font-size:15px}.p51TR small{display:block;font-size:14px;font-weight:700;color:var(--muted)}.p51TR small.g{color:#35700f}
+.p51TR span{font:italic 800 21px/1.05 var(--title);color:var(--muted)}.p51TR .n{font-size:24px;color:inherit}
+/* desktop: Body has only the right column, so let it use the page */
+#bodylog[data-u4b=body] .bodyGrid>div:first-child{display:none}
+@media(min-width:861px){#bodylog[data-u4b=body] .bodyGrid{grid-template-columns:1fr}html:is(.p51-measure,.p51-then) #bodylog[data-u4b=body] .bodyGrid>div:nth-child(2){grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+/* ---- bug fixes (always on) ---- */
+.cal{background:inherit}
+.calWrap .calD{left:-14px!important;z-index:2;margin-left:-14px;padding-left:14px;background:inherit!important}
+.calWrap .cal{grid-template-columns:46px auto;margin-left:0}
+@media(max-width:560px){.calWrap .calD{left:-10px!important;margin-left:-10px;padding-left:10px}.calWrap .cal{grid-template-columns:42px auto}}
+html.v18Night .bodyPick button[aria-pressed=true]{background:#d2ff3c!important;color:#171611!important}
+canvas.v18WG.glow{animation:p51Fade 1.4s ease-in-out 3 both}
+canvas.v18WG.glow.still{animation:none;opacity:0}
+@media(prefers-reduced-motion:reduce){canvas.v18WG.glow{animation:none;opacity:0}}
+@keyframes p51Fade{0%,100%{opacity:0}45%{opacity:.95}}
+/* ---- Night: only what the automatic dark rules can't know ---- */
+html.v18Night .p51Head{border-color:#4a4d43}
+html.v18Night .p51B:not(.o):not(:disabled){background:#d2ff3c!important;color:#171611!important;border-color:#d2ff3c}
+html.v18Night .p51I{color:#171611!important}
+html.v18Night .p51D:not(.d):not(.n),html.v18Night .p51TR small.g{color:#a9e05a!important}
+html.v18Night .p51D.d{color:#ff9f80!important}
+html.v18Night .p51Sp path{stroke:#a9e05a}
+html.v18Night .p51Opt[aria-checked=true]{background:#d2ff3c!important;color:#171611!important}html.v18Night .p51Opt[aria-checked=true] small{color:#2c3512!important}
+html.v18Night .p51Chips button[aria-pressed=true],html.v18Night .p51Ns button[aria-pressed=true]{background:#d2ff3c!important;color:#171611!important;border-color:#d2ff3c!important}
+html.v18Night .p51W.ok i{background:#d2ff3c!important;color:#171611!important}
+html.v18Night .p51M{background:#262923!important;color:#ece7da!important;border-color:#8f927f!important}html.v18Night .p51M small{color:#c5c0ae!important}html.v18Night .p51M .c{color:#bfe98a!important}
+html.v18Night .p51In input{background:#262923!important;color:#ece7da!important}
+html.v18Night .p51Cur{border-color:#ece7da}html.v18Night .p51Cur i{background:#d2ff3c!important}
+html.v18Night .p51Bub{background:#ece7da!important;color:#171611!important}html.v18Night .p51Bub :is(b,strong,span,button){color:#171611!important}
+html.v18Night .p51NoP{background:#262923!important;color:#c5c0ae!important}
+/* biggest words on a small phone: the car-to-plane ladder ran off its card */
+html.b20Zoom .w30Ladder{grid-template-columns:repeat(5,minmax(0,1fr))!important}html.b20Zoom .w30Step{min-width:0;overflow-wrap:anywhere}html.b20Zoom .w30Step svg{max-width:100%}html.b20Zoom .w30LRow{flex-wrap:wrap}
+</style>
+<script id="p51Js">
+/* ---- Trucefit 2.51 Progress (build/prog51/patch.py): Trex's picks 1-6, 11, 13, 15 of the 15 Progress ideas (2026-12-23) ----
+   1 Now tab ("Am I on track?" + one thing to do), 2 chart first and weigh in on one line, 3 top numbers that match the tab,
+   4 all lifts in one list, 5 slide a finger on a chart, 6 real daily burn + pick your pace, 11 measure on the drawn body,
+   13 count weeks, not days (with a rest pass), 15 then and now (share as a picture).
+   Prefix p51, window.fbProg51. Key formbook-prog51-v1 (one per person, like every formbook-* key):
+   {on:{now,chart,top,lifts,slide,burn,measure,weeks,then}, all:false = off (older test suites), need:1-6 workouts a week, slid:1}; {} = all on.
+   In-place p51 edits: the pane list and window.fbPane51 (friendly), chart points on every lineChart, fbFood.setGoal/putGoal/guess. */
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const html=document.documentElement;
+const KEY='formbook-prog51-v1',DAY=864e5;
+const isObj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
+const rep=(what,err)=>{if(typeof window.fbError==='function')window.fbError(what,err);else setTimeout(()=>{throw err;},0);};
+const vi=()=>{try{const p=JSON.parse(localStorage.getItem('formbook-profile-v1')||'{}');return isObj(p)&&p.lang==='vi';}catch(err){rep('reading the language for Progress',err);return false;}};
+const T=(en,v)=>vi()&&v?v:en;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const OPTS=['now','chart','top','lifts','slide','burn','measure','weeks','then'];
+function load(){
+ let v=null;
+ try{v=JSON.parse(localStorage.getItem(KEY)||'null');}catch(err){rep('reading the Progress settings',err);}
+ if(!isObj(v))v={};
+ if(!isObj(v.on))v.on={};
+ OPTS.forEach(k=>{if(typeof v.on[k]!=='boolean')v.on[k]=v.all!==false;});
+ v.need=Number.isInteger(v.need)&&v.need>=1&&v.need<=6?v.need:0; /* 0 = not chosen yet: 2 */
+ return v;
+}
+let C=load();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(C));return true;}catch(err){if(err&&err.name!=='SecurityError')rep('saving the Progress settings',err);return false;/* SecurityError expected: storage blocked in a private page */}}
+const classic=()=>html.classList.contains('u4Classic');
+const on=k=>!!C.on[k]&&!classic();
+const UP=()=>window.fbUp||{},U2=()=>window.fbUp2||{},U4=()=>window.fbUp4||{};
+const tab=()=>location.hash.slice(1)||'today';
+const pane=()=>window.fbPane51?window.fbPane51():'weight';
+const say=t=>{if(typeof notice==='function')notice(t);};
+const pad=n=>String(n).padStart(2,'0');
+const dk=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const fromKey=k=>{const [y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d,12);};
+const today=()=>dk(new Date());
+const back=n=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-n);return d;};
+const gap=(a,b)=>Math.round((fromKey(b)-fromKey(a))/DAY); /* days from a to b */
+const loc=()=>vi()?'vi-VN':'en-AU';
+const dm=k=>fromKey(k).toLocaleDateString(loc(),{day:'numeric',month:'short'});
+const wdm=k=>fromKey(k).toLocaleDateString(loc(),{weekday:'short',day:'numeric',month:'short'}).replace(',','');
+const dayName=k=>k===today()?T('Today','Hôm nay'):k===dk(back(1))?T('Yesterday','Hôm qua'):wdm(k);
+const r1=v=>Math.round(v*10)/10;
+const num=v=>(Math.round(v*100)/100).toLocaleString('en-AU');
+const kc=v=>Math.round(v).toLocaleString('en-AU');
+const sg=v=>(v>0?'+':v<0?'−':'')+num(Math.abs(v));
+const WD=()=>vi()?['thứ Hai','thứ Ba','thứ Tư','thứ Năm','thứ Sáu','thứ Bảy','Chủ nhật']:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const ix=()=>(new Date().getDay()+6)%7;
+function el(h){const d=document.createElement('div');d.innerHTML=h.trim();const n=d.firstElementChild;mark(n);return n;}
+function mark(n){n.dataset.u2='1';n.querySelectorAll('*').forEach(x=>{x.dataset.u2='1';});}
+const fill=(n,h)=>{if(n.__p51===h)return false;n.__p51=h;n.innerHTML=h;n.querySelectorAll('*').forEach(x=>{x.dataset.u2='1';});return true;};
+const setText=(n,t)=>{if(n&&n.textContent!==t)n.textContent=t;};
+const TICK='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.6 3.6 7.4-8" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+/* ======================= the numbers ======================= */
+const hist=()=>{try{return Array.isArray(state.history)?state.history:[];}catch(err){rep('reading your workouts for Progress',err);return [];}};
+const body=()=>UP().bodyLog?UP().bodyLog():{w:[],m:[],goal:null};
+const plan=()=>{try{const p=JSON.parse(localStorage.getItem('formbook-profile-v1')||'{}');return isObj(p)&&Array.isArray(p.days)?p.days.filter(d=>d>=0&&d<7):[];}catch(err){rep('reading your training days',err);return [];}};
+const need=()=>C.need||2;
+const lower=id=>id==='Assisted_Pull-Up_Machine'; /* less help is better */
+const exOf=id=>{try{return byId.get(id)||null;}catch(err){rep('finding an exercise for Progress',err);return null;}};
+/* every lift you have logged: oldest session first, each with its best set */
+let liftMemo=null;
+function lifts(){
+ const h=hist(),key=h.length+'|'+(h[0]&&h[0].date)+'|'+(h.length&&h[h.length-1].date)+'|'+h.slice(0,3).reduce((n,w)=>n+(w.items||[]).reduce((m,d)=>m+((d&&d.sets)||[]).reduce((q,s)=>q+(Number(s.kg)||0)+(Number(s.amount)||0)*1000,0),0),0);
+ if(liftMemo&&liftMemo.k===key&&liftMemo.h===state.history)return liftMemo.v;
+ const m=new Map();
+ h.forEach((w,i)=>{const t=new Date(w.date).getTime();if(isNaN(t))return;(w.items||[]).forEach(d=>{if(!d||!(d.sets||[]).length||!exOf(d.id))return;const b=UP().bestOf?UP().bestOf(d.sets,d.id):null;if(!b)return;
+  if(!m.has(d.id))m.set(d.id,{id:d.id,e:exOf(d.id),s:[]});m.get(d.id).s.unshift({t,i,b,sets:d.sets});});});
+ const v=[...m.values()];
+ v.forEach(L=>{L.s.sort((a,b)=>a.t-b.t);L.timed=!!L.e.timed;L.kg=!L.timed&&L.s.some(x=>x.b.kg>0);
+  L.val=x=>L.kg?x.b.kg:x.b.amount;L.best=L.s.reduce((a,x)=>!a||better(L,x,a)?x:a,null);});
+ liftMemo={k:key,h:state.history,v};return v;
+}
+function better(L,a,b){if(lower(L.id))return a.b.kg<b.b.kg||(a.b.kg===b.b.kg&&a.b.amount>b.b.amount);return UP().beats?UP().beats(a.b,b.b):L.val(a)>L.val(b);}
+/* how much better b is than a: kg first, else reps or seconds */
+function diff(L,a,b){
+ if(L.kg&&a.b.kg!==b.b.kg){const d=r1((b.b.kg-a.b.kg)*(lower(L.id)?-1:1));return {d,t:num(Math.abs(d)),u:'kg'};}
+ const d=b.b.amount-a.b.amount;return {d,t:num(Math.abs(d))+' '+(L.timed?T('s','giây'):T(Math.abs(d)===1?'rep':'reps','lần')),u:L.timed?'s':'reps'};
+}
+const setTxt=(L,x)=>UP().setText?UP().setText(L.id,x.b):num(L.val(x));
+/* strength over the last 4 weeks: your best now against your last session before that (or your first one) */
+function strength(){
+ const from=Date.now()-28*DAY,out=[];
+ lifts().forEach(L=>{const rec=L.s.filter(x=>x.t>=from);if(!rec.length||L.s.length<2)return;const old=L.s.filter(x=>x.t<from);const base=old.length?old[old.length-1]:rec[0];const after=old.length?rec:rec.slice(1);if(!after.length)return;
+  const top=after.reduce((a,x)=>!a||better(L,x,a)?x:a,null);const f=diff(L,base,top);out.push({L,d:f.d,f});});
+ return out;
+}
+const weekKey=d=>{const x=new Date(d);x.setHours(12,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return dk(x);};
+const thisWeek=()=>{const k=weekKey(new Date());return hist().filter(h=>weekKey(h.date)===k);};
+/* weeks in a row with enough workouts. One missed week a month is covered by a rest pass. The week you are in never breaks the row. */
+function weeks(n){
+ n=n||need();const cnt=new Map();hist().forEach(h=>{const d=new Date(h.date);if(isNaN(d))return;const k=weekKey(d);cnt.set(k,(cnt.get(k)||0)+1);});
+ const cur=weekKey(new Date()),keys=[...cnt.keys()].sort();const list=[];let run=0,best=0;const used={};
+ if(keys.length){let k=keys[0];for(let g=0;g<2000&&k<=cur;g++){const c=cnt.get(k)||0,mo=k.slice(0,7);let st='miss';
+   if(c>=n){run++;st='ok';if(run>best)best=run;}
+   else if(k===cur)st='now';
+   else if(run>0&&!used[mo]){used[mo]=k;st='pass';}
+   else run=0;
+   list.push({k,c,st,run});const d=fromKey(k);d.setDate(d.getDate()+7);k=dk(d);}}
+ const mo=today().slice(0,7);
+ return {now:run,best,list,cur:cnt.get(cur)||0,need:n,passLeft:!used[mo],total:hist().length};
+}
+/* body weight: change a week over the last 4 weeks, from a straight line through the weigh-ins */
+function slope(w){ /* kg a day, and how sure (standard error) */
+ const x=w.map(p=>fromKey(p.d)/DAY),y=w.map(p=>p.kg),n=w.length,mx=x.reduce((a,b)=>a+b,0)/n,my=y.reduce((a,b)=>a+b,0)/n;
+ let sxx=0,sxy=0;x.forEach((v,i)=>{sxx+=(v-mx)**2;sxy+=(v-mx)*(y[i]-my);});if(!sxx)return null;
+ const b=sxy/sxx,res=x.reduce((a,v,i)=>a+(y[i]-my-b*(v-mx))**2,0);
+ return {b,se:n>2?Math.sqrt(res/(n-2)/sxx):null,mid:my};
+}
+function weightTrend(){
+ const bl=body(),from=dk(back(28)),w=bl.w.filter(x=>x.d>=from);
+ if(w.length<2||gap(w[0].d,w[w.length-1].d)<7)return null;
+ const s=slope(w);return s?{wk:r1(s.b*7),w,last:bl.w[bl.w.length-1]}:null;
+}
+/* 1 = wants to lose, 2 = to gain, 0 = to stay, null = no goal set */
+function aim(){
+ const bl=body(),last=bl.w[bl.w.length-1];
+ if(bl.goal>0&&last){const d=last.kg-bl.goal;return Math.abs(d)<=.5?0:d>0?1:2;}
+ const g=window.fbFood&&fbFood.goal?fbFood.goal():null;return g==null||isNaN(g)?null:g<0?1:g>0?2:0;
+}
+
+/* ======================= 6. real daily burn ======================= */
+/* what you ate plus what your body lost: 1 kg of body weight is about 7,700 kcal */
+function burn(){
+ const F=window.fbFood,tg=F&&F.target?F.target():null,bl=body();
+ const kcal=k=>(F&&F.list?F.list(k):[]).reduce((a,x)=>a+(Number(x&&x.e)||0),0);
+ const full=Math.max(900,tg&&tg.e?tg.e*.5:0); /* a day under this is most likely half logged */
+ const days=[];for(let i=1;i<=28;i++){const k=dk(back(i));days.push({k,e:kcal(k)});}
+ const good=days.filter(d=>d.e>=full);
+ const from=good.length?good[good.length-1].k:null; /* the oldest full day in the last 4 weeks */
+ const span=from?gap(from,today()):0;
+ const w=from?bl.w.filter(x=>x.d>=dk(new Date(fromKey(from)-2*DAY))):[];
+ const wSpan=w.length>1?gap(w[0].d,w[w.length-1].d):0;
+ const needFood=Math.max(0,14-good.length),needW=Math.max(0,5-w.length);
+ const out={food:good.length,w:w.length,needFood,needW,span,ok:false,tg,wSpan};
+ if(needFood||needW||wSpan<14||good.length<span*.7){out.gaps=!needFood&&!needW&&wSpan>=14;return out;}
+ const s=slope(w);if(!s)return out;
+ const ate=good.reduce((a,d)=>a+d.e,0)/good.length,v=ate-s.b*7700;
+ const off=Math.max(100,Math.round((s.se||0)*7700*2/50)*50);
+ if(!(v>=1000&&v<=6000)||off>600){out.odd=true;return out;}
+ return Object.assign(out,{ok:true,kcal:Math.round(v/10)*10,ate:Math.round(ate/10)*10,wk:r1(s.b*7),off,weeks:Math.round(span/7)});
+}
+/* never suggest less than the body needs at rest, nor under 1,500 kcal (men) or 1,200 kcal (women) */
+function floorKcal(tg){
+ const p=tg&&tg.prof,kg=lastKg();let base=p&&p.sex==='female'?1200:1500;
+ if(p&&p.age>0&&p.height>0&&kg>0)base=Math.max(base,10*kg+6.25*p.height-5*p.age+(p.sex==='male'?5:-161));
+ return Math.ceil(base/10)*10;
+}
+const lastKg=()=>{const w=body().w;return w.length?w[w.length-1].kg:0;};
+function paces(b){
+ const p=b.tg&&b.tg.prof,kg=lastKg(),a=aim();
+ const thin=p&&p.height>0&&kg>0&&kg/((p.height/100)**2)<20,young=p&&p.age>0&&p.age<18;
+ const stay={k:'stay',e:b.kcal,g:0,n:T('Stay the same','Giữ nguyên'),s:T('Keep your weight','Giữ cân nặng')};
+ if(a===2)return {list:[{k:'gain',e:b.kcal+275,g:275,n:T('Gain slowly','Tăng chậm'),s:T('About 0.25 kg a week','Khoảng 0,25 kg mỗi tuần')},stay],pick:'gain'};
+ if(thin||young)return {list:[stay],pick:'stay',why:young?T('Under 18, please don’t cut calories without a doctor.','Dưới 18 tuổi, không nên giảm calo khi chưa hỏi bác sĩ.'):T('You are already light for your height, so eating less isn’t offered.','Bạn đã nhẹ so với chiều cao, nên không có mục tiêu ăn ít hơn.')};
+ const fl=floorKcal(b.tg),rnd=v=>Math.round(v/10)*10;
+ const L=[{k:'slow',e:rnd(b.kcal-275),g:-275,n:T('Gentle','Nhẹ nhàng'),s:T('0.25 kg a week','0,25 kg mỗi tuần')},{k:'mid',e:rnd(b.kcal-440),g:-550,n:T('Steady','Đều đặn'),s:T('0.4 kg a week','0,4 kg mỗi tuần')}];
+ const ok=L.filter(x=>x.e>=fl);
+ return {list:ok.concat(stay),pick:a===1&&ok.length?ok[ok.length-1].k:'stay',why:ok.length<L.length?T('Faster isn’t offered: under '+kc(fl)+' kcal a day is too little for you.','Không có mức nhanh hơn: dưới '+kc(fl)+' kcal mỗi ngày là quá ít cho bạn.'):''};
+}
+let paceSel=null;
+function burnHTML(){
+ const b=burn(),H=(t,s)=>'<div class="p51H"><h3>'+esc(t)+'</h3>'+(s?'<small>'+esc(s)+'</small>':'')+'</div>';
+ if(!b.ok){
+  if(!b.food&&!b.w)return '';
+  const row=(done,all,t)=>'<div class="p51Need"><span>'+esc(t)+'</span><b>'+Math.min(done,all)+' / '+all+'</b><i><u style="width:'+Math.round(Math.min(1,done/all)*100)+'%"></u></i></div>';
+  const why=b.odd?T('Your numbers jump around too much for a fair answer. Keep logging for another week.','Số liệu dao động quá nhiều nên chưa tính được. Hãy ghi thêm một tuần nữa.'):b.gaps?T('There are too many days without food in between. Log most days and it appears.','Có quá nhiều ngày chưa ghi món ăn. Ghi gần đủ các ngày là có kết quả.'):T('It needs about 3 weeks: what you ate on most days, and a weigh-in or two each week.','Cần khoảng 3 tuần: món ăn của hầu hết các ngày, và cân một hai lần mỗi tuần.');
+  return H(T('Your real daily burn','Calo bạn đốt mỗi ngày'),T('not ready yet','chưa có'))+'<p class="p51P">'+esc(why)+'</p>'
+   +row(b.food,14,T('Days with your food logged','Số ngày đã ghi đủ món ăn'))+row(b.w,5,T('Weigh-ins in that time','Số lần cân trong thời gian đó'));
+ }
+ const P=paces(b);if(!P.list.some(x=>x.k===paceSel))paceSel=P.pick;const sel=P.list.find(x=>x.k===paceSel);
+ const guess=b.tg&&b.tg.prof&&window.fbFood&&fbFood.guess?fbFood.guess(b.tg.prof):0,d=guess?guess-b.kcal:0;
+ const note=guess&&Math.abs(d)>=100?T('Your food goal started from a guess of '+kc(guess)+' kcal, worked out from your height and age. You really burn '+(d>0?'less':'more')+' than that.','Mục tiêu ăn của bạn dựa trên con số ước đoán '+kc(guess)+' kcal, tính từ chiều cao và tuổi. Thực tế bạn đốt '+(d>0?'ít':'nhiều')+' hơn.'):'';
+ const same=b.tg&&b.tg.e===sel.e;
+ return H(T('You really burn','Bạn thực sự đốt'),T('last '+b.weeks+' weeks',b.weeks+' tuần qua'))
+  +'<div class="p51Big"><b>'+kc(b.kcal)+'</b><span>'+esc(T('kcal a day','kcal mỗi ngày'))+'</span></div>'
+  +'<p class="p51P">'+esc(T('From what you ate ('+kc(b.ate)+' a day) and how your weight moved ('+sg(b.wk)+' kg a week). Give or take '+b.off+'.','Tính từ món bạn ăn ('+kc(b.ate)+' mỗi ngày) và cân nặng thay đổi ('+sg(b.wk)+' kg mỗi tuần). Sai số khoảng '+b.off+'.'))+'</p>'
+  +(note?'<p class="p51Note">'+esc(note)+'</p>':'')
+  +'<h4 class="p51H4">'+esc(T('Pick your pace','Chọn tốc độ'))+'</h4><div class="p51Opts" role="radiogroup" aria-label="'+esc(T('Pick your pace','Chọn tốc độ'))+'">'
+  +P.list.map(x=>'<button type="button" class="p51Opt" role="radio" aria-checked="'+(x.k===paceSel)+'" data-p51pace="'+x.k+'"><i></i><span><b>'+esc(x.n)+': '+kc(x.e)+' kcal</b><small>'+esc(x.s)+'</small></span></button>').join('')+'</div>'
+  +(P.why?'<p class="p51P p51Sm">'+esc(P.why)+'</p>':'')
+  +'<button type="button" class="p51B" data-p51="usegoal"'+(same?' disabled':'')+'>'+esc(same?T('✓ This is your food goal','✓ Đây là mục tiêu ăn của bạn'):T('Use '+kc(sel.e)+' as my food goal','Dùng '+kc(sel.e)+' làm mục tiêu ăn'))+'</button>'
+  +'<p class="p51P p51Sm">'+esc(T('An estimate, not medical advice.','Đây là ước tính, không phải lời khuyên y tế.'))+'</p>';
+}
+function useGoal(){
+ const b=burn();if(!b.ok)return;const x=paces(b).list.find(p=>p.k===paceSel);if(!x)return;
+ const old=fbFood.setGoal(x.e,x.g,lastKg());redraw();
+ if(U4().undo)U4().undo(T('Food goal is now '+kc(x.e)+' kcal a day','Mục tiêu ăn giờ là '+kc(x.e)+' kcal mỗi ngày'),()=>{fbFood.putGoal(old);redraw();});
+ else say(T('Food goal saved','Đã lưu mục tiêu ăn'));
+}
+
+/* ======================= 1. Now: am I on track? ======================= */
+/* each row: st 'ok' (green tick) or 'mid' (yellow: it needs you); words for the black card when it is good */
+function rowsNow(){
+ const out=[],bl=body(),a=aim(),last=bl.w[bl.w.length-1];
+ if(last){
+  const age=gap(last.d,today()),t=weightTrend(),goal=bl.goal>0?T('goal '+num(bl.goal)+' kg','mục tiêu '+num(bl.goal)+' kg'):'';
+  const sub=T(num(last.kg)+' kg '+(age===0?'today':'on '+dm(last.d)),num(last.kg)+' kg '+(age===0?'hôm nay':'ngày '+dm(last.d)))+(goal?', '+goal:'');
+  if(age>10)out.push({k:'weight',st:'mid',why:'stale',t:T('Weight: time to weigh in','Cân nặng: đến lúc cân lại'),s:T('Last time was '+age+' days ago','Lần trước cách đây '+age+' ngày')});
+  else if(!t)out.push({k:'weight',st:'ok',t:T('Weight: '+num(last.kg)+' kg','Cân nặng: '+num(last.kg)+' kg'),s:T('Weigh in once a week to see where it goes','Cân mỗi tuần một lần để thấy xu hướng')});
+  else{
+   const v=t.wk,flat=Math.abs(v)<.1,down=v<=-.1;
+   const good=a===1?down&&v>-1.05:a===2?v>=.1&&v<.8:a===0?Math.abs(v)<=.3:true;
+   const w=flat?T('Weight: steady','Cân nặng: đứng yên'):down?T('Weight: down '+num(-v)+' kg a week','Cân nặng: giảm '+num(-v)+' kg mỗi tuần'):T('Weight: up '+num(v)+' kg a week','Cân nặng: tăng '+num(v)+' kg mỗi tuần');
+   out.push({k:'weight',st:good?'ok':'mid',why:good?'':a===1&&v<=-1.05?'fast':'way',t:w,s:!good&&a===1&&v<=-1.05?T('That is quick. Eat a little more','Hơi nhanh. Hãy ăn thêm một chút'):sub,
+    say:good&&a!=null?(flat?T('your weight is steady','cân nặng ổn định'):down?T('your weight is going down','cân nặng đang giảm'):T('your weight is going up','cân nặng đang tăng')):''});
+  }
+ }
+ const ms=bl.m.filter(x=>x.waist>0);
+ if(ms.length){
+  const m=ms[ms.length-1],age=gap(m.d,today()),old=ms.filter(x=>gap(x.d,m.d)>=14&&gap(x.d,m.d)<=120)[0],d=old?r1(m.waist-old.waist):null;
+  if(age>42)out.push({k:'waist',st:'mid',why:'stale',t:T('Waist: time to measure','Vòng eo: đến lúc đo lại'),s:T('Last time was '+dm(m.d),'Lần trước là ngày '+dm(m.d))});
+  else if(d==null)out.push({k:'waist',st:'ok',t:T('Waist: '+num(m.waist)+' cm','Vòng eo: '+num(m.waist)+' cm'),s:T('Measure again next month to see the change','Đo lại vào tháng sau để thấy thay đổi')});
+  else{const good=d<=.5||a===2;const mo=fromKey(old.d).toLocaleDateString(loc(),{month:'long'});
+   out.push({k:'waist',st:good?'ok':'mid',why:good?'':'way',t:d<0?T('Waist: '+num(-d)+' cm smaller','Vòng eo: nhỏ hơn '+num(-d)+' cm'):d>0?T('Waist: '+num(d)+' cm bigger','Vòng eo: to hơn '+num(d)+' cm'):T('Waist: the same','Vòng eo: không đổi'),
+    s:T(num(m.waist)+' cm, was '+num(old.waist)+' cm in '+mo,num(m.waist)+' cm, trước là '+num(old.waist)+' cm ('+mo+')'),say:d<0?T('your waist is smaller','vòng eo nhỏ hơn'):''});}
+ }
+ const st=strength();
+ if(st.length){
+  const up=st.filter(x=>x.d>0),top=up.slice().sort((x,y)=>(y.f.u==='kg')-(x.f.u==='kg')||y.d-x.d)[0],n=st.length,good=up.length*2>=n;
+  out.push({k:'strength',st:good?'ok':'mid',why:good?'':'stuck',t:T('Strength: '+up.length+' of '+n+(n===1?' lift':' lifts')+' up','Sức mạnh: '+up.length+'/'+n+' bài tăng'),
+   s:top?T('Best jump: ','Tăng nhiều nhất: ')+top.L.e.name+', +'+top.f.t+(top.f.u==='kg'?' kg':''):T('Try one more rep than last time','Thử thêm một lần so với lần trước'),
+   say:up.length===n?T(n===1?'your lift went up':'every lift went up','mọi bài tập đều tăng'):good?T(up.length+' of '+n+' lifts went up',up.length+'/'+n+' bài tập tăng'):''});
+ }
+ if(hist().length||state.draft.length){
+  const days=plan(),target=days.length||need(),done=thisWeek().length,i=ix(),missed=days.length?days.filter(d=>d<i).length:Math.max(0,target-(7-i));
+  const left=Math.max(0,target-done),good=done>=Math.min(target,missed);
+  const lastT=hist().reduce((m,h)=>Math.max(m,new Date(h.date).getTime()||0),0),idle=lastT?Math.floor((Date.now()-lastT)/DAY):99;
+  const ok=good&&idle<8;
+  out.push({k:'training',st:ok?'ok':'mid',why:ok?'':'behind',t:T('Training: '+done+' of '+target+' this week','Tập luyện: '+done+'/'+target+' tuần này'),
+   s:left>7-i?T((7-i)+(i===6?' day':' days')+' left this week','Tuần này còn '+(7-i)+' ngày'):left?T((left===1?'One workout':left+' workouts')+' to go by Sunday','Còn '+left+' buổi đến Chủ nhật'):T('All done for this week','Tuần này đã đủ'),
+   say:!left?T('this week’s training is done','tuần này đã tập đủ'):'',left,target,done});
+ }
+ return out;
+}
+function oneThing(rows){
+ const r=k=>rows.find(x=>x.k===k),bad=k=>r(k)&&r(k).st==='mid',tr=r('training');
+ const dsets=state.draft.reduce((n,d)=>n+((d&&d.sets)||[]).length,0);
+ if(dsets)return {t:T('Finish the workout you started. '+dsets+(dsets===1?' set is':' sets are')+' already in.','Tập nốt buổi đang dở. Đã ghi '+dsets+' hiệp.'),b:T('Continue workout','Tập tiếp'),go:'workout'};
+ const sug=UP().suggestTemplate?UP().suggestTemplate():null,days=plan(),trained=hist().some(h=>dk(new Date(h.date))===today());
+ const start=why=>({t:why,b:sug.start==='repeat'?T('Repeat my last workout','Tập lại buổi trước'):T('Start '+sug.name,'Bắt đầu '+sug.name),go:'start',arg:sug.start});
+ const nm=sug?(sug.start==='repeat'?T('your last workout','buổi tập trước'):sug.name):'';
+ if(sug&&!trained&&tr&&tr.left>0&&(bad('training')||days.includes(ix()))){
+  const by=6-ix()<=1||tr.left>6-ix()?T('today','hôm nay'):bad('training')?T('today or tomorrow','hôm nay hoặc ngày mai'):T('today','hôm nay');
+  return start(T('Do '+nm+' '+by+'. That makes '+(tr.done+1)+' of '+tr.target+' this week.','Tập '+nm+' '+by+'. Như vậy là '+(tr.done+1)+'/'+tr.target+' buổi tuần này.'));}
+ if(bad('weight')&&r('weight').why==='stale')return {t:T('Step on the scale. It takes 10 seconds.','Bước lên cân. Chỉ mất 10 giây.'),b:T('Weigh in','Cân'),go:'weigh'};
+ if(bad('waist')&&r('waist').why==='stale')return {t:T('Get the tape and measure your waist.','Lấy thước dây và đo vòng eo.'),b:T('Measure','Đo'),go:'measure'};
+ if(bad('weight')||bad('waist'))return on('burn')&&burn().ok?{t:T('See how much you really burn, and pick a food goal that fits.','Xem bạn thực sự đốt bao nhiêu, và chọn mục tiêu ăn hợp với bạn.'),b:T('Check my food goal','Xem mục tiêu ăn'),go:'burn'}:{t:T('Write down what you eat for a few days. It shows where to change something.','Ghi lại món ăn trong vài ngày. Bạn sẽ thấy cần đổi chỗ nào.'),b:T('Open Food','Mở Ăn uống'),go:'food'};
+ if(bad('strength'))return {t:T('See which lifts stand still, and try one more rep on them next time.','Xem bài nào đang đứng yên, và thử thêm một lần ở buổi tới.'),b:T('See my lifts','Xem các bài tập'),go:'lifts'};
+ const lw=body().w.slice(-1)[0];
+ if(!lw||gap(lw.d,today())>=7)return {t:lw?T('It is a week since you weighed in.','Đã một tuần bạn chưa cân.'):T('Weigh in once a week. That is all your weight chart needs.','Cân mỗi tuần một lần là đủ cho biểu đồ cân nặng.'),b:T('Weigh in','Cân'),go:'weigh'};
+ if(!hist().length)return {t:T('Do your first workout. Your lifts show up here after it.','Tập buổi đầu tiên. Các bài tập sẽ hiện ở đây.'),b:T('Go to Train','Mở Tập'),go:'workout'};
+ if(trained||(tr&&!tr.left)){const nx=days.length?days.map(d=>(d-ix()+7)%7||7).sort((a,b)=>a-b)[0]:0;return {t:T((trained?'You trained today. ':'This week is done. ')+'Rest well'+(nx?', and train again on '+WD()[(ix()+nx)%7]:'')+'.',(trained?'Hôm nay bạn đã tập. ':'Tuần này đã đủ. ')+'Nghỉ ngơi tốt'+(nx?', '+WD()[(ix()+nx)%7]+' tập tiếp':'')+' nhé.'),b:T('See my records','Xem kỷ lục'),go:'records'};}
+ if(sug)return start(T('Rest today if you like. '+nm+' is next when you are ready.','Hôm nay bạn có thể nghỉ. Khi sẵn sàng thì tập '+nm+'.'));
+ return {t:T('Pick a workout that suits you today.','Chọn một buổi tập hợp với bạn hôm nay.'),b:T('Go to Train','Mở Tập'),go:'workout'};
+}
+function list(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+T(' and ',' và ')+a[a.length-1];}
+function nowHTML(){
+ const rows=rowsNow(),mid=rows.filter(r=>r.st==='mid').length,says=rows.filter(r=>r.st==='ok'&&r.say).map(r=>r.say);
+ const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+ let h,p;
+ if(!rows.length){h=T('Let’s get started','Bắt đầu thôi');p=T('Weigh in or do a workout, and this page tells you if you are on track.','Hãy cân hoặc tập một buổi, trang này sẽ cho biết bạn có đúng hướng không.');}
+ else{h=!mid?T('You’re on track','Bạn đang đúng hướng'):mid===1&&rows.length>1?T('Nearly there','Gần được rồi'):T(mid===1?'One thing needs you':mid+' things need you','Có '+mid+' việc cần bạn');
+  p=says.length?cap(list(says))+'.':'';if(mid)p+=(p?' ':'')+T('Yellow needs you.','Màu vàng là việc cần bạn.');if(!p)p=T('Tap a line to see more.','Chạm vào một dòng để xem thêm.');}
+ const one=oneThing(rows);
+ return '<div class="p51Head"><span>'+esc(T('Last 4 weeks','4 tuần qua'))+'</span><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p></div>'
+  +(rows.length?'<div class="panel p51Card p51Rows">'+rows.map(r=>'<button type="button" class="p51R" data-p51row="'+r.k+'"><i class="p51I '+r.st+'">'+(r.st==='ok'?TICK:'!')+'</i><span><b>'+esc(r.t)+'</b><small>'+esc(r.s)+'</small></span><em aria-hidden="true">›</em><span class="sr">'+esc(r.st==='ok'?T('going well','đang tốt'):T('needs you','cần bạn'))+'</span></button>').join('')+'</div>':'')
+  +'<div class="panel p51Card p51One"><h3>'+esc(T('One thing to do','Một việc nên làm'))+'</h3><p>'+esc(one.t)+'</p><button type="button" class="p51B" data-p51go="'+one.go+'" data-p51arg="'+esc(one.arg||'')+'">'+esc(one.b)+'</button></div>';
+}
+function drawNow(bl){
+ let n=$('p51Now');const want=on('now')&&pane()==='now';
+ if(!want){if(n)n.remove();return;}
+ if(!n||n.parentElement!==bl){if(n)n.remove();n=el('<div id="p51Now" class="p51Now" data-u4p="now"></div>');const seg=bl.querySelector(':scope > .u4Seg');const rd=bl.querySelector(':scope > .lfReady');if(rd)rd.after(n);else if(seg)seg.after(n);else bl.prepend(n);}
+ fill(n,nowHTML());
+}
+/* go to a pane, once Progress is on the screen */
+function goPane(k,then){
+ const f=()=>{window.fbPane51(k);scrollTo(0,0);if(then)setTimeout(()=>{try{then();}catch(err){rep('opening a part of Progress',err);}},60);};
+ if(tab()==='body')f();else{location.hash='body';setTimeout(()=>{try{f();}catch(err){rep('opening Progress',err);}},150);}
+}
+function goHistory(i){
+ location.hash='workout';let n=0;
+ const t=setInterval(()=>{try{
+  const b=document.querySelector('#log [data-u4pane="hist"]');if(!b){if(++n>30)clearInterval(t);return;}
+  if(b.getAttribute('aria-selected')!=='true'){b.click();return;}
+  const d=document.querySelectorAll('#log > .history > details')[i];if(!d){if(++n>30)clearInterval(t);return;}
+  clearInterval(t);d.open=true;setTimeout(()=>{d.scrollIntoView({block:'start'});d.classList.add('u14Flash');setTimeout(()=>d.classList.remove('u14Flash'),1600);},120);
+ }catch(err){clearInterval(t);rep('opening a workout from a chart',err);}},60);
+}
+function toEl(sel,focus){const e=document.querySelector(sel);if(!e)return;const bar=document.querySelector('.bar'),y=e.getBoundingClientRect().top+scrollY-(bar?bar.offsetHeight:60)-14;scrollTo(0,Math.max(0,y));if(focus)e.focus({preventScroll:true});}
+function goOne(b){
+ const k=b.dataset.p51go;
+ if(k==='start'){const s=b.dataset.p51arg;if(s==='repeat'){const h=hist()[0];if(h)tplLoad(h.items,T('Repeat workout','Tập lại'));}else{const t=templates[Number(s.replace('tpl:',''))];if(t)tplLoad(t.items,t.name);}location.hash='workout';return;}
+ if(k==='weigh'){goPane('weight',()=>{const i=$('upWKg');if(i){i.focus({preventScroll:true});if(i.select)i.select();}});return;}
+ if(k==='measure'){goPane('body',()=>{if(on('measure'))measSheet('waist');});return;}
+ if(k==='burn'){goPane('weight',()=>toEl('#p51Burn'));return;}
+ if(k==='lifts'||k==='records'){goPane(k);return;}
+ location.hash=k;
+}
+
+/* ======================= 2. chart first, weigh in on one line ======================= */
+let allW=false;
+function dayLabel(){const i=$('upWDate'),l=document.querySelector('.p51Day b');if(!i||!l)return;const v=/^\d{4}-\d\d-\d\d$/.test(i.value)?i.value:today();setText(l,v===today()?T('Today','Hôm nay'):v===dk(back(1))?T('Yesterday','Hôm qua'):dm(v));}
+function drawWeight(bl){
+ const g=bl.querySelector(':scope > .bodyGrid');if(!g||g.children.length<2)return;
+ const c0=g.children[0],c1=g.children[1],weigh=c0.children[0],trend=c0.children[1];
+ const hp=[...c1.children].find(x=>x.querySelector(':scope > .wList')||x.classList.contains('p51Hist'))||null;
+ if(on('chart')&&weigh&&trend){
+  weigh.classList.add('p51Weigh');
+  const inp=$('upWDate');
+  if(inp&&!weigh.querySelector('.p51Day')){const s=el('<label class="p51Day"><b></b><i aria-hidden="true">▾</i></label>');inp.closest('.pTitle').prepend(s);s.appendChild(inp);}
+  dayLabel();
+  trend.classList.add('p51Trend');
+  /* the same straight line as the Now tab, over the time you picked, so the two never disagree */
+  const rate=trend.querySelector('.bigRate'),R=UP().body&&UP().body.range,rw=body().w.filter(x=>!R||x.d>=dk(back(R)));
+  if(rate&&rw.length>2){const q=slope(rw),v=q?r1(q.b*7):null;if(v!=null)setText(rate,(v<0?'▼ ':v>0?'▲ ':'')+T(num(Math.abs(v))+' kg a week',num(Math.abs(v))+' kg mỗi tuần'));}
+  const seg=trend.querySelector(':scope > .upSeg'),ch=trend.querySelector(':scope > .upChart, :scope > .p51Ch, :scope > .empty');
+  if(seg&&ch&&ch.compareDocumentPosition(seg)&Node.DOCUMENT_POSITION_PRECEDING)ch.after(seg);
+  if(hp){hp.classList.add('p51Hist');histDraw(hp);}
+ }
+ /* the burn card sits under the weigh-ins */
+ let b=$('p51Burn');const h=on('burn')&&pane()==='weight'?burnHTML():'';
+ if(!h){if(b)b.remove();return;}
+ if(!b||!c1.contains(b)){if(b)b.remove();b=el('<div id="p51Burn" class="panel p51Card" data-u4p="weight"></div>');c1.appendChild(b);}
+ fill(b,h);
+}
+function histDraw(p){
+ const w=body().w,n=w.length;if(!n)return;
+ const rows=(allW?w.slice():w.slice(-3)).reverse();
+ const chg=x=>{const i=w.indexOf(x);return i>0?r1(x.kg-w[i-1].kg):null;};
+ const h='<div class="pTitle"><h3>'+esc(T('Weigh-ins','Các lần cân'))+'</h3>'+(n>3?'<button type="button" class="p51Lk" data-p51="allw">'+esc(allW?T('Show less','Thu gọn'):T('All '+n+' ›','Tất cả '+n+' ›'))+'</button>':'')+'</div>'
+  +'<div class="wList p51WL'+(allW?' all':'')+'">'+rows.map(x=>{const c=chg(x);return '<div data-u4wd="'+x.d+'"><span>'+esc(allW&&x.d.slice(0,4)!==today().slice(0,4)?wdm(x.d)+' '+x.d.slice(0,4):dayName(x.d))+'</span><b>'+num(x.kg)+' kg</b><small>'+(c==null?'':c?sg(c):'0')+'</small><button type="button" class="iconDel" data-wdel="'+x.d+'" aria-label="'+esc(T('Delete the weigh-in of '+dm(x.d),'Xoá lần cân ngày '+dm(x.d)))+'">×</button></div>';}).join('')+'</div>'
+  +'<p class="p51P p51Sm">'+esc(matchMedia('(hover:hover) and (pointer:fine)').matches?T('Click one to change it.','Bấm vào một dòng để sửa.'):T('Tap one to change it. Swipe left to remove it.','Chạm để sửa. Vuốt sang trái để xoá.'))+'</p>';
+ fill(p,h);
+}
+
+/* ======================= 3. top numbers that match the tab ======================= */
+function facts(){
+ const k=pane(),bl=body(),last=bl.w[bl.w.length-1];
+ if(k==='weight')return null;
+ if(k==='now'){const r=rowsNow();if(!r.length)return null;const ok=r.filter(x=>x.st==='ok').length,n=thisWeek().length;const f=[T(ok+' of '+r.length+' on track',ok+' / '+r.length+' đúng hướng')];if(last)f.push(num(last.kg)+' kg '+(last.d===today()?T('today','hôm nay'):dm(last.d)));f.push(T(n+(n===1?' workout':' workouts')+' this week',n+' buổi tuần này'));return f;}
+ if(k==='body'){const f=[];[['waist','waist','vòng eo'],['hips','hips','hông'],['chest','chest','ngực']].forEach(([m,en,v])=>{const x=bl.m.filter(q=>q[m]>0).slice(-1)[0];if(x&&f.length<(f.wide||2))f.push(num(x[m])+' cm '+T(en,v));});const n=bl.m.length;f.push(n?T(dm(bl.m[n-1].d)+' last measured',dm(bl.m[n-1].d)+' đo lần cuối'):T('no measurements yet','chưa có số đo'));return f;}
+ if(k==='lifts'){const L=lifts().filter(x=>x.s.length>1),ds=L.map(x=>({x,f:diff(x,x.s[0],x.s[x.s.length-1])})),up=ds.filter(d=>d.f.d>0),top=up.filter(d=>d.f.u==='kg').sort((a,b)=>b.f.d-a.f.d)[0]||up[0];
+  const sets=thisWeek().reduce((n,h)=>n+(h.items||[]).reduce((m,d)=>m+((d&&d.sets)||[]).length,0),0);
+  const f=[];if(L.length)f.push(T(up.length+' of '+L.length+' lifts going up',up.length+' / '+L.length+' bài đang tăng'));if(top)f.push('+'+top.f.t+(top.f.u==='kg'?' kg ':' ')+T('best jump','tăng nhiều nhất'));f.push(T(sets+(sets===1?' set':' sets')+' this week',sets+' hiệp tuần này'));return f;}
+ if(k==='records'){const n=lifts().length,w=weeks();return [T(n+(n===1?' lift record':' lift records'),n+' kỷ lục bài tập'),T(w.now+(w.now===1?' week':' weeks')+' in a row',w.now+' tuần liên tiếp'),T(w.total+(w.total===1?' workout':' workouts')+' in all',w.total+' buổi tất cả')];}
+ return null;
+}
+let factsFor='';
+function drawFacts(){
+ const f=$('facts');if(!f||tab()!=='body')return;
+ const x=on('top')?facts():null;
+ if(!x){if(factsFor&&UP().setHero&&f.dataset.p51f){factsFor='';delete f.dataset.p51f;const bl=body(),l=bl.w[bl.w.length-1],m=bl.w.filter(q=>q.d>=dk(back(30))),c=m.length>1?r1(m[m.length-1].kg-m[0].kg):null;
+   f.innerHTML=[l?num(l.kg)+' kg '+(l.d===today()?T('today','hôm nay'):T('on ','ngày ')+dm(l.d)):T('no weigh-ins yet','chưa cân'),c!=null?(c<=0?'−':'+')+num(Math.abs(c))+' kg '+T('in 30 days','trong 30 ngày'):T('log weekly to see a trend','cân hằng tuần để thấy xu hướng'),bl.goal?T('goal ','mục tiêu ')+num(bl.goal)+' kg':T('no goal set','chưa có mục tiêu')].map(s=>'<span>'+esc(s)+'</span>').join('');}return;}
+ const k=x.join('|');if(f.dataset.p51f===k&&f.__p51n===f.firstElementChild)return;
+ f.innerHTML=x.map(s=>'<span>'+esc(s)+'</span>').join('');f.dataset.p51f=k;f.__p51n=f.firstElementChild;factsFor=k;
+}
+
+/* ======================= 4. all your lifts in one list ======================= */
+let liftOpen=false,liftG='all',liftAll=false,liftY=0;
+const GRP={Chest:'upper',Back:'upper',Shoulders:'upper',Arms:'upper',Legs:'lower',Core:'core'};
+function spark(L){
+ const v=L.s.slice(-14).map(x=>L.val(x)*(lower(L.id)?-1:1));if(v.length<2)return '<svg class="p51Sp" viewBox="0 0 76 30" aria-hidden="true"><circle cx="70" cy="15" r="4.5"/></svg>';
+ const lo=Math.min(...v),hi=Math.max(...v),X=i=>4+66*i/(v.length-1),Y=y=>hi===lo?15:25-20*(y-lo)/(hi-lo);
+ return '<svg class="p51Sp" viewBox="0 0 76 30" aria-hidden="true"><path d="M'+v.map((y,i)=>X(i).toFixed(1)+' '+Y(y).toFixed(1)).join('L')+'"/><circle cx="'+X(v.length-1)+'" cy="'+Y(v[v.length-1]).toFixed(1)+'" r="4.5"/></svg>';
+}
+function liftsHTML(){
+ const all=lifts();if(!all.length)return '';
+ if(liftOpen){const L=all.find(x=>x.id===(UP().prog||{}).id);if(L)return '<button type="button" class="p51Back" data-p51="liftback">‹ '+esc(T('All lifts','Tất cả bài tập'))+'</button><h2>'+esc(L.e.name)+'</h2><p class="p51P">'+esc(T('Best set: ','Hiệp tốt nhất: ')+setTxt(L,L.best)+', '+dm(dk(new Date(L.best.t))))+'</p>';liftOpen=false;}
+ const G=['upper','lower','core'].filter(g=>all.some(L=>GRP[L.e.group]===g)),names={all:T('All','Tất cả'),upper:T('Upper','Thân trên'),lower:T('Lower','Thân dưới'),core:T('Core','Bụng')};
+ if(liftG!=='all'&&!G.includes(liftG))liftG='all';
+ const L=all.filter(x=>liftG==='all'||GRP[x.e.group]===liftG).sort((a,b)=>b.s[b.s.length-1].t-a.s[a.s.length-1].t||b.s.length-a.s.length);
+ const show=liftAll||L.length<=9?L:L.slice(0,8),first=Math.min(...all.map(x=>x.s[0].t));
+ return '<div class="p51H"><h3>'+esc(T('Your lifts','Các bài tập của bạn'))+'</h3><small>'+esc(T('since ','từ ')+dm(dk(new Date(first))))+'</small></div>'
+  +(G.length>1?'<div class="p51Chips" role="group" aria-label="'+esc(T('Body part','Nhóm cơ'))+'">'+['all'].concat(G).map(g=>'<button type="button" data-p51g="'+g+'" aria-pressed="'+(g===liftG)+'">'+esc(names[g])+'</button>').join('')+'</div>':'')
+  +'<div class="p51LL">'+show.map(x=>{const f=x.s.length>1?diff(x,x.s[0],x.s[x.s.length-1]):null;
+   const c=!f?'<span class="p51D n">'+esc(T('new','mới'))+'</span>':f.d>0?'<span class="p51D">▲ '+esc(f.t)+'</span>':f.d<0?'<span class="p51D d">▼ '+esc(f.t)+'</span>':'<span class="p51D n">=</span>';
+   return '<button type="button" class="p51L" data-p51lift="'+esc(x.id)+'"><span class="p51LN"><b>'+esc(x.e.name)+'</b><small>'+esc(setTxt(x,x.best))+'</small></span>'+spark(x)+c+'<em aria-hidden="true">›</em></button>';}).join('')+'</div>'
+  +(show.length<L.length?'<button type="button" class="p51Lk p51More" data-p51="liftall">'+esc(T('Show all '+L.length+' lifts','Xem tất cả '+L.length+' bài'))+'</button>':'');
+}
+function drawLifts(){
+ const lg=$('log');if(!lg)return;
+ const want=on('lifts')&&lg.classList.contains('u4P-lifts')&&tab()==='body';let n=$('p51Lifts');
+ const h=want?liftsHTML():'';
+ lg.classList.toggle('p51LiftOne',!!h&&liftOpen);
+ if(!h){if(n)n.remove();return;}
+ const up=$('upProg')||lg.firstElementChild;
+ if(!n||n.parentElement!==lg){if(n)n.remove();n=el('<div id="p51Lifts"></div>');lg.insertBefore(n,up);}
+ const cls=liftOpen?'p51LiftHd':'panel p51Card';if(n.className!==cls)n.className=cls;
+ fill(n,h);
+}
+function openLift(id){
+ const P=UP().prog;if(!P)throw new Error('the lift charts are missing');
+ liftY=scrollY;P.id=id;const L=lifts().find(x=>x.id===id);
+ if(L&&P.range&&L.s.filter(x=>x.t>=Date.now()-P.range*DAY).length<2)P.range=0;
+ liftOpen=true;const s=$('upProgEx');if(s){s.value=id;s.dispatchEvent(new Event('change',{bubbles:true}));}
+ redraw();scrollTo(0,0);const b=document.querySelector('.p51Back');if(b)b.focus({preventScroll:true});
+}
+
+/* ======================= 5. slide your finger on a chart ======================= */
+function charts(){
+ if(!on('slide'))return;
+ document.querySelectorAll('#bodylog svg.upChart[data-p51c], #log svg.upChart[data-p51c]').forEach(s=>{
+  if(s.parentElement.classList.contains('p51Ch'))return;
+  const w=el('<div class="p51Ch" data-noswipe="1" tabindex="0" role="group"></div>');w.setAttribute('aria-label',T('Chart. Slide along it, or use the left and right arrows, to see each day','Biểu đồ. Trượt ngón tay hoặc dùng phím trái, phải để xem từng ngày'));
+  s.replaceWith(w);s.dataset.u2='1';w.appendChild(s);
+  if(!C.slid)w.after(el('<p class="p51P p51Sm p51Hint">'+esc(T('Slide your finger along the line to see each day.','Trượt ngón tay dọc đường biểu đồ để xem từng ngày.'))+'</p>'));
+ });
+}
+const pts=w=>{const s=w.querySelector('svg.upChart');if(!s)return null;try{return {a:JSON.parse(s.dataset.p51c),ex:s.dataset.p51x||'',vb:s.viewBox.baseVal,s};}catch(err){rep('reading the points of a chart',err);return null;}};
+/* 70 kg × 8, 8, 6 · 72.5 kg × 5 */
+function setsTxt(L,sets){
+ if(L.timed)return sets.map(s=>num(s.amount)).join(', ')+T(' s',' giây');
+ if(!L.kg)return sets.map(s=>num(s.amount)).join(', ')+T(' reps',' lần');
+ const g=[];sets.forEach(s=>{const k=Number(s.kg)||0,l=g[g.length-1];if(l&&l.k===k)l.r.push(s.amount);else g.push({k,r:[s.amount]});});
+ return g.map(x=>num(x.k)+' kg × '+x.r.join(', ')).join(' · ');
+}
+function bubble(p,k){
+ const [, ,t,raw,i,pb]=p.a[k],d=dk(new Date(t));
+ if(p.ex){
+  const h=hist()[i],it=h&&(h.items||[]).find(x=>x&&x.id===p.ex),L=lifts().find(x=>x.id===p.ex);if(!it||!L)return '<b>'+esc(wdm(d))+'</b>';
+  const j=L.s.findIndex(x=>x.i===i),prev=j>0?L.s[j-1]:null,f=prev?diff(L,prev,L.s[j]):null;
+  return '<b>'+esc(wdm(d))+'</b><strong>'+esc(setsTxt(L,it.sets))+'</strong><span>'+(f?(f.d?esc((f.d>0?'+':'−')+f.t+(f.u==='kg'?' kg':'')+T(' on last time',' so với lần trước')):esc(T('Same as last time','Bằng lần trước'))):esc(T('Your first time','Lần đầu tiên')))+(pb?' 🏆':'')+'</span><button type="button" data-p51hist="'+i+'">'+esc(T('See this workout ›','Xem buổi tập này ›'))+'</button>';
+ }
+ const w=body().w,j=w.findIndex(x=>x.d===d),c=j>0?r1(w[j].kg-w[j-1].kg):null;
+ return '<b>'+esc(wdm(d))+'</b><strong>'+num(raw!=null?raw:0)+' kg</strong><span>'+(c==null?'':esc((c?sg(c)+' kg':T('Same','Bằng'))+T(' on last time',' so với lần trước')))+'</span><span>'+esc(T('7-day average ','Trung bình 7 ngày ')+num(r1(p.y(k))))+'</span>';
+}
+function scrub(w,k){
+ const p=pts(w);if(!p||!p.a.length)return;k=Math.max(0,Math.min(p.a.length-1,k));if(w.__k===k&&w.querySelector('.p51Bub'))return;w.__k=k;
+ p.y=q=>p.a[q][6];
+ const W=p.vb.width,H=p.vb.height,[x,y]=p.a[k];
+ w.querySelectorAll('.p51Cur,.p51Bub').forEach(n=>n.remove());
+ const left=x>W/2;
+ const c=el('<div class="p51Cur" style="left:'+(x/W*100).toFixed(2)+'%"><i style="top:'+(y/H*100).toFixed(2)+'%"></i></div>'),b=el('<div class="p51Bub" role="status" style="'+(left?'right:'+(100-x/W*100+5).toFixed(1):'left:'+(x/W*100+5).toFixed(1))+'%">'+bubble(p,k)+'</div>');
+ w.append(c,b);
+ /* never off the card: if the free side is too thin for the words, let the bubble slide over the line */
+ const r=w.getBoundingClientRect(),q=b.getBoundingClientRect();if(q.left<r.left){b.style.right='auto';b.style.left='0';}else if(q.right>r.right){b.style.left='auto';b.style.right='0';}
+ if(!C.slid){C.slid=1;save();document.querySelectorAll('.p51Hint').forEach(n=>n.classList.add('off'));}
+}
+function nearest(w,cx){const p=pts(w);if(!p)return 0;const r=p.s.getBoundingClientRect(),x=(cx-r.left)/r.width*p.vb.width;let b=0;p.a.forEach((q,i)=>{if(Math.abs(q[0]-x)<Math.abs(p.a[b][0]-x))b=i;});return b;}
+const clearScrub=not=>document.querySelectorAll('.p51Ch').forEach(w=>{if(w===not||!w.querySelector('.p51Cur'))return;w.__k=null;w.querySelectorAll('.p51Cur,.p51Bub').forEach(n=>n.remove());});
+let sl=null;
+document.addEventListener('pointerdown',ev=>{try{
+ const w=ev.target.closest&&ev.target.closest('.p51Ch');clearScrub(w);if(!w||ev.target.closest('.p51Bub button')||ev.button>0)return;
+ /* the bubble opens under your finger: its button may not take the tap that opened it */
+ w.classList.add('p51Live');sl={w,id:ev.pointerId};scrub(w,nearest(w,ev.clientX));
+}catch(err){rep('reading a chart with your finger',err);}},{passive:true});
+document.addEventListener('pointermove',ev=>{try{
+ if(sl&&ev.pointerId===sl.id){scrub(sl.w,nearest(sl.w,ev.clientX));return;}
+ if(ev.pointerType==='mouse'&&!ev.buttons){const w=ev.target.closest&&ev.target.closest('.p51Ch');if(w&&!ev.target.closest('.p51Bub'))scrub(w,nearest(w,ev.clientX));}
+}catch(err){sl=null;rep('reading a chart with your finger',err);}},{passive:true});
+['pointerup','pointercancel'].forEach(t=>document.addEventListener(t,()=>{if(!sl)return;const w=sl.w;sl=null;setTimeout(()=>{if(!sl||sl.w!==w)w.classList.remove('p51Live');},350);}));
+document.addEventListener('keydown',ev=>{const w=ev.target.classList&&ev.target.classList.contains('p51Ch')?ev.target:null;if(!w)return;try{
+ const p=pts(w);if(!p)return;const k=w.__k==null?p.a.length-1:w.__k;
+ if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();scrub(w,w.__k==null?k:k+(ev.key==='ArrowLeft'?-1:1));}
+ else if(ev.key==='Escape')clearScrub();
+}catch(err){rep('moving along a chart',err);}});
+
+/* ======================= 11. measure on the body ======================= */
+const M=[['chest','Chest','Ngực','L',[160,232],4,'Around the fullest part, under your arms. Breathe out first.','Vòng quanh chỗ đầy nhất, dưới nách. Thở ra trước khi đo.'],
+ ['arm','Arm','Bắp tay','R',[286,232],2,'Bend your arm and tense it. Around the thickest part.','Gập tay và gồng lên. Đo quanh chỗ to nhất.'],
+ ['waist','Waist','Vòng eo','L',[162,312],36,'Halfway between your lowest rib and your hip bone. Stand tall and breathe out, don’t pull your belly in.','Giữa xương sườn cuối và xương hông. Đứng thẳng, thở ra, không hóp bụng.'],
+ ['hips','Hips','Hông','R',[262,395],52,'Around the widest part of your bottom. Feet together.','Vòng quanh chỗ rộng nhất của mông. Chụm chân.'],
+ ['thigh','Thigh','Đùi','L',[158,452],69,'Around the thickest part, just under your bottom.','Quanh chỗ to nhất, ngay dưới mông.']];
+const female=()=>{try{return localStorage.getItem('formbook-body-v1')==='female';}catch(err){return false;/* expected: storage blocked; the man shows */}};
+function measHTML(){
+ const m=body().m,V={};M.forEach(([k])=>{const a=m.filter(x=>x[k]>0);V[k]=a.length?{v:a[a.length-1][k],d:a.length>1?r1(a[a.length-1][k]-a[0][k]):null,n:a.length}:null;});
+ const any=Object.values(V).some(Boolean),src=typeof heatImg!=='undefined'&&heatImg?heatImg[(female()?'f_':'')+'base_front']:'';
+ const X=x=>(x+70)/540*351,Y=y=>(y-36)/474*308;
+ const at={chest:[88,52],arm:[263,45],waist:[88,150],hips:[263,215],thigh:[88,262]};
+ const box=([k,en,v,side,,top])=>{const q=V[k],d=q&&q.d;return '<button type="button" class="p51M '+side+(k==='waist'?' w':'')+'" style="top:'+top+'%" data-p51m="'+k+'"><small>'+esc(T(en,v))+'</small>'+(q?'<b>'+num(q.v)+' cm</b><small class="c">'+(d==null?esc(T('first time','lần đầu')):d?(d>0?'▲ ':'▼ ')+num(Math.abs(d)):'=')+'</small>':'<b class="p">'+esc(T('+ Add','+ Thêm'))+'</b>')+'</button>';};
+ return '<div class="p51H"><h3>'+esc(T('Your body','Cơ thể bạn'))+'</h3><small>'+esc(any?T('since ','từ ')+dm(m[0].d):T('tap a spot','chạm vào một chỗ'))+'</small></div>'
+  +'<div class="p51BodyW"><div class="p51Body"><svg viewBox="0 0 351 308" aria-hidden="true">'+(src?'<image href="'+src+'" x="'+X(0).toFixed(1)+'" y="'+Y(0).toFixed(1)+'" width="'+(400/540*351).toFixed(1)+'" height="'+(786/474*308).toFixed(1)+'"/>':'')
+  +M.map(([k,,,,p])=>'<path d="M'+at[k][0]+' '+at[k][1]+'L'+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)+'"/><circle cx="'+X(p[0]).toFixed(1)+'" cy="'+Y(p[1]).toFixed(1)+'" r="4.5"/>').join('')+'</svg>'+M.map(box).join('')+'</div></div>'
+  +'<button type="button" class="p51B" data-p51="measure">'+esc(any?T('+ Measure again','+ Đo lại'):T('+ Measure now','+ Đo ngay'))+'</button>'
+  +(any?'<p class="p51P p51Sm">'+esc(T('Tap a spot to change just that one. Once a month is enough.','Chạm vào một chỗ để chỉ sửa số đó. Mỗi tháng một lần là đủ.'))+'</p>':'');
+}
+function measSheet(k){
+ const m=body().m,sel=k?M.filter(x=>x[0]===k):M.slice().sort((a,b)=>['waist','hips','chest','arm','thigh'].indexOf(a[0])-['waist','hips','chest','arm','thigh'].indexOf(b[0]));
+ const h=sel.map(([q,en,v,,,,te,tv])=>{const a=m.filter(x=>x[q]>0),l=a[a.length-1];
+  return '<label class="p51In"><span><b>'+esc(T(en,v))+'</b>'+(l?'<small>'+esc(T('last ','lần trước ')+num(l[q])+' cm, '+dm(l.d))+'</small>':'')+'</span><span class="p51Cm"><input type="number" inputmode="decimal" min="10" max="300" step="0.1" data-p51in="'+q+'" autocomplete="off"'+(l?' placeholder="'+l[q]+'"':'')+' aria-label="'+esc(T(en,v))+' (cm)"><i>cm</i></span></label><p class="p51P p51Sm">'+esc(T(te,tv))+'</p>';}).join('')
+  +'<label class="p51In p51InD"><span><b>'+esc(T('Day','Ngày'))+'</b></span><input type="date" id="p51MD" value="'+today()+'" max="'+today()+'"></label>'
+  +(k?(()=>{const a=m.filter(x=>x[k]>0).slice(-5).reverse();return a.length?'<div class="p51Old"><h4 class="p51H4">'+esc(T('Before','Trước đây'))+'</h4>'+a.map(x=>'<div><span>'+esc(wdm(x.d))+'</span><b>'+num(x[k])+' cm</b><button type="button" data-p51mdel="'+k+'|'+x.d+'" aria-label="'+esc(T('Remove','Xoá')+' '+dm(x.d))+'">🗑</button></div>').join('')+'</div>':'';})():'');
+ const d=U2().sheet('p51Meas',esc(k?T(sel[0][1],sel[0][2]):T('Measure your body','Đo cơ thể')),h,'<button type="button" class="cta" data-p51="msave">'+esc(T('Save','Lưu'))+'</button>','p51Sheet');
+ mark(d);fitKb();if(k){const i=d.querySelector('[data-p51in]');if(i)i.focus();}
+}
+const bodySave=(v,w)=>U2().sv?U2().sv('formbook-bodylog-v1',v,'the body log'):false;
+function measSave(){
+ const d=$('p51Meas'),day=$('p51MD').value,row={};let bad='';
+ d.querySelectorAll('[data-p51in]').forEach(i=>{if(i.value==='')return;const v=r1(Number(i.value));if(!(v>=10&&v<=300))bad=i.getAttribute('aria-label');else row[i.dataset.p51in]=v;});
+ if(bad){say(T('Check '+bad+': 10 to 300 cm','Kiểm tra '+bad+': 10 đến 300 cm'));return;}
+ if(!Object.keys(row).length){say(T('Type at least one number','Nhập ít nhất một số'));return;}
+ if(!/^\d{4}-\d\d-\d\d$/.test(day)||day>today()){say(T('Pick a day up to today','Chọn ngày đến hôm nay'));return;}
+ const bl=body(),before=JSON.stringify(bl),same=bl.m.find(x=>x.d===day);if(same)Object.assign(same,row);else bl.m.push(Object.assign({d:day},row));
+ if(!bodySave(bl))return;d.close();render();
+ undo(T('Saved: ','Đã lưu: ')+M.filter(x=>row[x[0]]).map(x=>T(x[1],x[2])+' '+num(row[x[0]])+' cm').join(', '),before);
+}
+function undo(t,before){if(U4().undo)U4().undo(t,()=>{bodySave(JSON.parse(before));render();});else say(t);}
+function measDel(k,d){
+ const bl=body(),before=JSON.stringify(bl),x=bl.m.find(q=>q.d===d);if(!x)return;delete x[k];bl.m=bl.m.filter(q=>M.some(([n])=>q[n]>0));if(!bodySave(bl))return;
+ $('p51Meas').close();render();undo(T('Removed','Đã xoá'),before);
+}
+/* 2.15 lesson: a phone keyboard covers the bottom of the page. Lift the sheet above it. */
+function fitKb(){const d=$('p51Meas'),vv=window.visualViewport;if(!d||!vv)return;if(!d.open){d.style.removeProperty('--p51kb');d.style.removeProperty('--p51vh');return;}
+ const kb=Math.max(0,Math.round(innerHeight-vv.height-vv.offsetTop));d.style.setProperty('--p51kb',(kb>80?kb:0)+'px');d.style.setProperty('--p51vh',Math.round(vv.height)+'px');d.classList.toggle('kb',kb>80);}
+if(window.visualViewport)['resize','scroll'].forEach(t=>visualViewport.addEventListener(t,()=>{try{fitKb();}catch(err){rep('fitting the measuring sheet above the keyboard',err);}}));
+
+/* ======================= 15. then and now ======================= */
+let TA='',TB='',photos=null,phWait=false;
+const near=(a,d,max,key)=>{let b=null;a.forEach(x=>{const g=Math.abs(gap(x[key||'d'],d));if(g<=max&&(!b||g<Math.abs(gap(b[key||'d'],d))))b=x;});return b;};
+const locked=()=>!!(U2().phLocked&&U2().phLocked());
+function getPhotos(){
+ if(phWait||!U2().phAll)return;phWait=true;
+ U2().phAll().then(l=>{phWait=false;const k=JSON.stringify((l||[]).map(p=>p.id));if(photos&&photos.k===k)return;photos={k,l:l||[]};redraw();}).catch(()=>{phWait=false;photos={k:'x',l:[]};/* expected: no photo storage in a private page; the photo card says so, numbers still work here */});
+}
+function firstDay(){const bl=body(),h=hist(),a=[];if(bl.w.length)a.push(bl.w[0].d);if(bl.m.length)a.push(bl.m[0].d);if(h.length)a.push(dk(new Date(Math.min(...h.map(x=>new Date(x.date).getTime()).filter(t=>!isNaN(t))))));return a.sort()[0]||'';}
+function thenDays(){
+ const f=firstDay();if(!f)return null;const pl=photos&&!locked()?photos.l:[];
+ let a=TA||(pl.length>1?pl[0].d:''),b=TB||today();
+ if(!a){/* the first day that has the most numbers: a measuring day near the start, else the first day */const m=body().m[0];a=m&&gap(f,m.d)<=30?m.d:f;}
+ return a<=b?[a,b]:[b,a];
+}
+const lastUp=(L,d)=>{const end=fromKey(d).getTime()+DAY/2,u=L.s.filter(x=>x.t<=end&&x.t>end-60*DAY);return u.length?u[u.length-1]:L.s.find(x=>x.t>end&&x.t<=end+21*DAY)||null;};
+function thenRows(a,b){
+ const bl=body(),out=[],add=(n,x,y,u,good)=>{const d=r1(y-x);out.push({n,a:num(x)+u,b:num(y)+u,d,t:d?(d>0?'▲ ':'▼ ')+num(Math.abs(d))+u:'=',good});};
+ const wa=near(bl.w,a,10),wb=near(bl.w,b,10),A=aim();if(wa&&wb&&wa!==wb)add(T('Weight','Cân nặng'),wa.kg,wb.kg,' kg',A===1?wb.kg<wa.kg:A===2?wb.kg>wa.kg:null);
+ const ms=bl.m.filter(x=>x.waist>0),ma=near(ms,a,21),mb=near(ms,b,31);if(ma&&mb&&ma!==mb)add(T('Waist','Vòng eo'),ma.waist,mb.waist,' cm',mb.waist<ma.waist);
+ lifts().slice().sort((x,y)=>y.s.length-x.s.length).forEach(L=>{if(out.filter(x=>x.lift).length>=3)return;const x=lastUp(L,a),y=lastUp(L,b);if(!x||!y||x===y)return;const f=diff(L,x,y),v=q=>L.kg?num(q.b.kg)+' kg':num(q.b.amount)+(L.timed?T(' s',' giây'):T(' reps',' lần'));
+  out.push({lift:1,n:L.e.name,a:v(x),b:v(y),d:f.d,t:f.d?(f.d>0?'▲ ':'▼ ')+f.t+(f.u==='kg'?' kg':''):'=',good:f.d>0});});
+ return out;
+}
+function thenPics(a,b){if(!photos||!photos.l.length||locked())return null;const A=near(photos.l,a,10),B=near(photos.l,b,10);return A||B?[A,A&&B&&A.id===B.id?null:B]:null;}
+function thenHTML(){
+ const D=thenDays();if(!D)return '';const [a,b]=D,rows=thenRows(a,b),p=thenPics(a,b);
+ if(gap(firstDay(),today())<7&&!p)return '';
+ const pick=(k,v)=>'<label class="p51Pick"><b>'+esc(k==='b'&&v===today()?T('Today','Hôm nay'):fromKey(v).toLocaleDateString(loc(),{day:'numeric',month:'short',year:v.slice(0,4)===today().slice(0,4)?undefined:'numeric'}))+'</b><i aria-hidden="true">▾</i><input type="date" data-p51d="'+k+'" value="'+v+'" min="'+firstDay()+'" max="'+today()+'" aria-label="'+esc(k==='a'?T('Then: pick a day','Trước đây: chọn ngày'):T('Now: pick a day','Bây giờ: chọn ngày'))+'"></label>';
+ const pic=(x,d)=>x?'<img src="'+esc(U2().phUrl(x))+'" alt="'+esc(T('Your photo, ','Ảnh của bạn, ')+dm(x.d))+'">':'<div class="p51NoP">'+esc(T('No photo near this day','Không có ảnh gần ngày này'))+'</div>';
+ return '<div class="p51H"><h3>'+esc(T('Then and now','Trước và nay'))+'</h3><small>'+esc(T('pick any 2 days','chọn 2 ngày bất kỳ'))+'</small></div><div class="p51TN"><div>'+pick('a',a)+(p?pic(p[0]):'')+'</div><div>'+pick('b',b)+(p?pic(p[1]):'')+'</div></div>'
+  +(rows.length?'<div class="p51TR">'+rows.map(r=>'<div><span>'+esc(r.a)+'</span><p><b>'+esc(r.n)+'</b><small class="'+(r.good===true?'g':r.good===false&&r.d?'o':'')+'">'+esc(r.t)+'</small></p><span class="n">'+esc(r.b)+'</span></div>').join('')+'</div>':'<p class="p51P">'+esc(T('No numbers near both of these days. Pick another day.','Không có số liệu gần cả hai ngày này. Hãy chọn ngày khác.'))+'</p>')
+  +(locked()?'<p class="p51P p51Sm">'+esc(T('🔒 Your photos are locked, so only numbers show.','🔒 Ảnh đang khoá nên chỉ hiện số liệu.'))+'</p>':!p&&photos&&photos.k!=='x'?'<p class="p51P p51Sm">'+esc(photos.l.length?T('No photo within 10 days of these days.','Không có ảnh trong vòng 10 ngày của hai ngày này.'):T('Take a progress photo below and it shows here too.','Chụp ảnh tiến bộ bên dưới, ảnh cũng sẽ hiện ở đây.'))+'</p>':'')
+  +(rows.length||p?'<button type="button" class="p51B o" data-p51="share">'+esc(T('Share this picture','Chia sẻ ảnh này'))+'</button>':'')
+  +(p?'<p class="p51P p51Sm">'+esc(T('Photos stay on this phone unless you tap Share.','Ảnh chỉ ở trên điện thoại này, trừ khi bạn bấm Chia sẻ.'))+'</p>':'');
+}
+function drawBody(bl){
+ const g=bl.querySelector(':scope > .bodyGrid');if(!g||g.children.length<2)return;const c1=g.children[1],old=c1.querySelector(':scope > .panel:has(#upMeasAdd)')||c1.children[0],vis=pane()==='body';
+ let n=$('p51Body');const mh=on('measure')&&vis?measHTML():'';
+ if(old&&old.id!=='p51Body')old.classList.toggle('p51Hide',!!mh);
+ if(!mh){if(n)n.remove();}else{if(!n||n.parentElement!==c1){if(n)n.remove();n=el('<div id="p51Body" class="panel p51Card" data-u4p="body"></div>');c1.prepend(n);}fill(n,mh);}
+ let t=$('p51Then');if(on('then')&&vis&&!photos)getPhotos();const th=on('then')&&vis?thenHTML():'';
+ if(!th){if(t)t.remove();return;}
+ if(!t||t.parentElement!==c1){if(t)t.remove();t=el('<div id="p51Then" class="panel p51Card" data-u4p="body"></div>');const af=$('p51Body')||old;if(af)af.after(t);else c1.prepend(t);}
+ fill(t,th);
+}
+async function shareThen(){
+ const D=thenDays();if(!D)return;const [a,b]=D,rows=thenRows(a,b),p=thenPics(a,b);
+ const im=async x=>{if(!x)return null;const i=new Image();i.src=U2().phUrl(x);await i.decode();return i;};
+ const pics=p?[await im(p[0]),await im(p[1])]:null;
+ try{await Promise.all(['italic 800 90px "Barlow Condensed"','600 34px Inter'].map(f=>document.fonts.load(f)));}catch(err){rep('loading the letters for your picture',err);}
+ const W=1080,ph=pics?620:0,H=330+ph+rows.length*118+110,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d'),INK='#171611',B='"Barlow Condensed","Arial Narrow",sans-serif',S='Inter,system-ui,sans-serif';
+ x.fillStyle='#efeadc';x.fillRect(0,0,W,H);x.fillStyle='#d2ff3c';x.fillRect(52,112,520,34);x.fillStyle=INK;x.textBaseline='alphabetic';x.font='italic 800 96px '+B;x.fillText(T('THEN AND NOW.','TRƯỚC VÀ NAY.'),64,140);
+ const cx=[295,785],lab=[a,b].map(k=>k===today()?T('Today','Hôm nay'):fromKey(k).toLocaleDateString(loc(),{day:'numeric',month:'short',year:'numeric'}));
+ x.textAlign='center';x.font='700 40px '+S;lab.forEach((t,i)=>x.fillText(t,cx[i],230));
+ let y=270;
+ if(pics){pics.forEach((i,k)=>{const l=k?550:60,w=470,h=580;x.save();x.beginPath();x.roundRect?x.roundRect(l,y,w,h,28):x.rect(l,y,w,h);x.clip();x.fillStyle='#fffdf6';x.fillRect(l,y,w,h);
+   if(i){const s=Math.max(w/i.naturalWidth,h/i.naturalHeight),iw=i.naturalWidth*s,ih=i.naturalHeight*s;x.drawImage(i,l+(w-iw)/2,y+(h-ih)/2,iw,ih);}else{x.fillStyle='#5a5546';x.font='500 32px '+S;x.fillText(T('No photo','Không có ảnh'),l+w/2,y+h/2);}
+   x.restore();x.strokeStyle=INK;x.lineWidth=3;x.beginPath();x.roundRect?x.roundRect(l,y,w,h,28):x.rect(l,y,w,h);x.stroke();});y+=ph;}
+ const fit=(t,f,z,max)=>{do{x.font=f.replace('$',z);z-=2;}while(x.measureText(t).width>max&&z>20);x.fillText;};
+ rows.forEach((r,i)=>{const t=y+i*118;if(i){x.strokeStyle='#17161133';x.lineWidth=2;x.beginPath();x.moveTo(60,t);x.lineTo(1020,t);x.stroke();}
+  x.fillStyle='#5a5546';x.font='italic 800 58px '+B;x.fillText(r.a,210,t+78);x.fillStyle=INK;x.font='italic 800 66px '+B;x.fillText(r.b,870,t+80);
+  fit(r.n,'700 $px '+S,34,380);x.fillText(r.n,540,t+52);x.fillStyle=r.good?'#2f6d10':'#5a5546';x.font='700 32px '+S;x.fillText(r.t,540,t+94);});
+ y+=rows.length*118;x.fillStyle=INK;x.fillRect(0,H-74,W,74);x.fillStyle='#d2ff3c';x.font='italic 800 40px '+B;x.fillText('TRUCEFIT 8996',540,H-24);
+ await U2().sharePic(cv,'trucefit-then-and-now.png',T('Then and now, on Trucefit','Trước và nay, trên Trucefit'));
+}
+
+/* ======================= 13. count weeks, not days ======================= */
+let pickNeed=false;
+function weeksHTML(){
+ const w=weeks();if(!w.total)return '';const left=Math.max(0,w.need-w.cur),next=w.now+1;
+ const wl=n=>T(n+(n===1?' week':' weeks'),n+' tuần');
+ const p=left?(w.now?T((left===1?'One more':left+' more')+' by Sunday makes it '+next+'.','Thêm '+left+' buổi đến Chủ nhật là được '+next+' tuần.'):T((left===1?'One more workout by Sunday starts':left+' workouts by Sunday start')+' a new row.','Thêm '+left+' buổi đến Chủ nhật là bắt đầu chuỗi mới.')):T('This week is in. Well done.','Tuần này đã tính. Giỏi lắm.');
+ const L=w.list.slice(-6),start=dk(new Date(Math.min(...hist().map(h=>new Date(h.date).getTime()).filter(t=>!isNaN(t)))));
+ const o=x=>'<div class="p51W '+x.st+'"><i>'+(x.st==='ok'?TICK:x.st==='pass'?'🎟️':x.c)+'</i><small>'+esc(x.k===weekKey(new Date())?T('Now','Này'):dm(x.k))+'</small></div>';
+ return '<div class="p51Head"><button type="button" class="p51Need1" data-p51="need" aria-expanded="'+pickNeed+'">'+esc(T('A week counts from '+w.need+(w.need===1?' workout':' workouts'),'Mỗi tuần tính từ '+w.need+' buổi'))+' <u>'+esc(T('change','đổi'))+'</u></button>'
+  +(pickNeed?'<div class="p51Ns" role="group" aria-label="'+esc(T('Workouts a week','Số buổi mỗi tuần'))+'">'+[1,2,3,4,5,6].map(n=>'<button type="button" data-p51n="'+n+'" aria-pressed="'+(n===w.need)+'">'+n+'</button>').join('')+'</div>':'')
+  +'<h3>'+esc(w.now?T(wl(w.now)+' in a row',wl(w.now)+' liên tiếp'):T('Start a new row','Bắt đầu chuỗi mới'))+'</h3><p>'+esc(p)+'</p></div>'
+  +'<div class="panel p51Card"><div class="p51H"><h3>'+esc(T('Week by week','Từng tuần'))+'</h3></div><div class="p51Ws">'+L.map(o).join('')+'</div>'
+  +'<div class="p51Pass"><span aria-hidden="true">🎟️</span><p><b>'+esc(w.passLeft?T('1 rest pass left this month','Còn 1 vé nghỉ tháng này'):T('Rest pass used this month','Đã dùng vé nghỉ tháng này'))+'</b>'+esc(w.passLeft?T('Sick or on holiday? It covers one missed week by itself, so your row doesn’t break.','Ốm hay đi nghỉ? Vé tự bù một tuần bỏ lỡ, chuỗi của bạn không bị đứt.'):T('It covered a missed week. You get a new one next month.','Vé đã bù một tuần bỏ lỡ. Tháng sau bạn có vé mới.'))+'</p></div>'
+  +'<div class="p51KV"><span>'+esc(T('Longest row','Chuỗi dài nhất'))+'</span><b>'+esc(wl(w.best))+'</b></div><div class="p51KV"><span>'+esc(T('Workouts since '+dm(start),'Số buổi từ '+dm(start)))+'</span><b>'+w.total+'</b></div></div>';
+}
+function drawWeeks(bl){
+ let n=$('p51Weeks');const h=on('weeks')&&pane()==='records'?weeksHTML():'';
+ const st=document.querySelector('#log > .streak'),t=st&&st.querySelector('#streakTitle');
+ if(st){st.classList.toggle('p51Cal',!!h);if(h&&t)setText(t,T('Your year','Một năm của bạn'));}
+ if(!h){if(n)n.remove();return;}
+ const rec=$('u3Rec'),seg=bl.querySelector(':scope > .u4Seg'),rd=bl.querySelector(':scope > .lfReady');
+ if(!n||n.parentElement!==bl){if(n)n.remove();n=el('<div id="p51Weeks" data-u4p="records"></div>');if(rd)rd.after(n);else if(seg)seg.after(n);else if(rec)rec.before(n);else bl.prepend(n);}
+ fill(n,h);
+}
+
+/* ======================= Me > Look and text ======================= */
+const ROWS=[['now',['Now: am I on track?','Hiện tại: đúng hướng chưa?'],['The first tab on Progress, with one thing to do','Mục đầu tiên của Tiến bộ, kèm một việc nên làm']],
+ ['chart',['Chart first','Biểu đồ trước'],['Weigh in on one line, last 3 weigh-ins below','Cân trên một dòng, 3 lần cân gần nhất ở dưới']],
+ ['top',['Numbers that match the tab','Con số đúng với từng mục'],['The numbers next to the title follow the tab','Con số cạnh tiêu đề đổi theo mục']],
+ ['lifts',['All lifts in one list','Tất cả bài tập trong một danh sách'],['Each with its best set and a small line','Mỗi bài có hiệp tốt nhất và đường nhỏ']],
+ ['slide',['Slide on charts','Trượt trên biểu đồ'],['Your finger shows what you did that day','Ngón tay chỉ vào ngày nào, hiện ngày đó']],
+ ['burn',['Your real daily burn','Calo thực sự đốt mỗi ngày'],['From your food and weight, after about 3 weeks','Từ món ăn và cân nặng, sau khoảng 3 tuần']],
+ ['measure',['Measure on the body','Đo trên hình người'],['Tap a spot to type a new number','Chạm vào một chỗ để nhập số']],
+ ['then',['Then and now','Trước và nay'],['Two days side by side','Hai ngày cạnh nhau']],
+ ['weeks',['Count weeks, not days','Đếm tuần, không đếm ngày'],['With one rest pass a month','Mỗi tháng có một vé nghỉ']]];
+function lookBlock(){
+ const d=$('v18LookDlg');if(!d||!d.open)return;
+ const b=d.querySelector('.sxBody')||d;if(b.querySelector('.p51Look'))return;
+ const h='<div class="p51Look" data-u2="1"><div class="v18Lbl">'+esc(T('Progress: at a glance','Tiến bộ: nhìn là hiểu'))+'</div>'+ROWS.map(([k,a,s])=>'<button type="button" class="nvTog v18Tog" data-p51="set-'+k+'" aria-pressed="'+!!C.on[k]+'"><span><span><b>'+esc(T(a[0],a[1]))+'</b><small>'+esc(T(s[0],s[1]))+'</small></span></span><i></i></button>').join('')+'</div>';
+ const prev=b.querySelector('.f43Look')||b.querySelector('.e42Look')||b.querySelector('.t35Look');
+ if(prev)prev.insertAdjacentHTML('afterend',h);else b.insertAdjacentHTML('beforeend',h);
+}
+
+/* ======================= wiring ======================= */
+let busy=false,q=false;
+function classes(){OPTS.forEach(k=>html.classList.toggle('p51-'+k,on(k)));}
+function run(){
+ if(busy||tab()!=='body')return;busy=true;
+ try{
+  const bl=$('bodylog');if(!bl||!bl.children.length)return;
+  if(pane()!=='lifts')liftOpen=false;
+  for(const [w,f] of [['the Now tab',()=>drawNow(bl)],['the Weight tab',()=>drawWeight(bl)],['the Body tab',()=>drawBody(bl)],['your weeks',()=>drawWeeks(bl)],['your lifts',drawLifts],['the charts',charts],['the numbers at the top',drawFacts]]){try{f();}catch(err){rep('drawing '+w,err);}}
+ }finally{busy=false;}/* no sub.quiet() here: it would also swallow a redraw that other parts still have to hear about; a second pass changes nothing and ends */
+}
+const redraw=()=>run();
+/* a loop guard: more than 40 passes within 2 seconds means two parts of the app fight over the page */
+let passes=0,passT=0,stopped=false;
+function guarded(){if(stopped)return;const n=Date.now();if(n-passT>2000){passT=n;passes=0;}if(++passes>40){stopped=true;rep('drawing Progress',new Error('redraw loop stopped'));setTimeout(()=>{stopped=false;passes=0;},3000);return;}run();}
+/* a number that counts up changes only text, many times a second: nothing to redraw */
+const wordsOnly=m=>m.type==='childList'&&[...m.addedNodes,...m.removedNodes].every(n=>n.nodeType===3);
+const mine=m=>{const t=m.target;return !wordsOnly(m)&&(!!(t&&t.closest&&t.closest('#bodylog,#log'))||(!!t&&t.id==='facts'));};
+document.addEventListener('click',ev=>{
+ const c=ev.target.closest?s=>ev.target.closest(s):()=>null;
+ /* links from Today that mean your weight open the Weight tab, not whatever was open last */
+ if(on('now')&&c('#today a[href="#body"],[data-u2go="body"]')&&window.fbPane51)window.fbPane51('weight',true);
+ if(c('[data-td25mus],[data-u4pane]'))liftOpen=false;
+},true);
+document.addEventListener('click',ev=>{
+ const t=ev.target.closest&&ev.target.closest('[data-p51],[data-p51row],[data-p51go],[data-p51lift],[data-p51g],[data-p51pace],[data-p51m],[data-p51mdel],[data-p51n],[data-p51hist]');
+ if(!t){if(ev.target.closest&&ev.target.closest('#bodylog .wList > div'))setTimeout(dayLabel,0);setTimeout(()=>{try{lookBlock();}catch(err){rep('adding the Progress switches',err);}},0);return;}
+ try{
+  const d=t.dataset,k=d.p51;
+  if(d.p51row){goPane({weight:'weight',waist:'body',strength:'lifts',training:on('weeks')?'records':'lifts'}[d.p51row]);return;}
+  if(d.p51go){goOne(t);return;}
+  if(d.p51lift){openLift(d.p51lift);return;}
+  if(d.p51g){liftG=d.p51g;liftAll=false;redraw();return;}
+  if(d.p51pace){paceSel=d.p51pace;redraw();const b=document.querySelector('[data-p51pace="'+paceSel+'"]');if(b)b.focus({preventScroll:true});return;}
+  if(d.p51m){measSheet(d.p51m);return;}
+  if(d.p51mdel){const [m,x]=d.p51mdel.split('|');measDel(m,x);return;}
+  if(d.p51n){C.need=Number(d.p51n);pickNeed=false;save();render();return;}
+  if(d.p51hist!=null){clearScrub();goHistory(Number(d.p51hist));return;}
+  if(k==='allw'){allW=!allW;redraw();return;}
+  if(k==='usegoal'){useGoal();return;}
+  if(k==='liftback'){liftOpen=false;redraw();scrollTo(0,liftY);return;}
+  if(k==='liftall'){liftAll=true;redraw();return;}
+  if(k==='measure'){measSheet(null);return;}
+  if(k==='msave'){measSave();return;}
+  if(k==='need'){pickNeed=!pickNeed;redraw();return;}
+  if(k==='share'){t.disabled=true;shareThen().catch(err=>{rep('making your then and now picture',err);say(T('The picture could not be made','Không tạo được ảnh'));}).finally(()=>{t.disabled=false;});return;}
+  if(k&&k.startsWith('set-')){const o=k.slice(4);C.on[o]=!C.on[o];delete C.all;save();t.setAttribute('aria-pressed',String(C.on[o]));classes();if(o==='now'){const s=$('u4BodySeg');if(s)s.remove();window.fbPane51(C.on.now?'now':'weight',true);}render();return;}
+ }catch(err){rep('using Progress',err);}
+});
+/* a computer opens a date picker only from its small icon, which is hidden here: open it from the whole pill */
+document.addEventListener('click',ev=>{const i=ev.target.closest&&ev.target.closest('.p51Day input,.p51Pick input');if(!i||!i.showPicker)return;try{i.showPicker();}catch(err){if(!err||(err.name!=='NotAllowedError'&&err.name!=='InvalidStateError'))rep('opening the date picker',err);/* expected on some phones: the picker is open already */}});
+document.addEventListener('change',ev=>{const t=ev.target;if(!t||!t.matches)return;try{
+ if(t.id==='upWDate'){dayLabel();const x=body().w.find(q=>q.d===t.value);if(x&&$('upWKg'))$('upWKg').value=x.kg;return;}
+ if(t.matches('[data-p51d]')){const v=t.value;if(!/^\d{4}-\d\d-\d\d$/.test(v)||v>today()){redraw();return;}const D=thenDays();TA=D[0];TB=D[1]===today()?'':D[1];if(t.dataset.p51d==='a')TA=v;else TB=v===today()?'':v;redraw();}
+}catch(err){rep('picking a day on Progress',err);}});
+document.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&ev.target&&ev.target.matches&&ev.target.matches('[data-p51in]')){ev.preventDefault();try{measSave();}catch(err){rep('saving a measurement',err);}}});
+window.addEventListener('hashchange',()=>{clearScrub();if(tab()==='body')photos=null;if(!q){q=true;setTimeout(()=>{q=false;guarded();},0);}});
+function start(){
+ classes();const P=window.fbPage;if(!P){rep('starting Progress',new Error('fbPage is missing'));return;}
+ P.on('progress 2.51',{child:true,attrs:['aria-selected','hidden','aria-pressed'],skipToday:true},recs=>{if(tab()==='body'&&recs.some(mine))guarded();});
+ P.section('u2PhBody',()=>{if(photos&&on('then')&&pane()==='body'){const l=document.querySelectorAll('#u2PhBody [data-u2pid]').length;if(l!==photos.l.length||photos.lk!==locked()){photos.lk=locked();getPhotos();}}},'then and now photos');
+ /* opened straight on Progress: the trophy wall was drawn before this script could tell it about the weeks */
+ if(tab()==='body'&&on('weeks')&&$('u3Rec')&&typeof render==='function')render();
+ guarded();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+window.fbProg51={cfg:()=>C,on,reload:()=>{C=load();classes();if(typeof render==='function')render();},weeks,burn,paces,floor:floorKcal,rows:rowsNow,one:()=>oneThing(rowsNow()),facts,lifts,strength,thenRows,draw:redraw,share:shareThen,stats:()=>({passes}),version:1};
 })();
 </script>
 </body></html>
